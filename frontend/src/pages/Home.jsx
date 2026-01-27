@@ -7,22 +7,22 @@ import { Card, CardContent } from '../components/ui/card';
 const Home = () => {
   const features = [
     {
-      icon: <Star className="w-12 h-12 text-amber-700" />,
+      icon: <Star className="w-10 h-10 text-amber-700" />,
       title: 'Premium Services',
       description: 'Experience luxury beauty treatments with our expert stylists',
     },
     {
-      icon: <Users className="w-12 h-12 text-amber-800" />,
+      icon: <Users className="w-10 h-10 text-amber-800" />,
       title: 'Expert Team',
       description: 'Our certified professionals bring years of experience',
     },
     {
-      icon: <Award className="w-12 h-12 text-amber-700" />,
+      icon: <Award className="w-10 h-10 text-amber-700" />,
       title: 'Award Winning',
       description: 'Recognized for excellence in beauty and customer service',
     },
     {
-      icon: <Heart className="w-12 h-12 text-amber-800" />,
+      icon: <Heart className="w-10 h-10 text-amber-800" />,
       title: 'Customer Love',
       description: 'Join thousands of satisfied customers who trust us',
     },
@@ -59,20 +59,20 @@ const Home = () => {
       >
         <div className="hero-overlay" />
         <div className="hero-content">
-          <h1 className="hero-title">Welcome to Loca Beauty Spot</h1>
+          <h1 className="hero-title">WELCOME TO LOCA BEAUTY SPOT</h1>
           <p className="hero-subtitle">
-            Where Beauty Meets Excellence - Your Journey to Stunning Begins Here
+            Where Beauty Meets Excellence — Your Journey to Stunning Begins Here
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <Button
               size="lg"
-              className="bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700 text-white text-lg px-8"
+              className="bg-amber-800 hover:bg-amber-900 text-white text-base px-10 py-7 rounded-none font-light tracking-widest uppercase transition-all duration-300 hover:shadow-2xl"
             >
               Book Appointment
             </Button>
             <Link to="/services">
-              <Button size="lg" variant="outline" className="text-lg px-8 bg-white/20 backdrop-blur-sm border-white text-white hover:bg-white/30">
-                Explore Services <ArrowRight className="ml-2 w-5 h-5" />
+              <Button size="lg" variant="outline" className="text-base px-10 py-7 rounded-none bg-transparent border-2 border-white text-white hover:bg-white hover:text-amber-900 font-light tracking-widest uppercase transition-all duration-300">
+                Explore Services <ArrowRight className="ml-3 w-5 h-5" />
               </Button>
             </Link>
           </div>
@@ -80,18 +80,18 @@ const Home = () => {
       </section>
 
       {/* Features Section */}
-      <section className="section-container bg-gray-50">
-        <h2 className="section-title">Why Choose Us</h2>
+      <section className="section-container bg-gradient-to-b from-white to-amber-50/30">
+        <h2 className="section-title">WHY CHOOSE US</h2>
         <p className="section-subtitle">
           Experience the difference with our premium beauty services
         </p>
         <div className="grid-2">
           {features.map((feature, index) => (
-            <Card key={index} className="card-hover border-0 shadow-lg">
-              <CardContent className="p-8 text-center">
-                <div className="flex justify-center mb-4">{feature.icon}</div>
-                <h3 className="text-2xl font-bold mb-3">{feature.title}</h3>
-                <p className="text-gray-600">{feature.description}</p>
+            <Card key={index} className="card-hover border-0 shadow-xl bg-white rounded-2xl overflow-hidden">
+              <CardContent className="p-10 text-center">
+                <div className="flex justify-center mb-6 bg-amber-50 w-20 h-20 rounded-full items-center mx-auto">{feature.icon}</div>
+                <h3 className="text-2xl font-light mb-4 text-amber-900 tracking-wide">{feature.title}</h3>
+                <p className="text-gray-600 leading-relaxed font-light">{feature.description}</p>
               </CardContent>
             </Card>
           ))}
@@ -99,26 +99,27 @@ const Home = () => {
       </section>
 
       {/* Services Preview */}
-      <section className="section-container">
-        <h2 className="section-title">Our Popular Services</h2>
+      <section className="section-container bg-white">
+        <h2 className="section-title">OUR POPULAR SERVICES</h2>
         <p className="section-subtitle">
           Discover our range of premium beauty treatments
         </p>
         <div className="grid-3">
           {services.map((service, index) => (
-            <Card key={index} className="card-hover overflow-hidden border-0 shadow-lg">
-              <div className="h-64 overflow-hidden">
+            <Card key={index} className="card-hover overflow-hidden border-0 shadow-xl rounded-2xl group">
+              <div className="h-80 overflow-hidden relative">
                 <img
                   src={service.image}
                   alt={service.title}
-                  className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               </div>
-              <CardContent className="p-6">
-                <h3 className="text-xl font-bold mb-2">{service.title}</h3>
-                <p className="text-gray-600 mb-4">{service.description}</p>
+              <CardContent className="p-8 bg-gradient-to-b from-white to-amber-50/20">
+                <h3 className="text-2xl font-light mb-3 text-amber-900 tracking-wide">{service.title}</h3>
+                <p className="text-gray-600 mb-6 leading-relaxed font-light">{service.description}</p>
                 <Link to="/services">
-                  <Button variant="outline" className="w-full">
+                  <Button variant="outline" className="w-full border-amber-800 text-amber-800 hover:bg-amber-800 hover:text-white rounded-none font-light tracking-wider uppercase transition-all duration-300">
                     Learn More <ArrowRight className="ml-2 w-4 h-4" />
                   </Button>
                 </Link>
@@ -129,15 +130,15 @@ const Home = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="bg-gradient-to-r from-amber-700 to-amber-600 text-white py-20">
+      <section className="bg-gradient-to-r from-amber-800 to-amber-900 text-white py-24">
         <div className="max-w-4xl mx-auto text-center px-4">
-          <h2 className="text-4xl font-bold mb-6">Ready to Transform Your Look?</h2>
-          <p className="text-xl mb-8 opacity-90">
+          <h2 className="text-5xl font-light mb-8 tracking-wide">READY TO TRANSFORM YOUR LOOK?</h2>
+          <p className="text-xl mb-12 opacity-95 font-light tracking-wide leading-relaxed">
             Book your appointment today and experience the Loca Beauty Spot difference
           </p>
           <Link to="/contact">
-            <Button size="lg" className="bg-white text-amber-700 hover:bg-gray-100 text-lg px-8">
-              Contact Us Now <ArrowRight className="ml-2 w-5 h-5" />
+            <Button size="lg" className="bg-white text-amber-900 hover:bg-amber-50 text-base px-12 py-7 rounded-none font-light tracking-widest uppercase transition-all duration-300 hover:shadow-2xl">
+              Contact Us Now <ArrowRight className="ml-3 w-5 h-5" />
             </Button>
           </Link>
         </div>
