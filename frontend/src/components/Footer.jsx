@@ -72,15 +72,15 @@ const Footer = () => {
             <h3 className="text-lg font-semibold mb-4">Contact Us</h3>
             <ul className="space-y-3">
               <li className="flex items-start space-x-2 text-sm">
-                <Phone className="w-5 h-5 text-pink-500 flex-shrink-0" />
+                <Phone className="w-5 h-5 text-amber-600 flex-shrink-0" />
                 <span className="text-gray-400">+1 (555) 123-4567</span>
               </li>
               <li className="flex items-start space-x-2 text-sm">
-                <Mail className="w-5 h-5 text-pink-500 flex-shrink-0" />
+                <Mail className="w-5 h-5 text-amber-600 flex-shrink-0" />
                 <span className="text-gray-400">info@locabeautyspot.com</span>
               </li>
               <li className="flex items-start space-x-2 text-sm">
-                <MapPin className="w-5 h-5 text-pink-500 flex-shrink-0" />
+                <MapPin className="w-5 h-5 text-amber-600 flex-shrink-0" />
                 <span className="text-gray-400">123 Beauty Street, Los Angeles, CA 90001</span>
               </li>
             </ul>
