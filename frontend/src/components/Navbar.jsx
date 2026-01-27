@@ -80,9 +80,9 @@ const Navbar = () => {
                 key={link.path}
                 to={link.path}
                 onClick={() => setIsOpen(false)}
-                className={`block py-2 text-sm font-medium transition-colors hover:text-pink-600 ${
+                className={`block py-2 text-sm font-medium transition-colors hover:text-amber-700 ${
                   location.pathname === link.path
-                    ? 'text-pink-600'
+                    ? 'text-amber-700'
                     : 'text-gray-700'
                 }`}
               >
