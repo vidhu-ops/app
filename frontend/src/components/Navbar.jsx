@@ -89,7 +89,7 @@ const Navbar = () => {
                 {link.name}
               </Link>
             ))}
-            <Button className="w-full bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700">
+            <Button className="w-full bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700 text-white">
               Book Now
             </Button>
           </div>
