@@ -97,10 +97,10 @@ const Franchise = () => {
         </p>
         <div className="grid-2">
           {advantages.map((advantage, index) => (
-            <Card key={index} className="card-hover border-0 shadow-lg">
+            <Card key={index} className="card-hover border-0 shadow-xl">
               <CardContent className="p-8">
                 <div className="mb-4">{advantage.icon}</div>
-                <h3 className="text-2xl font-bold mb-3">{advantage.title}</h3>
+                <h3 className="text-2xl font-light tracking-wide mb-3">{advantage.title}</h3>
                 <p className="text-gray-600">{advantage.description}</p>
               </CardContent>
             </Card>
@@ -116,7 +116,7 @@ const Franchise = () => {
             <CardContent className="p-8">
               <div className="grid md:grid-cols-2 gap-8">
                 <div>
-                  <h3 className="text-2xl font-bold mb-6 flex items-center">
+                  <h3 className="text-2xl font-light tracking-wide mb-6 flex items-center">
                     <DollarSign className="w-8 h-8 text-amber-700 mr-2" />
                     Financial Requirements
                   </h3>
@@ -130,7 +130,7 @@ const Franchise = () => {
                   </div>
                 </div>
                 <div>
-                  <h3 className="text-2xl font-bold mb-6 flex items-center">
+                  <h3 className="text-2xl font-light tracking-wide mb-6 flex items-center">
                     <FileText className="w-8 h-8 text-amber-800 mr-2" />
                     What's Included
                   </h3>
@@ -157,28 +157,28 @@ const Franchise = () => {
             <CardContent className="p-8">
               <div className="space-y-4">
                 <div className="flex justify-between items-center py-4 border-b">
-                  <span className="font-semibold text-lg">Initial Franchise Fee</span>
-                  <span className="text-xl font-bold text-amber-700">$45,000</span>
+                  <span className="font-light tracking-wide text-lg">Initial Franchise Fee</span>
+                  <span className="text-xl font-light tracking-wide text-amber-700">$45,000</span>
                 </div>
                 <div className="flex justify-between items-center py-4 border-b">
-                  <span className="font-semibold text-lg">Equipment & Furniture</span>
-                  <span className="text-xl font-bold text-amber-700">$80,000 - $120,000</span>
+                  <span className="font-light tracking-wide text-lg">Equipment & Furniture</span>
+                  <span className="text-xl font-light tracking-wide text-amber-700">$80,000 - $120,000</span>
                 </div>
                 <div className="flex justify-between items-center py-4 border-b">
-                  <span className="font-semibold text-lg">Leasehold Improvements</span>
-                  <span className="text-xl font-bold text-amber-700">$60,000 - $90,000</span>
+                  <span className="font-light tracking-wide text-lg">Leasehold Improvements</span>
+                  <span className="text-xl font-light tracking-wide text-amber-700">$60,000 - $90,000</span>
                 </div>
                 <div className="flex justify-between items-center py-4 border-b">
-                  <span className="font-semibold text-lg">Initial Inventory</span>
-                  <span className="text-xl font-bold text-amber-700">$20,000 - $30,000</span>
+                  <span className="font-light tracking-wide text-lg">Initial Inventory</span>
+                  <span className="text-xl font-light tracking-wide text-amber-700">$20,000 - $30,000</span>
                 </div>
                 <div className="flex justify-between items-center py-4 border-b">
-                  <span className="font-semibold text-lg">Working Capital</span>
-                  <span className="text-xl font-bold text-amber-700">$25,000 - $40,000</span>
+                  <span className="font-light tracking-wide text-lg">Working Capital</span>
+                  <span className="text-xl font-light tracking-wide text-amber-700">$25,000 - $40,000</span>
                 </div>
                 <div className="flex justify-between items-center py-6 bg-gradient-to-r from-amber-50 to-amber-50 -mx-8 px-8 mt-4">
                   <span className="font-bold text-xl">Total Investment Range</span>
-                  <span className="text-2xl font-bold bg-gradient-to-r from-amber-700 to-amber-600 bg-clip-text text-transparent">
+                  <span className="text-2xl font-light tracking-wide bg-gradient-to-r from-amber-700 to-amber-600 bg-clip-text text-transparent">
                     $230,000 - $325,000
                   </span>
                 </div>
@@ -254,7 +254,7 @@ const Franchise = () => {
             Our franchise development team is ready to answer all your questions
           </p>
           <div className="space-y-3">
-            <p className="text-2xl font-bold">Call us: +1 (555) 123-4567</p>
+            <p className="text-2xl font-light tracking-wide">Call us: +1 (555) 123-4567</p>
             <p className="text-xl">Email: franchise@locabeautyspot.com</p>
           </div>
           <div className="mt-8">

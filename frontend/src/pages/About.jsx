@@ -91,10 +91,10 @@ const About = () => {
         </p>
         <div className="grid-2">
           {values.map((value, index) => (
-            <Card key={index} className="card-hover border-0 shadow-lg">
+            <Card key={index} className="card-hover border-0 shadow-xl">
               <CardContent className="p-8">
                 <div className="mb-4">{value.icon}</div>
-                <h3 className="text-2xl font-bold mb-3">{value.title}</h3>
+                <h3 className="text-2xl font-light tracking-wide mb-3">{value.title}</h3>
                 <p className="text-gray-600">{value.description}</p>
               </CardContent>
             </Card>
@@ -144,7 +144,7 @@ const About = () => {
         </p>
         <div className="grid-3">
           {[1, 2, 3].map((item) => (
-            <Card key={item} className="card-hover overflow-hidden border-0 shadow-lg">
+            <Card key={item} className="card-hover overflow-hidden border-0 shadow-xl">
               <div className="h-80 overflow-hidden">
                 <img
                   src={`https://images.unsplash.com/photo-1746723378067-83a345ff3160?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwzfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc2OTU0MzkxMHww&ixlib=rb-4.1.0&q=85`}
@@ -153,7 +153,7 @@ const About = () => {
                 />
               </div>
               <CardContent className="p-6 text-center">
-                <h3 className="text-xl font-bold mb-1">Professional Stylist</h3>
+                <h3 className="text-xl font-light tracking-wide mb-1">Professional Stylist</h3>
                 <p className="text-gray-600 text-sm mb-2">Senior Hair Specialist</p>
                 <p className="text-gray-500 text-sm">10+ years of experience in hair styling and color</p>
               </CardContent>

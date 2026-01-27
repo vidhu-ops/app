@@ -86,7 +86,7 @@ const Services = () => {
       <section className="section-container">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, index) => (
-            <Card key={index} className="card-hover overflow-hidden border-0 shadow-lg relative">
+            <Card key={index} className="card-hover overflow-hidden border-0 shadow-xl relative">
               {service.popular && (
                 <Badge className="absolute top-4 right-4 z-10 bg-gradient-to-r from-amber-700 to-amber-600">
                   Popular
@@ -101,10 +101,10 @@ const Services = () => {
               </div>
               <CardContent className="p-6">
                 <div className="mb-4">{service.icon}</div>
-                <h3 className="text-2xl font-bold mb-2">{service.title}</h3>
+                <h3 className="text-2xl font-light tracking-wide mb-2">{service.title}</h3>
                 <p className="text-gray-600 mb-4">{service.description}</p>
                 <div className="mb-6">
-                  <p className="text-2xl font-bold text-amber-700">{service.price}</p>
+                  <p className="text-2xl font-light tracking-wide text-amber-700">{service.price}</p>
                 </div>
                 <div className="space-y-2 mb-6">
                   {service.features.map((feature, idx) => (

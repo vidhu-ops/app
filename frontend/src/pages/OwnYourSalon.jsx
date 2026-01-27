@@ -140,10 +140,10 @@ const OwnYourSalon = () => {
         </p>
         <div className="grid-2">
           {benefits.map((benefit, index) => (
-            <Card key={index} className="card-hover border-0 shadow-lg">
+            <Card key={index} className="card-hover border-0 shadow-xl">
               <CardContent className="p-8">
                 <div className="mb-4">{benefit.icon}</div>
-                <h3 className="text-2xl font-bold mb-3">{benefit.title}</h3>
+                <h3 className="text-2xl font-light tracking-wide mb-3">{benefit.title}</h3>
                 <p className="text-gray-600">{benefit.description}</p>
               </CardContent>
             </Card>
@@ -171,7 +171,7 @@ const OwnYourSalon = () => {
                 </div>
               )}
               <CardContent className="p-8">
-                <h3 className="text-2xl font-bold mb-2">{pkg.name}</h3>
+                <h3 className="text-2xl font-light tracking-wide mb-2">{pkg.name}</h3>
                 <div className="text-4xl font-bold text-amber-700 mb-6">{pkg.price}</div>
                 <div className="space-y-3 mb-8">
                   {pkg.features.map((feature, idx) => (
@@ -206,12 +206,12 @@ const OwnYourSalon = () => {
           {steps.map((step, index) => (
             <div key={index} className="flex gap-6 group">
               <div className="flex-shrink-0">
-                <div className="w-20 h-20 rounded-full bg-gradient-to-r from-amber-700 to-amber-600 text-white flex items-center justify-center text-2xl font-bold group-hover:scale-110 transition-transform">
+                <div className="w-20 h-20 rounded-full bg-gradient-to-r from-amber-700 to-amber-600 text-white flex items-center justify-center text-2xl font-light tracking-wide group-hover:scale-110 transition-transform">
                   {step.number}
                 </div>
               </div>
               <div className="flex-1 pt-2">
-                <h3 className="text-2xl font-bold mb-2">{step.title}</h3>
+                <h3 className="text-2xl font-light tracking-wide mb-2">{step.title}</h3>
                 <p className="text-gray-600 text-lg">{step.description}</p>
               </div>
             </div>

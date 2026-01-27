@@ -93,7 +93,7 @@ const Products = () => {
 
       {/* Categories Section */}
       <section className="section-container bg-gray-50">
-        <h2 className="text-3xl font-bold text-center mb-12">Shop by Category</h2>
+        <h2 className="text-4xl font-light tracking-wide text-center mb-12">Shop by Category</h2>
         <div className="flex flex-wrap justify-center gap-4">
           {categories.map((category, index) => (
             <Button
@@ -116,13 +116,13 @@ const Products = () => {
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {products.map((product, index) => (
-            <Card key={index} className="card-hover overflow-hidden border-0 shadow-lg relative group">
+            <Card key={index} className="card-hover overflow-hidden border-0 shadow-xl relative group">
               {product.bestseller && (
                 <Badge className="absolute top-4 left-4 z-10 bg-gradient-to-r from-amber-700 to-amber-600">
                   Bestseller
                 </Badge>
               )}
-              <button className="absolute top-4 right-4 z-10 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity shadow-lg hover:bg-pink-50">
+              <button className="absolute top-4 right-4 z-10 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity shadow-xl hover:bg-pink-50">
                 <Heart className="w-5 h-5 text-amber-700" />
               </button>
               <div className="h-64 overflow-hidden">
@@ -136,15 +136,15 @@ const Products = () => {
                 <Badge variant="outline" className="mb-3">
                   {product.category}
                 </Badge>
-                <h3 className="text-xl font-bold mb-2">{product.name}</h3>
+                <h3 className="text-xl font-light tracking-wide mb-2">{product.name}</h3>
                 <p className="text-gray-600 text-sm mb-4">{product.description}</p>
                 <div className="flex items-center space-x-1 mb-4">
                   <Star className="w-4 h-4 fill-yellow-400 text-yellow-400" />
-                  <span className="text-sm font-semibold">{product.rating}</span>
+                  <span className="text-sm font-light tracking-wide">{product.rating}</span>
                   <span className="text-sm text-gray-500">(124 reviews)</span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-2xl font-bold text-amber-700">{product.price}</span>
+                  <span className="text-2xl font-light tracking-wide text-amber-700">{product.price}</span>
                   <Button className="bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700">
                     Add to Cart
                   </Button>
@@ -161,17 +161,17 @@ const Products = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
             <div>
               <ShoppingBag className="w-12 h-12 mx-auto mb-4" />
-              <h3 className="text-xl font-bold mb-2">Free Shipping</h3>
+              <h3 className="text-xl font-light tracking-wide mb-2">Free Shipping</h3>
               <p className="opacity-90">On orders over $100</p>
             </div>
             <div>
               <Star className="w-12 h-12 mx-auto mb-4" />
-              <h3 className="text-xl font-bold mb-2">Premium Quality</h3>
+              <h3 className="text-xl font-light tracking-wide mb-2">Premium Quality</h3>
               <p className="opacity-90">Carefully selected products</p>
             </div>
             <div>
               <Heart className="w-12 h-12 mx-auto mb-4" />
-              <h3 className="text-xl font-bold mb-2">30-Day Returns</h3>
+              <h3 className="text-xl font-light tracking-wide mb-2">30-Day Returns</h3>
               <p className="opacity-90">100% satisfaction guarantee</p>
             </div>
           </div>
@@ -181,7 +181,7 @@ const Products = () => {
       {/* Newsletter Section */}
       <section className="section-container bg-gray-50">
         <div className="max-w-2xl mx-auto text-center">
-          <h2 className="text-3xl font-bold mb-4">Stay Updated</h2>
+          <h2 className="text-4xl font-light tracking-wide mb-4">Stay Updated</h2>
           <p className="text-gray-600 mb-8">
             Subscribe to our newsletter for exclusive offers and new product launches
           </p>
@@ -189,7 +189,7 @@ const Products = () => {
             <input
               type="email"
               placeholder="Enter your email"
-              className="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-700"
+              className="flex-1 px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-700"
             />
             <Button className="bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700 px-8">
               Subscribe
