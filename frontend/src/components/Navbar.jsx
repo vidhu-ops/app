@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Sparkles } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { Button } from './ui/button';
 
 const Navbar = () => {
@@ -28,72 +28,70 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        scrolled ? 'bg-white shadow-lg' : 'bg-white/98 backdrop-blur-md'
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        scrolled ? 'bg-white shadow-sm' : 'bg-white/98'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-24">
-          <Link to="/" className="flex items-center space-x-3 group">
-            <Sparkles className="w-7 h-7 text-amber-800 transition-all duration-700 group-hover:rotate-180 group-hover:scale-110" />
-            <span className="text-2xl font-light tracking-wider text-amber-900 group-hover:text-amber-700 transition-colors">
-              LOCA BEAUTY
+      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div className="flex justify-between items-center h-28">
+          <Link to="/" className="flex items-center group">
+            <span className="text-3xl font-normal text-stone-700 group-hover:text-stone-600 transition-colors" style={{ fontFamily: 'Playfair Display, serif' }}>
+              The <span className="font-semibold">HAIR STUDIO</span>
             </span>
           </Link>
 
           {/* Desktop Menu */}
-          <div className="hidden md:flex items-center space-x-10">
+          <div className="hidden lg:flex items-center space-x-6">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-sm font-light tracking-wider uppercase transition-all duration-300 relative group ${
+                className={`text-sm font-normal transition-colors px-4 py-2 rounded-full ${
                   location.pathname === link.path
-                    ? 'text-amber-800'
-                    : 'text-gray-700 hover:text-amber-800'
+                    ? 'bg-stone-200 text-stone-800'
+                    : 'text-stone-600 hover:bg-stone-100 hover:text-stone-800'
                 }`}
+                style={{ fontFamily: 'Montserrat, sans-serif' }}
               >
                 {link.name}
-                <span className={`absolute -bottom-2 left-0 h-0.5 bg-amber-800 transition-all duration-300 ${
-                  location.pathname === link.path ? 'w-full' : 'w-0 group-hover:w-full'
-                }`}></span>
               </Link>
             ))}
-            <Button className="bg-amber-800 hover:bg-amber-900 text-white font-light tracking-wider px-8 py-6 rounded-none transition-all duration-300 hover:shadow-lg">
-              BOOK NOW
+            <Button className="bg-stone-200 hover:bg-stone-300 text-stone-800 font-normal px-8 py-6 rounded-full transition-all duration-300" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+              Book Now
             </Button>
           </div>
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden p-2 text-amber-900"
+            className="lg:hidden p-2 text-stone-700"
             onClick={() => setIsOpen(!isOpen)}
           >
-            {isOpen ? <X className="w-7 h-7" /> : <Menu className="w-7 h-7" />}
+            {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
       </div>
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden bg-white border-t border-amber-100">
-          <div className="px-4 py-6 space-y-4">
+        <div className="lg:hidden bg-white border-t border-stone-200">
+          <div className="px-6 py-6 space-y-3">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
                 onClick={() => setIsOpen(false)}
-                className={`block py-3 text-sm font-light tracking-wider uppercase transition-colors ${
+                className={`block py-3 px-4 text-sm font-normal transition-colors rounded-full ${
                   location.pathname === link.path
-                    ? 'text-amber-800 pl-4 border-l-2 border-amber-800'
-                    : 'text-gray-700 hover:text-amber-800 hover:pl-4 hover:border-l-2 hover:border-amber-800'
+                    ? 'bg-stone-200 text-stone-800'
+                    : 'text-stone-600 hover:bg-stone-100'
                 }`}
+                style={{ fontFamily: 'Montserrat, sans-serif' }}
               >
                 {link.name}
               </Link>
             ))}
-            <Button className="w-full bg-amber-800 hover:bg-amber-900 text-white font-light tracking-wider py-6 rounded-none">
-              BOOK NOW
+            <Button className="w-full bg-stone-200 hover:bg-stone-300 text-stone-800 font-normal py-6 rounded-full" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+              Book Now
             </Button>
           </div>
         </div>
