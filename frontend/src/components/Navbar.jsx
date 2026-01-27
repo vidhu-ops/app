@@ -35,8 +35,8 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           <Link to="/" className="flex items-center space-x-2 group">
-            <Sparkles className="w-8 h-8 text-pink-600 transition-transform group-hover:rotate-180 duration-500" />
-            <span className="text-2xl font-bold bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
+            <Sparkles className="w-8 h-8 text-amber-700 transition-transform group-hover:rotate-180 duration-500" />
+            <span className="text-2xl font-bold bg-gradient-to-r from-amber-800 to-amber-600 bg-clip-text text-transparent">
               Loca Beauty Spot
             </span>
           </Link>
