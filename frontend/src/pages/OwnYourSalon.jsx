@@ -7,22 +7,22 @@ import { Link } from 'react-router-dom';
 const OwnYourSalon = () => {
   const benefits = [
     {
-      icon: <Store className="w-12 h-12 text-pink-600" />,
+      icon: <Store className="w-12 h-12 text-amber-700" />,
       title: 'Established Brand',
       description: 'Join a recognized and trusted beauty salon brand with proven success',
     },
     {
-      icon: <TrendingUp className="w-12 h-12 text-purple-600" />,
+      icon: <TrendingUp className="w-12 h-12 text-amber-800" />,
       title: 'Business Growth',
       description: 'Access to proven business models and strategies for rapid growth',
     },
     {
-      icon: <Users className="w-12 h-12 text-pink-600" />,
+      icon: <Users className="w-12 h-12 text-amber-700" />,
       title: 'Training & Support',
       description: 'Comprehensive training programs and ongoing operational support',
     },
     {
-      icon: <Award className="w-12 h-12 text-purple-600" />,
+      icon: <Award className="w-12 h-12 text-amber-800" />,
       title: 'Quality Standards',
       description: 'Maintain excellence with our proven quality control systems',
     },
@@ -162,17 +162,17 @@ const OwnYourSalon = () => {
             <Card
               key={index}
               className={`card-hover border-0 shadow-xl ${
-                pkg.popular ? 'ring-2 ring-pink-600 relative' : ''
+                pkg.popular ? 'ring-2 ring-amber-700 relative' : ''
               }`}
             >
               {pkg.popular && (
-                <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-pink-600 to-purple-600 text-white px-6 py-2 rounded-full text-sm font-bold">
+                <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-amber-700 to-amber-600 text-white px-6 py-2 rounded-full text-sm font-bold">
                   Most Popular
                 </div>
               )}
               <CardContent className="p-8">
                 <h3 className="text-2xl font-bold mb-2">{pkg.name}</h3>
-                <div className="text-4xl font-bold text-pink-600 mb-6">{pkg.price}</div>
+                <div className="text-4xl font-bold text-amber-700 mb-6">{pkg.price}</div>
                 <div className="space-y-3 mb-8">
                   {pkg.features.map((feature, idx) => (
                     <div key={idx} className="flex items-start space-x-2">
@@ -184,7 +184,7 @@ const OwnYourSalon = () => {
                 <Button
                   className={`w-full ${
                     pkg.popular
-                      ? 'bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700'
+                      ? 'bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700'
                       : 'bg-gray-900 hover:bg-gray-800'
                   }`}
                 >
@@ -206,7 +206,7 @@ const OwnYourSalon = () => {
           {steps.map((step, index) => (
             <div key={index} className="flex gap-6 group">
               <div className="flex-shrink-0">
-                <div className="w-20 h-20 rounded-full bg-gradient-to-r from-pink-600 to-purple-600 text-white flex items-center justify-center text-2xl font-bold group-hover:scale-110 transition-transform">
+                <div className="w-20 h-20 rounded-full bg-gradient-to-r from-amber-700 to-amber-600 text-white flex items-center justify-center text-2xl font-bold group-hover:scale-110 transition-transform">
                   {step.number}
                 </div>
               </div>
@@ -220,7 +220,7 @@ const OwnYourSalon = () => {
       </section>
 
       {/* Stats Section */}
-      <section className="bg-gradient-to-r from-pink-600 to-purple-600 py-16">
+      <section className="bg-gradient-to-r from-amber-700 to-amber-600 py-16">
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
             <div>
@@ -251,14 +251,14 @@ const OwnYourSalon = () => {
       <section className="section-container">
         <Card className="border-0 shadow-2xl bg-gradient-to-br from-gray-50 to-white">
           <CardContent className="p-12 text-center">
-            <Briefcase className="w-16 h-16 mx-auto mb-6 text-pink-600" />
+            <Briefcase className="w-16 h-16 mx-auto mb-6 text-amber-700" />
             <h2 className="text-4xl font-bold mb-4">Ready to Start Your Journey?</h2>
             <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
               Take the first step towards owning your own beauty salon. Our team is ready to guide you through the process.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link to="/franchise">
-                <Button size="lg" className="bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700 text-lg px-8">
+                <Button size="lg" className="bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700 text-lg px-8">
                   View Franchise Details
                 </Button>
               </Link>

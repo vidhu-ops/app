@@ -42,25 +42,25 @@ const Contact = () => {
 
   const contactInfo = [
     {
-      icon: <Phone className="w-8 h-8 text-pink-600" />,
+      icon: <Phone className="w-8 h-8 text-amber-700" />,
       title: 'Phone',
       details: ['+1 (555) 123-4567', '+1 (555) 987-6543'],
       action: 'Call us anytime',
     },
     {
-      icon: <Mail className="w-8 h-8 text-purple-600" />,
+      icon: <Mail className="w-8 h-8 text-amber-800" />,
       title: 'Email',
       details: ['info@locabeautyspot.com', 'support@locabeautyspot.com'],
       action: 'Email us your queries',
     },
     {
-      icon: <MapPin className="w-8 h-8 text-pink-600" />,
+      icon: <MapPin className="w-8 h-8 text-amber-700" />,
       title: 'Location',
       details: ['123 Beauty Street', 'Los Angeles, CA 90001'],
       action: 'Visit our salon',
     },
     {
-      icon: <Clock className="w-8 h-8 text-purple-600" />,
+      icon: <Clock className="w-8 h-8 text-amber-800" />,
       title: 'Working Hours',
       details: ['Mon - Fri: 9:00 AM - 8:00 PM', 'Sat - Sun: 10:00 AM - 6:00 PM'],
       action: 'Open 7 days a week',
@@ -101,7 +101,7 @@ const Contact = () => {
                     {detail}
                   </p>
                 ))}
-                <p className="text-pink-600 text-sm font-medium mt-3">{info.action}</p>
+                <p className="text-amber-700 text-sm font-medium mt-3">{info.action}</p>
               </CardContent>
             </Card>
           ))}
@@ -175,7 +175,7 @@ const Contact = () => {
                   <Button
                     type="submit"
                     size="lg"
-                    className="w-full bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700"
+                    className="w-full bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700"
                   >
                     <Send className="w-5 h-5 mr-2" />
                     Send Message
@@ -211,7 +211,7 @@ const Contact = () => {
             </Card>
 
             {/* Quick Contact Card */}
-            <Card className="border-0 shadow-xl bg-gradient-to-br from-pink-50 to-purple-50">
+            <Card className="border-0 shadow-xl bg-gradient-to-br from-amber-50 to-amber-50">
               <CardContent className="p-8">
                 <h3 className="text-2xl font-bold mb-4">Need Immediate Assistance?</h3>
                 <p className="text-gray-700 mb-6">
@@ -222,7 +222,7 @@ const Contact = () => {
                     href="tel:+15551234567"
                     className="flex items-center space-x-3 p-4 bg-white rounded-lg hover:shadow-md transition-shadow"
                   >
-                    <Phone className="w-6 h-6 text-pink-600" />
+                    <Phone className="w-6 h-6 text-amber-700" />
                     <div>
                       <div className="font-semibold">Call Now</div>
                       <div className="text-sm text-gray-600">+1 (555) 123-4567</div>
@@ -232,7 +232,7 @@ const Contact = () => {
                     href="mailto:info@locabeautyspot.com"
                     className="flex items-center space-x-3 p-4 bg-white rounded-lg hover:shadow-md transition-shadow"
                   >
-                    <Mail className="w-6 h-6 text-purple-600" />
+                    <Mail className="w-6 h-6 text-amber-800" />
                     <div>
                       <div className="font-semibold">Email Us</div>
                       <div className="text-sm text-gray-600">info@locabeautyspot.com</div>

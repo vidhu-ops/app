@@ -10,22 +10,22 @@ import { Link } from 'react-router-dom';
 const Franchise = () => {
   const advantages = [
     {
-      icon: <Building2 className="w-10 h-10 text-pink-600" />,
+      icon: <Building2 className="w-10 h-10 text-amber-700" />,
       title: 'Proven Business Model',
       description: 'Tested and refined operations with a track record of success',
     },
     {
-      icon: <TrendingUp className="w-10 h-10 text-purple-600" />,
+      icon: <TrendingUp className="w-10 h-10 text-amber-800" />,
       title: 'Strong ROI',
       description: 'Average 35% profit margins with 18-month break-even period',
     },
     {
-      icon: <MapPin className="w-10 h-10 text-pink-600" />,
+      icon: <MapPin className="w-10 h-10 text-amber-700" />,
       title: 'Territory Protection',
       description: 'Exclusive geographic rights to minimize competition',
     },
     {
-      icon: <Users className="w-10 h-10 text-purple-600" />,
+      icon: <Users className="w-10 h-10 text-amber-800" />,
       title: 'Marketing Support',
       description: 'National and local marketing campaigns to drive customers',
     },
@@ -117,7 +117,7 @@ const Franchise = () => {
               <div className="grid md:grid-cols-2 gap-8">
                 <div>
                   <h3 className="text-2xl font-bold mb-6 flex items-center">
-                    <DollarSign className="w-8 h-8 text-pink-600 mr-2" />
+                    <DollarSign className="w-8 h-8 text-amber-700 mr-2" />
                     Financial Requirements
                   </h3>
                   <div className="space-y-4">
@@ -131,7 +131,7 @@ const Franchise = () => {
                 </div>
                 <div>
                   <h3 className="text-2xl font-bold mb-6 flex items-center">
-                    <FileText className="w-8 h-8 text-purple-600 mr-2" />
+                    <FileText className="w-8 h-8 text-amber-800 mr-2" />
                     What's Included
                   </h3>
                   <div className="space-y-4">
@@ -158,27 +158,27 @@ const Franchise = () => {
               <div className="space-y-4">
                 <div className="flex justify-between items-center py-4 border-b">
                   <span className="font-semibold text-lg">Initial Franchise Fee</span>
-                  <span className="text-xl font-bold text-pink-600">$45,000</span>
+                  <span className="text-xl font-bold text-amber-700">$45,000</span>
                 </div>
                 <div className="flex justify-between items-center py-4 border-b">
                   <span className="font-semibold text-lg">Equipment & Furniture</span>
-                  <span className="text-xl font-bold text-pink-600">$80,000 - $120,000</span>
+                  <span className="text-xl font-bold text-amber-700">$80,000 - $120,000</span>
                 </div>
                 <div className="flex justify-between items-center py-4 border-b">
                   <span className="font-semibold text-lg">Leasehold Improvements</span>
-                  <span className="text-xl font-bold text-pink-600">$60,000 - $90,000</span>
+                  <span className="text-xl font-bold text-amber-700">$60,000 - $90,000</span>
                 </div>
                 <div className="flex justify-between items-center py-4 border-b">
                   <span className="font-semibold text-lg">Initial Inventory</span>
-                  <span className="text-xl font-bold text-pink-600">$20,000 - $30,000</span>
+                  <span className="text-xl font-bold text-amber-700">$20,000 - $30,000</span>
                 </div>
                 <div className="flex justify-between items-center py-4 border-b">
                   <span className="font-semibold text-lg">Working Capital</span>
-                  <span className="text-xl font-bold text-pink-600">$25,000 - $40,000</span>
+                  <span className="text-xl font-bold text-amber-700">$25,000 - $40,000</span>
                 </div>
-                <div className="flex justify-between items-center py-6 bg-gradient-to-r from-pink-50 to-purple-50 -mx-8 px-8 mt-4">
+                <div className="flex justify-between items-center py-6 bg-gradient-to-r from-amber-50 to-amber-50 -mx-8 px-8 mt-4">
                   <span className="font-bold text-xl">Total Investment Range</span>
-                  <span className="text-2xl font-bold bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
+                  <span className="text-2xl font-bold bg-gradient-to-r from-amber-700 to-amber-600 bg-clip-text text-transparent">
                     $230,000 - $325,000
                   </span>
                 </div>
@@ -236,7 +236,7 @@ const Franchise = () => {
               <Button
                 type="submit"
                 size="lg"
-                className="w-full bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700"
+                className="w-full bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700"
               >
                 Submit Application
               </Button>
@@ -246,7 +246,7 @@ const Franchise = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="bg-gradient-to-r from-pink-600 to-purple-600 py-20">
+      <section className="bg-gradient-to-r from-amber-700 to-amber-600 py-20">
         <div className="max-w-4xl mx-auto text-center px-4 text-white">
           <Phone className="w-16 h-16 mx-auto mb-6" />
           <h2 className="text-4xl font-bold mb-4">Have Questions?</h2>
@@ -259,7 +259,7 @@ const Franchise = () => {
           </div>
           <div className="mt-8">
             <Link to="/contact">
-              <Button size="lg" className="bg-white text-pink-600 hover:bg-gray-100">
+              <Button size="lg" className="bg-white text-amber-700 hover:bg-gray-100">
                 Contact Our Team
               </Button>
             </Link>

@@ -100,7 +100,7 @@ const Products = () => {
               key={index}
               variant="outline"
               size="lg"
-              className="hover:bg-gradient-to-r hover:from-pink-600 hover:to-purple-600 hover:text-white hover:border-transparent transition-all"
+              className="hover:bg-gradient-to-r hover:from-amber-700 hover:to-amber-600 hover:text-white hover:border-transparent transition-all"
             >
               {category.name} ({category.count})
             </Button>
@@ -118,12 +118,12 @@ const Products = () => {
           {products.map((product, index) => (
             <Card key={index} className="card-hover overflow-hidden border-0 shadow-lg relative group">
               {product.bestseller && (
-                <Badge className="absolute top-4 left-4 z-10 bg-gradient-to-r from-pink-600 to-purple-600">
+                <Badge className="absolute top-4 left-4 z-10 bg-gradient-to-r from-amber-700 to-amber-600">
                   Bestseller
                 </Badge>
               )}
               <button className="absolute top-4 right-4 z-10 bg-white rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity shadow-lg hover:bg-pink-50">
-                <Heart className="w-5 h-5 text-pink-600" />
+                <Heart className="w-5 h-5 text-amber-700" />
               </button>
               <div className="h-64 overflow-hidden">
                 <img
@@ -144,8 +144,8 @@ const Products = () => {
                   <span className="text-sm text-gray-500">(124 reviews)</span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-2xl font-bold text-pink-600">{product.price}</span>
-                  <Button className="bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700">
+                  <span className="text-2xl font-bold text-amber-700">{product.price}</span>
+                  <Button className="bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700">
                     Add to Cart
                   </Button>
                 </div>
@@ -156,7 +156,7 @@ const Products = () => {
       </section>
 
       {/* Benefits Section */}
-      <section className="bg-gradient-to-r from-pink-600 to-purple-600 text-white py-16">
+      <section className="bg-gradient-to-r from-amber-700 to-amber-600 text-white py-16">
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
             <div>
@@ -189,9 +189,9 @@ const Products = () => {
             <input
               type="email"
               placeholder="Enter your email"
-              className="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-600"
+              className="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-700"
             />
-            <Button className="bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700 px-8">
+            <Button className="bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700 px-8">
               Subscribe
             </Button>
           </div>

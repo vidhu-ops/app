@@ -5,22 +5,22 @@ import { Card, CardContent } from '../components/ui/card';
 const About = () => {
   const values = [
     {
-      icon: <Heart className="w-10 h-10 text-pink-600" />,
+      icon: <Heart className="w-10 h-10 text-amber-700" />,
       title: 'Customer First',
       description: 'Your satisfaction and beauty goals are our top priority',
     },
     {
-      icon: <Award className="w-10 h-10 text-purple-600" />,
+      icon: <Award className="w-10 h-10 text-amber-800" />,
       title: 'Excellence',
       description: 'We strive for perfection in every service we provide',
     },
     {
-      icon: <Users className="w-10 h-10 text-pink-600" />,
+      icon: <Users className="w-10 h-10 text-amber-700" />,
       title: 'Expert Team',
       description: 'Highly trained professionals dedicated to your beauty',
     },
     {
-      icon: <Target className="w-10 h-10 text-purple-600" />,
+      icon: <Target className="w-10 h-10 text-amber-800" />,
       title: 'Innovation',
       description: 'Using the latest techniques and premium products',
     },
@@ -70,7 +70,7 @@ const About = () => {
       </section>
 
       {/* Stats Section */}
-      <section className="bg-gradient-to-r from-pink-600 to-purple-600 py-16">
+      <section className="bg-gradient-to-r from-amber-700 to-amber-600 py-16">
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
             {stats.map((stat, index) => (
@@ -114,19 +114,19 @@ const About = () => {
                 </p>
                 <div className="space-y-4">
                   <div className="flex items-start space-x-3">
-                    <CheckCircle className="w-6 h-6 text-pink-600 flex-shrink-0 mt-1" />
+                    <CheckCircle className="w-6 h-6 text-amber-700 flex-shrink-0 mt-1" />
                     <p className="text-gray-700">Providing world-class beauty services with uncompromising quality</p>
                   </div>
                   <div className="flex items-start space-x-3">
-                    <CheckCircle className="w-6 h-6 text-pink-600 flex-shrink-0 mt-1" />
+                    <CheckCircle className="w-6 h-6 text-amber-700 flex-shrink-0 mt-1" />
                     <p className="text-gray-700">Creating a welcoming, inclusive environment for everyone</p>
                   </div>
                   <div className="flex items-start space-x-3">
-                    <CheckCircle className="w-6 h-6 text-pink-600 flex-shrink-0 mt-1" />
+                    <CheckCircle className="w-6 h-6 text-amber-700 flex-shrink-0 mt-1" />
                     <p className="text-gray-700">Continuously innovating and staying ahead of beauty trends</p>
                   </div>
                   <div className="flex items-start space-x-3">
-                    <CheckCircle className="w-6 h-6 text-pink-600 flex-shrink-0 mt-1" />
+                    <CheckCircle className="w-6 h-6 text-amber-700 flex-shrink-0 mt-1" />
                     <p className="text-gray-700">Building lasting relationships based on trust and exceptional service</p>
                   </div>
                 </div>

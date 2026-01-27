@@ -7,7 +7,7 @@ import { Badge } from '../components/ui/badge';
 const Services = () => {
   const services = [
     {
-      icon: <Scissors className="w-12 h-12 text-pink-600" />,
+      icon: <Scissors className="w-12 h-12 text-amber-700" />,
       title: 'Hair Styling & Cuts',
       description: 'Expert haircuts, styling, and treatments for all hair types',
       price: 'From $45',
@@ -16,7 +16,7 @@ const Services = () => {
       image: 'https://images.unsplash.com/photo-1696835196034-cf22e2b72736?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwxfHxoYWlyJTIwc3R5bGluZyUyMHNhbG9ufGVufDB8fHx8MTc2OTU0NDAwNXww&ixlib=rb-4.1.0&q=85',
     },
     {
-      icon: <Sparkles className="w-12 h-12 text-purple-600" />,
+      icon: <Sparkles className="w-12 h-12 text-amber-800" />,
       title: 'Nail Care',
       description: 'Luxurious manicures and pedicures with premium products',
       price: 'From $35',
@@ -25,7 +25,7 @@ const Services = () => {
       image: 'https://images.unsplash.com/photo-1659036354224-48dd0a9a6b86?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwyfHxoYWlyJTIwc3R5bGluZyUyMHNhbG9ufGVufDB8fHx8MTc2OTU0NDAwNXww&ixlib=rb-4.1.0&q=85',
     },
     {
-      icon: <Palette className="w-12 h-12 text-pink-600" />,
+      icon: <Palette className="w-12 h-12 text-amber-700" />,
       title: 'Makeup Services',
       description: 'Professional makeup for any occasion or event',
       price: 'From $65',
@@ -34,7 +34,7 @@ const Services = () => {
       image: 'https://images.unsplash.com/photo-1762745103094-6760fab8eb50?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwzfHxoYWlyJTIwc3R5bGluZyUyMHNhbG9ufGVufDB8fHx8MTc2OTU0NDAwNXww&ixlib=rb-4.1.0&q=85',
     },
     {
-      icon: <Waves className="w-12 h-12 text-purple-600" />,
+      icon: <Waves className="w-12 h-12 text-amber-800" />,
       title: 'Spa Treatments',
       description: 'Rejuvenating spa services for ultimate relaxation',
       price: 'From $85',
@@ -43,7 +43,7 @@ const Services = () => {
       image: 'https://images.pexels.com/photos/853427/pexels-photo-853427.jpeg',
     },
     {
-      icon: <Star className="w-12 h-12 text-pink-600" />,
+      icon: <Star className="w-12 h-12 text-amber-700" />,
       title: 'Bridal Packages',
       description: 'Complete bridal beauty packages for your special day',
       price: 'From $299',
@@ -52,7 +52,7 @@ const Services = () => {
       image: 'https://images.pexels.com/photos/7755512/pexels-photo-7755512.jpeg',
     },
     {
-      icon: <Sparkles className="w-12 h-12 text-purple-600" />,
+      icon: <Sparkles className="w-12 h-12 text-amber-800" />,
       title: 'Special Packages',
       description: 'Customized beauty packages tailored to your needs',
       price: 'From $150',
@@ -88,7 +88,7 @@ const Services = () => {
           {services.map((service, index) => (
             <Card key={index} className="card-hover overflow-hidden border-0 shadow-lg relative">
               {service.popular && (
-                <Badge className="absolute top-4 right-4 z-10 bg-gradient-to-r from-pink-600 to-purple-600">
+                <Badge className="absolute top-4 right-4 z-10 bg-gradient-to-r from-amber-700 to-amber-600">
                   Popular
                 </Badge>
               )}
@@ -104,7 +104,7 @@ const Services = () => {
                 <h3 className="text-2xl font-bold mb-2">{service.title}</h3>
                 <p className="text-gray-600 mb-4">{service.description}</p>
                 <div className="mb-6">
-                  <p className="text-2xl font-bold text-pink-600">{service.price}</p>
+                  <p className="text-2xl font-bold text-amber-700">{service.price}</p>
                 </div>
                 <div className="space-y-2 mb-6">
                   {service.features.map((feature, idx) => (
@@ -114,7 +114,7 @@ const Services = () => {
                     </div>
                   ))}
                 </div>
-                <Button className="w-full bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700">
+                <Button className="w-full bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700">
                   Book Now
                 </Button>
               </CardContent>
@@ -130,7 +130,7 @@ const Services = () => {
           <p className="text-xl text-gray-600 mb-8">
             Our beauty consultants are here to help you find the perfect service for your needs
           </p>
-          <Button size="lg" className="bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700 text-lg px-8">
+          <Button size="lg" className="bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700 text-lg px-8">
             Schedule a Consultation
           </Button>
         </div>
