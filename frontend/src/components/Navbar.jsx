@@ -47,9 +47,9 @@ const Navbar = () => {
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-sm font-medium transition-colors hover:text-pink-600 ${
+                className={`text-sm font-medium transition-colors hover:text-amber-700 ${
                   location.pathname === link.path
-                    ? 'text-pink-600'
+                    ? 'text-amber-700'
                     : 'text-gray-700'
                 }`}
               >
