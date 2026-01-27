@@ -7,22 +7,22 @@ import { Card, CardContent } from '../components/ui/card';
 const Home = () => {
   const features = [
     {
-      icon: <Star className="w-12 h-12 text-pink-600" />,
+      icon: <Star className="w-12 h-12 text-amber-700" />,
       title: 'Premium Services',
       description: 'Experience luxury beauty treatments with our expert stylists',
     },
     {
-      icon: <Users className="w-12 h-12 text-purple-600" />,
+      icon: <Users className="w-12 h-12 text-amber-800" />,
       title: 'Expert Team',
       description: 'Our certified professionals bring years of experience',
     },
     {
-      icon: <Award className="w-12 h-12 text-pink-600" />,
+      icon: <Award className="w-12 h-12 text-amber-700" />,
       title: 'Award Winning',
       description: 'Recognized for excellence in beauty and customer service',
     },
     {
-      icon: <Heart className="w-12 h-12 text-purple-600" />,
+      icon: <Heart className="w-12 h-12 text-amber-800" />,
       title: 'Customer Love',
       description: 'Join thousands of satisfied customers who trust us',
     },
