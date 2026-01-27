@@ -98,16 +98,19 @@ const Home = () => {
       {/* Hero Section with Parallax */}
       <section
         className="relative h-screen overflow-hidden flex items-center justify-center"
-        style={{
-          backgroundImage: `url('https://images.unsplash.com/photo-1626383137804-ff908d2753a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc2OTU0MzkxMHww&ixlib=rb-4.1.0&q=85')`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          backgroundAttachment: 'fixed',
-          transform: `translateY(${scrollY * 0.5}px)`,
-        }}
       >
+        <div 
+          className="absolute inset-0 w-full h-full"
+          style={{
+            backgroundImage: `url('https://images.unsplash.com/photo-1626383137804-ff908d2753a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc2OTU0MzkxMHww&ixlib=rb-4.1.0&q=85')`,
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            transform: `translateY(${scrollY * 0.5}px)`,
+            willChange: 'transform',
+          }}
+        />
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/50" />
-        <div className="relative z-10 text-center text-white max-w-4xl px-6" style={{ transform: `translateY(${scrollY * 0.3}px)` }}>
+        <div className="relative z-10 text-center text-white max-w-4xl px-6">
           <h1 className="text-6xl md:text-7xl font-normal mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
             Where Beauty<br />Meets Artistry
           </h1>
