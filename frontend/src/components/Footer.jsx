@@ -34,22 +34,22 @@ const Footer = () => {
             <h3 className="text-lg font-semibold mb-4">Quick Links</h3>
             <ul className="space-y-2">
               <li>
-                <Link to="/about" className="text-gray-400 hover:text-pink-500 transition-colors text-sm">
+                <Link to="/about" className="text-gray-400 hover:text-amber-600 transition-colors text-sm">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="text-gray-400 hover:text-pink-500 transition-colors text-sm">
+                <Link to="/services" className="text-gray-400 hover:text-amber-600 transition-colors text-sm">
                   Our Services
                 </Link>
               </li>
               <li>
-                <Link to="/products" className="text-gray-400 hover:text-pink-500 transition-colors text-sm">
+                <Link to="/products" className="text-gray-400 hover:text-amber-600 transition-colors text-sm">
                   Products
                 </Link>
               </li>
               <li>
-                <Link to="/franchise" className="text-gray-400 hover:text-pink-500 transition-colors text-sm">
+                <Link to="/franchise" className="text-gray-400 hover:text-amber-600 transition-colors text-sm">
                   Franchise
                 </Link>
               </li>
