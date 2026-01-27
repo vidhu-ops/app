@@ -84,6 +84,15 @@ const Home = () => {
     { step: '04', title: 'Final Touch', description: 'Perfect styling and finishing touches' },
   ];
 
+  const galleryImages = [
+    'https://images.unsplash.com/photo-1696835196034-cf22e2b72736?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=85',
+    'https://images.unsplash.com/photo-1659036354224-48dd0a9a6b86?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=85',
+    'https://images.unsplash.com/photo-1762745103094-6760fab8eb50?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=85',
+    'https://images.unsplash.com/photo-1626383137804-ff908d2753a2?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=85',
+    'https://images.unsplash.com/photo-1637777277435-3c44f82fd0c9?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=85',
+    'https://images.unsplash.com/photo-1746723378067-83a345ff3160?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=85',
+  ];
+
   return (
     <div>
       {/* Hero Section with Parallax */}
@@ -159,35 +168,39 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Services Preview */}
+      {/* Services Preview with Window/Arch Frames */}
       <section className="section-container bg-white">
         <h2 className="section-title">Our Signature Services</h2>
         <p className="section-subtitle">
           Carefully curated treatments designed to bring out your best
         </p>
-        <div className="grid-3">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mt-12">
           {services.map((service, index) => (
-            <Card key={index} className="card-hover overflow-hidden border-0 shadow-sm rounded-3xl group">
-              <div className="h-80 overflow-hidden relative">
+            <div key={index} className="group">
+              {/* Arch/Window Frame Container */}
+              <div className="relative mb-8 overflow-hidden" style={{
+                borderRadius: '200px 200px 20px 20px',
+                aspectRatio: '3/4',
+              }}>
                 <img
                   src={service.image}
                   alt={service.title}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
-                <div className="absolute top-6 right-6 bg-white/95 backdrop-blur-sm px-6 py-3 rounded-full">
+                <div className="absolute top-6 right-6 bg-white/95 backdrop-blur-sm px-6 py-3 rounded-full shadow-sm">
                   <p className="text-sm font-medium text-stone-800" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.price}</p>
                 </div>
               </div>
-              <CardContent className="p-8 bg-white">
-                <h3 className="text-xl font-normal mb-3 text-stone-700" style={{ fontFamily: 'Playfair Display, serif' }}>{service.title}</h3>
+              <div className="text-center">
+                <h3 className="text-2xl font-normal mb-3 text-stone-700" style={{ fontFamily: 'Playfair Display, serif' }}>{service.title}</h3>
                 <p className="text-stone-600 mb-6 leading-relaxed font-normal text-sm" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.description}</p>
                 <Link to="/services">
-                  <Button variant="outline" className="w-full border-stone-300 text-stone-700 hover:bg-stone-100 hover:text-stone-800 rounded-full font-normal transition-all duration-300" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+                  <Button variant="outline" className="border-stone-300 text-stone-700 hover:bg-stone-100 hover:text-stone-800 rounded-full font-normal transition-all duration-300 px-8" style={{ fontFamily: 'Montserrat, sans-serif' }}>
                     Learn More
                   </Button>
                 </Link>
-              </CardContent>
-            </Card>
+              </div>
+            </div>
           ))}
         </div>
       </section>
@@ -235,19 +248,26 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Gallery Section */}
+      {/* Gallery Section with Window/Arch Frames */}
       <section className="py-20 bg-stone-50">
         <div className="max-w-7xl mx-auto px-6">
           <h2 className="section-title">Our Work</h2>
           <p className="section-subtitle">
             A glimpse into the artistry and transformations we create
           </p>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
-            {[1, 2, 3, 4, 5, 6, 7, 8].map((item) => (
-              <div key={item} className="aspect-square overflow-hidden rounded-2xl group cursor-pointer">
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-8 mt-12">
+            {galleryImages.map((image, index) => (
+              <div 
+                key={index} 
+                className="overflow-hidden group cursor-pointer"
+                style={{
+                  borderRadius: '150px 150px 20px 20px',
+                  aspectRatio: '3/4',
+                }}
+              >
                 <img
-                  src={`https://images.unsplash.com/photo-${item === 1 ? '1696835196034-cf22e2b72736' : item === 2 ? '1659036354224-48dd0a9a6b86' : item === 3 ? '1762745103094-6760fab8eb50' : item === 4 ? '1626383137804-ff908d2753a2' : item === 5 ? '1637777277435-3c44f82fd0c9' : item === 6 ? '1746723378067-83a345ff3160' : item === 7 ? '1696835196034-cf22e2b72736' : '1659036354224-48dd0a9a6b86'}?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=85`}
-                  alt={`Gallery ${item}`}
+                  src={image}
+                  alt={`Gallery ${index + 1}`}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
               </div>
