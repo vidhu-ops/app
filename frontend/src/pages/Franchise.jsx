@@ -1,0 +1,273 @@
+import React from 'react';
+import { Building2, TrendingUp, MapPin, Users, DollarSign, CheckCircle, FileText, Phone } from 'lucide-react';
+import { Card, CardContent } from '../components/ui/card';
+import { Button } from '../components/ui/button';
+import { Input } from '../components/ui/input';
+import { Textarea } from '../components/ui/textarea';
+import { Label } from '../components/ui/label';
+import { Link } from 'react-router-dom';
+
+const Franchise = () => {
+  const advantages = [
+    {
+      icon: <Building2 className="w-10 h-10 text-pink-600" />,
+      title: 'Proven Business Model',
+      description: 'Tested and refined operations with a track record of success',
+    },
+    {
+      icon: <TrendingUp className="w-10 h-10 text-purple-600" />,
+      title: 'Strong ROI',
+      description: 'Average 35% profit margins with 18-month break-even period',
+    },
+    {
+      icon: <MapPin className="w-10 h-10 text-pink-600" />,
+      title: 'Territory Protection',
+      description: 'Exclusive geographic rights to minimize competition',
+    },
+    {
+      icon: <Users className="w-10 h-10 text-purple-600" />,
+      title: 'Marketing Support',
+      description: 'National and local marketing campaigns to drive customers',
+    },
+  ];
+
+  const requirements = [
+    'Minimum liquid capital of $100,000',
+    'Net worth of at least $300,000',
+    'Passion for beauty and customer service',
+    'Business management experience (preferred)',
+    'Commitment to brand standards',
+    'Available for 2-8 week training program',
+  ];
+
+  const included = [
+    'Complete business setup assistance',
+    'Site selection and lease negotiation',
+    'Salon design and layout planning',
+    'Equipment and product sourcing',
+    'Comprehensive training program',
+    'Marketing and branding materials',
+    'Ongoing operational support',
+    'Technology and booking systems',
+    'Quality control standards',
+    'Staff recruitment guidance',
+  ];
+
+  return (
+    <div className="page-container">
+      {/* Hero Section */}
+      <section
+        className="relative h-96 flex items-center justify-center"
+        style={{
+          backgroundImage: `url('https://images.unsplash.com/photo-1626383137804-ff908d2753a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc2OTU0MzkxMHww&ixlib=rb-4.1.0&q=85')`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+        }}
+      >
+        <div className="absolute inset-0 bg-black/60" />
+        <div className="relative z-10 text-center text-white px-4">
+          <Building2 className="w-16 h-16 mx-auto mb-4" />
+          <h1 className="text-5xl font-bold mb-4">Franchise Opportunities</h1>
+          <p className="text-xl max-w-2xl mx-auto">
+            Join the fastest-growing beauty salon franchise and build a profitable business
+          </p>
+        </div>
+      </section>
+
+      {/* Overview Section */}
+      <section className="section-container">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="section-title">Franchise Overview</h2>
+          <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
+            <p>
+              Loca Beauty Spot is expanding! We're seeking ambitious entrepreneurs who share our passion for beauty and excellence. As a franchisee, you'll gain access to our proven business model, comprehensive support systems, and established brand reputation—everything you need to build a successful beauty salon business.
+            </p>
+            <p>
+              With over 50 successful locations and a decade of industry experience, we've perfected the art of salon operations. Our franchisees benefit from economies of scale in purchasing, collective marketing power, and ongoing innovations in service delivery and customer experience.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Advantages Section */}
+      <section className="section-container bg-gray-50">
+        <h2 className="section-title">Franchise Advantages</h2>
+        <p className="section-subtitle">
+          Why Loca Beauty Spot is the right franchise choice
+        </p>
+        <div className="grid-2">
+          {advantages.map((advantage, index) => (
+            <Card key={index} className="card-hover border-0 shadow-lg">
+              <CardContent className="p-8">
+                <div className="mb-4">{advantage.icon}</div>
+                <h3 className="text-2xl font-bold mb-3">{advantage.title}</h3>
+                <p className="text-gray-600">{advantage.description}</p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </section>
+
+      {/* Investment Details */}
+      <section className="section-container">
+        <h2 className="section-title">Investment Details</h2>
+        <div className="max-w-5xl mx-auto">
+          <Card className="border-0 shadow-xl">
+            <CardContent className="p-8">
+              <div className="grid md:grid-cols-2 gap-8">
+                <div>
+                  <h3 className="text-2xl font-bold mb-6 flex items-center">
+                    <DollarSign className="w-8 h-8 text-pink-600 mr-2" />
+                    Financial Requirements
+                  </h3>
+                  <div className="space-y-4">
+                    {requirements.map((req, index) => (
+                      <div key={index} className="flex items-start space-x-3">
+                        <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-1" />
+                        <span className="text-gray-700">{req}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+                <div>
+                  <h3 className="text-2xl font-bold mb-6 flex items-center">
+                    <FileText className="w-8 h-8 text-purple-600 mr-2" />
+                    What's Included
+                  </h3>
+                  <div className="space-y-4">
+                    {included.slice(0, 6).map((item, index) => (
+                      <div key={index} className="flex items-start space-x-3">
+                        <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-1" />
+                        <span className="text-gray-700">{item}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Cost Breakdown */}
+      <section className="section-container bg-gray-50">
+        <h2 className="section-title">Investment Breakdown</h2>
+        <div className="max-w-4xl mx-auto">
+          <Card className="border-0 shadow-xl">
+            <CardContent className="p-8">
+              <div className="space-y-4">
+                <div className="flex justify-between items-center py-4 border-b">
+                  <span className="font-semibold text-lg">Initial Franchise Fee</span>
+                  <span className="text-xl font-bold text-pink-600">$45,000</span>
+                </div>
+                <div className="flex justify-between items-center py-4 border-b">
+                  <span className="font-semibold text-lg">Equipment & Furniture</span>
+                  <span className="text-xl font-bold text-pink-600">$80,000 - $120,000</span>
+                </div>
+                <div className="flex justify-between items-center py-4 border-b">
+                  <span className="font-semibold text-lg">Leasehold Improvements</span>
+                  <span className="text-xl font-bold text-pink-600">$60,000 - $90,000</span>
+                </div>
+                <div className="flex justify-between items-center py-4 border-b">
+                  <span className="font-semibold text-lg">Initial Inventory</span>
+                  <span className="text-xl font-bold text-pink-600">$20,000 - $30,000</span>
+                </div>
+                <div className="flex justify-between items-center py-4 border-b">
+                  <span className="font-semibold text-lg">Working Capital</span>
+                  <span className="text-xl font-bold text-pink-600">$25,000 - $40,000</span>
+                </div>
+                <div className="flex justify-between items-center py-6 bg-gradient-to-r from-pink-50 to-purple-50 -mx-8 px-8 mt-4">
+                  <span className="font-bold text-xl">Total Investment Range</span>
+                  <span className="text-2xl font-bold bg-gradient-to-r from-pink-600 to-purple-600 bg-clip-text text-transparent">
+                    $230,000 - $325,000
+                  </span>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Application Form */}
+      <section className="section-container">
+        <h2 className="section-title">Request Franchise Information</h2>
+        <p className="section-subtitle">
+          Fill out the form below and our franchise team will contact you
+        </p>
+        <Card className="max-w-3xl mx-auto border-0 shadow-xl">
+          <CardContent className="p-8">
+            <form className="space-y-6">
+              <div className="grid md:grid-cols-2 gap-6">
+                <div className="space-y-2">
+                  <Label htmlFor="firstName">First Name *</Label>
+                  <Input id="firstName" placeholder="John" required />
+                </div>
+                <div className="space-y-2">
+                  <Label htmlFor="lastName">Last Name *</Label>
+                  <Input id="lastName" placeholder="Doe" required />
+                </div>
+              </div>
+              <div className="grid md:grid-cols-2 gap-6">
+                <div className="space-y-2">
+                  <Label htmlFor="email">Email *</Label>
+                  <Input id="email" type="email" placeholder="john@example.com" required />
+                </div>
+                <div className="space-y-2">
+                  <Label htmlFor="phone">Phone Number *</Label>
+                  <Input id="phone" type="tel" placeholder="(555) 123-4567" required />
+                </div>
+              </div>
+              <div className="space-y-2">
+                <Label htmlFor="location">Preferred Location</Label>
+                <Input id="location" placeholder="City, State" />
+              </div>
+              <div className="space-y-2">
+                <Label htmlFor="capital">Available Capital</Label>
+                <Input id="capital" placeholder="$100,000" />
+              </div>
+              <div className="space-y-2">
+                <Label htmlFor="experience">Business Experience</Label>
+                <Textarea id="experience" placeholder="Tell us about your business background..." rows={4} />
+              </div>
+              <div className="space-y-2">
+                <Label htmlFor="message">Additional Information</Label>
+                <Textarea id="message" placeholder="Any questions or comments..." rows={4} />
+              </div>
+              <Button
+                type="submit"
+                size="lg"
+                className="w-full bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700"
+              >
+                Submit Application
+              </Button>
+            </form>
+          </CardContent>
+        </Card>
+      </section>
+
+      {/* CTA Section */}
+      <section className="bg-gradient-to-r from-pink-600 to-purple-600 py-20">
+        <div className="max-w-4xl mx-auto text-center px-4 text-white">
+          <Phone className="w-16 h-16 mx-auto mb-6" />
+          <h2 className="text-4xl font-bold mb-4">Have Questions?</h2>
+          <p className="text-xl mb-8 opacity-90">
+            Our franchise development team is ready to answer all your questions
+          </p>
+          <div className="space-y-3">
+            <p className="text-2xl font-bold">Call us: +1 (555) 123-4567</p>
+            <p className="text-xl">Email: franchise@locabeautyspot.com</p>
+          </div>
+          <div className="mt-8">
+            <Link to="/contact">
+              <Button size="lg" className="bg-white text-pink-600 hover:bg-gray-100">
+                Contact Our Team
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default Franchise;
