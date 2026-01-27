@@ -129,14 +129,14 @@ const Home = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="bg-gradient-to-r from-pink-600 to-purple-600 text-white py-20">
+      <section className="bg-gradient-to-r from-amber-700 to-amber-600 text-white py-20">
         <div className="max-w-4xl mx-auto text-center px-4">
           <h2 className="text-4xl font-bold mb-6">Ready to Transform Your Look?</h2>
           <p className="text-xl mb-8 opacity-90">
             Book your appointment today and experience the Loca Beauty Spot difference
           </p>
           <Link to="/contact">
-            <Button size="lg" className="bg-white text-pink-600 hover:bg-gray-100 text-lg px-8">
+            <Button size="lg" className="bg-white text-amber-700 hover:bg-gray-100 text-lg px-8">
               Contact Us Now <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
           </Link>
