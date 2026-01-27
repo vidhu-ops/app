@@ -10,7 +10,7 @@ const Footer = () => {
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
-              <Sparkles className="w-8 h-8 text-pink-500" />
+              <Sparkles className="w-8 h-8 text-amber-600" />
               <span className="text-xl font-bold">Loca Beauty Spot</span>
             </div>
             <p className="text-gray-400 text-sm">
