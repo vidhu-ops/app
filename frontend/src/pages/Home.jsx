@@ -219,19 +219,19 @@ const Home = () => {
       </section>
 
       {/* Process Section */}
-      <section className="section-container bg-stone-50">
-        <h2 className="section-title">Your Journey With Us</h2>
-        <p className="section-subtitle">
+      <section className="section-container" style={{ background: 'linear-gradient(135deg, #d4a574 0%, #c9956d 100%)' }}>
+        <h2 className="section-title text-white">Your Journey With Us</h2>
+        <p className="section-subtitle text-white opacity-90">
           A seamless experience from booking to transformation
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
           {process.map((item, index) => (
             <div key={index} className="text-center">
               <div className="bg-white rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 shadow-sm">
-                <span className="text-2xl font-normal text-stone-700" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{item.step}</span>
+                <span className="text-2xl font-normal" style={{ fontFamily: 'Cormorant Garamond, serif', color: '#8b6f47' }}>{item.step}</span>
               </div>
-              <h3 className="text-lg font-normal mb-3 text-stone-800" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{item.title}</h3>
-              <p className="text-sm text-stone-600" style={{ fontFamily: 'Montserrat, sans-serif' }}>{item.description}</p>
+              <h3 className="text-lg font-normal mb-3 text-white" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{item.title}</h3>
+              <p className="text-sm text-white opacity-90" style={{ fontFamily: 'Montserrat, sans-serif' }}>{item.description}</p>
             </div>
           ))}
         </div>
