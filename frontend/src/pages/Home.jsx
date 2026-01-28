@@ -163,7 +163,7 @@ const Home = () => {
       </section>
 
       {/* Features Section */}
-      <section className="section-container bg-stone-50">
+      <section className="section-container" style={{ background: 'linear-gradient(135deg, #f5ebe0 0%, #e3d5ca 100%)' }}>
         <h2 className="section-title">Why Choose Us</h2>
         <p className="section-subtitle">
           Experience the difference with our premium beauty services
@@ -172,8 +172,8 @@ const Home = () => {
           {features.map((feature, index) => (
             <Card key={index} className="card-hover border-0 shadow-sm bg-white rounded-3xl overflow-hidden items-center">
               <CardContent className="p-10 text-center">
-                <div className="flex justify-center mb-6 bg-stone-100 w-20 h-20 rounded-full items-center mx-auto">{feature.icon}</div>
-                <h3 className="text-xl font-normal mb-3 text-stone-700" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{feature.title}</h3>
+                <div className="flex justify-center mb-6 w-20 h-20 rounded-full items-center mx-auto" style={{ background: 'linear-gradient(135deg, #c87941 0%, #d4a373 100%)' }}>{feature.icon}</div>
+                <h3 className="text-xl font-normal mb-3" style={{ fontFamily: 'Cormorant Garamond, serif', color: '#8b6f47' }}>{feature.title}</h3>
                 <p className="text-stone-600 leading-relaxed font-normal text-sm" style={{ fontFamily: 'Montserrat, sans-serif' }}>{feature.description}</p>
               </CardContent>
             </Card>
