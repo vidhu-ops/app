@@ -24,25 +24,30 @@ code {
         --card-foreground: 25 15% 30%;
         --popover: 0 0% 100%;
         --popover-foreground: 25 15% 30%;
-        --primary: 25 35% 70%;
-        --primary-foreground: 25 15% 30%;
-        --secondary: 25 30% 92%;
+        --primary: 28 45% 55%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 35 35% 88%;
         --secondary-foreground: 25 15% 30%;
-        --muted: 25 25% 95%;
+        --muted: 32 30% 92%;
         --muted-foreground: 25 12% 50%;
-        --accent: 25 40% 80%;
+        --accent: 28 50% 70%;
         --accent-foreground: 25 15% 30%;
         --destructive: 0 84.2% 60.2%;
         --destructive-foreground: 0 0% 98%;
-        --border: 25 20% 90%;
-        --input: 25 20% 92%;
-        --ring: 25 35% 70%;
+        --border: 30 20% 88%;
+        --input: 30 20% 90%;
+        --ring: 28 45% 55%;
         --chart-1: 30 70% 60%;
         --chart-2: 35 50% 50%;
         --chart-3: 25 45% 40%;
         --chart-4: 40 60% 65%;
         --chart-5: 35 55% 55%;
         --radius: 2rem;
+        --terracotta: 12 65% 55%;
+        --olive: 80 30% 45%;
+        --sand: 40 40% 80%;
+        --clay: 25 50% 60%;
+        --sage: 100 20% 70%;
     }
     .dark {
         --background: 0 0% 3.9%;
