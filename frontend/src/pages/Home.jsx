@@ -121,7 +121,7 @@ const Home = () => {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/50" />
         <div className="relative z-10 text-center text-white max-w-4xl px-6">
-          <h1 className="text-6xl md:text-7xl font-normal mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
+          <h1 className="text-6xl md:text-7xl font-normal mb-6" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
             Where Beauty<br />Meets Artistry
           </h1>
           <p className="text-lg md:text-xl mb-12 font-normal opacity-95" style={{ fontFamily: 'Montserrat, sans-serif' }}>
@@ -153,7 +153,7 @@ const Home = () => {
       <section className="section-container bg-white">
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-sm text-stone-500 mb-4 tracking-widest uppercase" style={{ fontFamily: 'Montserrat, sans-serif' }}>Welcome to</p>
-          <h2 className="text-4xl md:text-5xl font-normal mb-6 text-stone-800" style={{ fontFamily: 'Playfair Display, serif' }}>
+          <h2 className="text-4xl md:text-5xl font-normal mb-6 text-stone-800" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
             Loca Nails
           </h2>
           <p className="text-base text-stone-600 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
@@ -173,7 +173,7 @@ const Home = () => {
             <Card key={index} className="card-hover border-0 shadow-sm bg-white rounded-3xl overflow-hidden items-center">
               <CardContent className="p-10 text-center">
                 <div className="flex justify-center mb-6 bg-stone-100 w-20 h-20 rounded-full items-center mx-auto">{feature.icon}</div>
-                <h3 className="text-xl font-normal mb-3 text-stone-700" style={{ fontFamily: 'Playfair Display, serif' }}>{feature.title}</h3>
+                <h3 className="text-xl font-normal mb-3 text-stone-700" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{feature.title}</h3>
                 <p className="text-stone-600 leading-relaxed font-normal text-sm" style={{ fontFamily: 'Montserrat, sans-serif' }}>{feature.description}</p>
               </CardContent>
             </Card>
@@ -205,7 +205,7 @@ const Home = () => {
                 </div>
               </div>
               <div className="text-center">
-                <h3 className="text-2xl font-normal mb-3 text-stone-700" style={{ fontFamily: 'Playfair Display, serif' }}>{service.title}</h3>
+                <h3 className="text-2xl font-normal mb-3 text-stone-700" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{service.title}</h3>
                 <p className="text-stone-600 mb-6 leading-relaxed font-normal text-sm" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.description}</p>
                 <Link to="/services">
                   <Button variant="outline" className="border-stone-300 text-stone-700 hover:bg-stone-100 hover:text-stone-800 rounded-full font-normal transition-all duration-300 px-8" style={{ fontFamily: 'Montserrat, sans-serif' }}>
@@ -228,9 +228,9 @@ const Home = () => {
           {process.map((item, index) => (
             <div key={index} className="text-center">
               <div className="bg-white rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6 shadow-sm">
-                <span className="text-2xl font-normal text-stone-700" style={{ fontFamily: 'Playfair Display, serif' }}>{item.step}</span>
+                <span className="text-2xl font-normal text-stone-700" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{item.step}</span>
               </div>
-              <h3 className="text-lg font-normal mb-3 text-stone-800" style={{ fontFamily: 'Playfair Display, serif' }}>{item.title}</h3>
+              <h3 className="text-lg font-normal mb-3 text-stone-800" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{item.title}</h3>
               <p className="text-sm text-stone-600" style={{ fontFamily: 'Montserrat, sans-serif' }}>{item.description}</p>
             </div>
           ))}
@@ -252,7 +252,7 @@ const Home = () => {
                   "{testimonial.text}"
                 </p>
                 <div>
-                  <p className="font-normal text-stone-800 mb-1" style={{ fontFamily: 'Playfair Display, serif' }}>{testimonial.author}</p>
+                  <p className="font-normal text-stone-800 mb-1" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{testimonial.author}</p>
                   <p className="text-sm text-stone-500" style={{ fontFamily: 'Montserrat, sans-serif' }}>{testimonial.role}</p>
                 </div>
               </CardContent>
@@ -292,7 +292,7 @@ const Home = () => {
       {/* CTA Section */}
       <section className="bg-stone-800 text-white py-24">
         <div className="max-w-4xl mx-auto text-center px-6">
-          <h2 className="text-4xl md:text-5xl font-normal mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
+          <h2 className="text-4xl md:text-5xl font-normal mb-6" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
             Ready to Experience the Difference?
           </h2>
           <p className="text-base mb-12 font-normal leading-relaxed opacity-90" style={{ fontFamily: 'Montserrat, sans-serif' }}>

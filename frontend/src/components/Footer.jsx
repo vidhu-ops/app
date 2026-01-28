@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
           {/* Brand */}
           <div className="space-y-6">
-            <span className="text-2xl font-normal text-stone-700" style={{ fontFamily: 'Playfair Display, serif' }}>
+            <span className="text-2xl font-normal text-stone-700" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
               The <span className="font-semibold">HAIR STUDIO</span>
             </span>
             <p className="text-stone-600 text-sm leading-relaxed font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>
@@ -30,7 +30,7 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-base font-normal mb-6 text-stone-700" style={{ fontFamily: 'Playfair Display, serif' }}>Quick Links</h3>
+            <h3 className="text-base font-normal mb-6 text-stone-700" style={{ fontFamily: 'Cormorant Garamond, serif' }}>Quick Links</h3>
             <ul className="space-y-3">
               <li>
                 <Link to="/about" className="text-stone-600 hover:text-stone-800 transition-colors text-sm font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>
@@ -57,7 +57,7 @@ const Footer = () => {
 
           {/* Services */}
           <div>
-            <h3 className="text-base font-normal mb-6 text-stone-700" style={{ fontFamily: 'Playfair Display, serif' }}>Services</h3>
+            <h3 className="text-base font-normal mb-6 text-stone-700" style={{ fontFamily: 'Cormorant Garamond, serif' }}>Services</h3>
             <ul className="space-y-3">
               <li className="text-stone-600 text-sm font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>Hair Styling</li>
               <li className="text-stone-600 text-sm font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>Nail Care</li>
@@ -68,7 +68,7 @@ const Footer = () => {
 
           {/* Contact */}
           <div>
-            <h3 className="text-base font-normal mb-6 text-stone-700" style={{ fontFamily: 'Playfair Display, serif' }}>Contact Us</h3>
+            <h3 className="text-base font-normal mb-6 text-stone-700" style={{ fontFamily: 'Cormorant Garamond, serif' }}>Contact Us</h3>
             <ul className="space-y-4">
               <li className="flex items-start space-x-3 text-sm">
                 <Phone className="w-5 h-5 text-stone-500 flex-shrink-0" />

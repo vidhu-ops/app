@@ -36,7 +36,7 @@ const Navbar = () => {
         <div className="flex justify-between items-center">
           {/* Logo */}
           <Link to="/" className="flex items-center group">
-            <span className={`text-2xl font-normal transition-colors ${scrolled ? 'text-stone-700' : 'text-white'}`} style={{ fontFamily: 'Playfair Display, serif' }}>
+            <span className={`text-2xl font-normal transition-colors ${scrolled ? 'text-stone-700' : 'text-white'}`} style={{ fontFamily: 'Cormorant Garamond, serif' }}>
               LOCA NAILS
             </span>
           </Link>

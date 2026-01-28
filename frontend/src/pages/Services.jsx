@@ -75,7 +75,7 @@ const Services = () => {
       >
         <div className="absolute inset-0 bg-black/40" />
         <div className="relative z-10 text-center text-white px-4">
-          <h1 className="text-5xl md:text-6xl font-normal mb-4" style={{ fontFamily: 'Playfair Display, serif' }}>Our Services</h1>
+          <h1 className="text-5xl md:text-6xl font-normal mb-4" style={{ fontFamily: 'Cormorant Garamond, serif' }}>Our Services</h1>
           <p className="text-lg max-w-2xl mx-auto font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             Discover our comprehensive range of beauty services designed to make you look and feel amazing
           </p>
@@ -108,7 +108,7 @@ const Services = () => {
               </div>
               <div className="text-center">
                 <div className="text-4xl mb-4">{service.icon}</div>
-                <h3 className="text-2xl font-normal mb-3 text-stone-700" style={{ fontFamily: 'Playfair Display, serif' }}>{service.title}</h3>
+                <h3 className="text-2xl font-normal mb-3 text-stone-700" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{service.title}</h3>
                 <p className="text-stone-600 mb-6 text-sm" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.description}</p>
                 <div className="space-y-2 mb-8 text-left max-w-xs mx-auto">
                   {service.features.map((feature, idx) => (
@@ -130,7 +130,7 @@ const Services = () => {
       {/* CTA Section */}
       <section className="bg-stone-50 py-20">
         <div className="max-w-4xl mx-auto text-center px-4">
-          <h2 className="text-4xl font-normal mb-6 text-stone-800" style={{ fontFamily: 'Playfair Display, serif' }}>Not Sure Which Service to Choose?</h2>
+          <h2 className="text-4xl font-normal mb-6 text-stone-800" style={{ fontFamily: 'Cormorant Garamond, serif' }}>Not Sure Which Service to Choose?</h2>
           <p className="text-lg text-stone-600 mb-8" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             Our beauty consultants are here to help you find the perfect service for your needs
           </p>

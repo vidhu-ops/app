@@ -67,7 +67,7 @@ const About = () => {
       >
         <div className="absolute inset-0 bg-black/40" />
         <div className="relative z-10 text-center text-white">
-          <h1 className="text-5xl md:text-6xl font-normal mb-4" style={{ fontFamily: 'Playfair Display, serif' }}>About Us</h1>
+          <h1 className="text-5xl md:text-6xl font-normal mb-4" style={{ fontFamily: 'Cormorant Garamond, serif' }}>About Us</h1>
           <p className="text-lg" style={{ fontFamily: 'Montserrat, sans-serif' }}>Discover Our Story and Values</p>
         </div>
       </section>
@@ -76,7 +76,7 @@ const About = () => {
       <section className="section-container bg-white">
         <div className="max-w-4xl mx-auto">
           <p className="text-sm text-stone-500 mb-4 tracking-widest uppercase text-center" style={{ fontFamily: 'Montserrat, sans-serif' }}>Our Journey</p>
-          <h2 className="text-4xl md:text-5xl font-normal mb-8 text-stone-800 text-center" style={{ fontFamily: 'Playfair Display, serif' }}>Our Story</h2>
+          <h2 className="text-4xl md:text-5xl font-normal mb-8 text-stone-800 text-center" style={{ fontFamily: 'Cormorant Garamond, serif' }}>Our Story</h2>
           <div className="space-y-6 text-base text-stone-600 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             <p>
               Founded in 2014, Loca Beauty Spot began with a simple vision: to create a beauty sanctuary where every client feels valued, pampered, and absolutely stunning. What started as a small salon has grown into a beloved beauty destination, serving thousands of satisfied clients across multiple locations.
@@ -97,7 +97,7 @@ const About = () => {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
             {stats.map((stat, index) => (
               <div key={index} className="space-y-2">
-                <div className="text-5xl font-normal" style={{ fontFamily: 'Playfair Display, serif' }}>{stat.number}</div>
+                <div className="text-5xl font-normal" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{stat.number}</div>
                 <div className="text-base opacity-90" style={{ fontFamily: 'Montserrat, sans-serif' }}>{stat.label}</div>
               </div>
             ))}
@@ -116,7 +116,7 @@ const About = () => {
             <Card key={index} className="card-hover border-0 shadow-sm bg-white rounded-3xl">
               <CardContent className="p-10 text-center">
                 <div className="flex justify-center mb-6 bg-stone-100 w-20 h-20 rounded-full items-center mx-auto">{value.icon}</div>
-                <h3 className="text-xl font-normal mb-3 text-stone-700" style={{ fontFamily: 'Playfair Display, serif' }}>{value.title}</h3>
+                <h3 className="text-xl font-normal mb-3 text-stone-700" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{value.title}</h3>
                 <p className="text-stone-600 text-sm" style={{ fontFamily: 'Montserrat, sans-serif' }}>{value.description}</p>
               </CardContent>
             </Card>
@@ -127,7 +127,7 @@ const About = () => {
       {/* Mission Section */}
       <section className="section-container bg-white">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-normal mb-8 text-stone-800 text-center" style={{ fontFamily: 'Playfair Display, serif' }}>Our Mission</h2>
+          <h2 className="text-4xl font-normal mb-8 text-stone-800 text-center" style={{ fontFamily: 'Cormorant Garamond, serif' }}>Our Mission</h2>
           <Card className="border-0 shadow-sm rounded-3xl bg-stone-50">
             <CardContent className="p-12">
               <div className="space-y-6">
@@ -178,7 +178,7 @@ const About = () => {
                 />
               </div>
               <div className="text-center">
-                <h3 className="text-xl font-normal mb-1 text-stone-800" style={{ fontFamily: 'Playfair Display, serif' }}>{member.name}</h3>
+                <h3 className="text-xl font-normal mb-1 text-stone-800" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{member.name}</h3>
                 <p className="text-stone-600 text-sm mb-2" style={{ fontFamily: 'Montserrat, sans-serif' }}>{member.role}</p>
                 <p className="text-stone-500 text-sm" style={{ fontFamily: 'Montserrat, sans-serif' }}>{member.description}</p>
               </div>

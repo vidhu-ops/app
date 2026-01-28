@@ -80,7 +80,7 @@ const Contact = () => {
         <div className="absolute inset-0 bg-black/40" />
         <div className="relative z-10 text-center text-white px-4">
           <MessageSquare className="w-16 h-16 mx-auto mb-4" />
-          <h1 className="text-5xl md:text-6xl font-normal mb-4" style={{ fontFamily: 'Playfair Display, serif' }}>Contact Us</h1>
+          <h1 className="text-5xl md:text-6xl font-normal mb-4" style={{ fontFamily: 'Cormorant Garamond, serif' }}>Contact Us</h1>
           <p className="text-lg max-w-2xl mx-auto" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             Get in touch with us for appointments, inquiries, or just to say hello
           </p>
@@ -94,7 +94,7 @@ const Contact = () => {
             <Card key={index} className="card-hover border-0 shadow-sm rounded-3xl bg-stone-50">
               <CardContent className="p-8 text-center">
                 <div className="flex justify-center mb-4 bg-stone-100 w-20 h-20 rounded-full items-center mx-auto">{info.icon}</div>
-                <h3 className="text-lg font-normal mb-3 text-stone-800" style={{ fontFamily: 'Playfair Display, serif' }}>{info.title}</h3>
+                <h3 className="text-lg font-normal mb-3 text-stone-800" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{info.title}</h3>
                 {info.details.map((detail, idx) => (
                   <p key={idx} className="text-stone-600 text-sm mb-1" style={{ fontFamily: 'Montserrat, sans-serif' }}>
                     {detail}
@@ -112,7 +112,7 @@ const Contact = () => {
         <div className="grid lg:grid-cols-2 gap-12">
           {/* Contact Form */}
           <div>
-            <h2 className="text-3xl font-normal mb-4 text-stone-800" style={{ fontFamily: 'Playfair Display, serif' }}>Send Us a Message</h2>
+            <h2 className="text-3xl font-normal mb-4 text-stone-800" style={{ fontFamily: 'Cormorant Garamond, serif' }}>Send Us a Message</h2>
             <p className="text-stone-600 mb-8" style={{ fontFamily: 'Montserrat, sans-serif' }}>
               Fill out the form below and our team will get back to you within 24 hours
             </p>
@@ -197,7 +197,7 @@ const Contact = () => {
 
           {/* Map & Additional Info */}
           <div>
-            <h2 className="text-3xl font-normal mb-4 text-stone-800" style={{ fontFamily: 'Playfair Display, serif' }}>Visit Our Salon</h2>
+            <h2 className="text-3xl font-normal mb-4 text-stone-800" style={{ fontFamily: 'Cormorant Garamond, serif' }}>Visit Our Salon</h2>
             <p className="text-stone-600 mb-8" style={{ fontFamily: 'Montserrat, sans-serif' }}>
               Experience luxury and professionalism at our beautiful salon location
             </p>
@@ -223,7 +223,7 @@ const Contact = () => {
             {/* Quick Contact Card */}
             <Card className="border-0 shadow-sm rounded-3xl bg-white">
               <CardContent className="p-8">
-                <h3 className="text-2xl font-normal mb-4 text-stone-800" style={{ fontFamily: 'Playfair Display, serif' }}>Need Immediate Assistance?</h3>
+                <h3 className="text-2xl font-normal mb-4 text-stone-800" style={{ fontFamily: 'Cormorant Garamond, serif' }}>Need Immediate Assistance?</h3>
                 <p className="text-stone-600 mb-6" style={{ fontFamily: 'Montserrat, sans-serif' }}>
                   For urgent inquiries or same-day appointments, please call us directly
                 </p>
