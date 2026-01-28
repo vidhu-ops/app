@@ -262,10 +262,10 @@ const Home = () => {
       </section>
 
       {/* Gallery Section with Window/Arch Frames */}
-      <section className="py-20 bg-stone-50">
+      <section className="py-20" style={{ background: 'linear-gradient(135deg, #a8956e 0%, #b8a07a 100%)' }}>
         <div className="max-w-7xl mx-auto px-6">
-          <h2 className="section-title">Our Work</h2>
-          <p className="section-subtitle">
+          <h2 className="section-title text-white">Our Work</h2>
+          <p className="section-subtitle text-white opacity-90">
             A glimpse into the artistry and transformations we create
           </p>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-8 mt-12">
