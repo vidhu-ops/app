@@ -36,6 +36,16 @@ const Home = () => {
       title: 'Customer Love',
       description: 'Join thousands of satisfied customers who trust us',
     },
+    {
+      icon: <Quote className="w-10 h-10 text-stone-600" />,
+      title: 'Extensive Options',
+      description: 'We have various nail related and buisness opportunities',
+    },
+    {
+      icon: <Star className="w-10 h-10 text-stone-600" />,
+      title: 'Timely Discounts and Loyalty',
+      description: 'We do fun discounts for students and loyalties too',
+    },
   ];
 
   const services = [
@@ -144,7 +154,7 @@ const Home = () => {
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-sm text-stone-500 mb-4 tracking-widest uppercase" style={{ fontFamily: 'Montserrat, sans-serif' }}>Welcome to</p>
           <h2 className="text-4xl md:text-5xl font-normal mb-6 text-stone-800" style={{ fontFamily: 'Playfair Display, serif' }}>
-            Loca Beauty Spot
+            Loca Nails
           </h2>
           <p className="text-base text-stone-600 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             For over a decade, we've been the trusted destination for those seeking exceptional beauty services. Our passion lies in enhancing your natural beauty while providing a serene, luxurious experience that leaves you feeling refreshed and confident.
@@ -160,7 +170,7 @@ const Home = () => {
         </p>
         <div className="grid-2">
           {features.map((feature, index) => (
-            <Card key={index} className="card-hover border-0 shadow-sm bg-white rounded-3xl overflow-hidden">
+            <Card key={index} className="card-hover border-0 shadow-sm bg-white rounded-3xl overflow-hidden items-center">
               <CardContent className="p-10 text-center">
                 <div className="flex justify-center mb-6 bg-stone-100 w-20 h-20 rounded-full items-center mx-auto">{feature.icon}</div>
                 <h3 className="text-xl font-normal mb-3 text-stone-700" style={{ fontFamily: 'Playfair Display, serif' }}>{feature.title}</h3>
@@ -191,7 +201,7 @@ const Home = () => {
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute top-6 right-6 bg-white/95 backdrop-blur-sm px-6 py-3 rounded-full shadow-sm">
-                  <p className="text-sm font-medium text-stone-800" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.price}</p>
+                  
                 </div>
               </div>
               <div className="text-center">

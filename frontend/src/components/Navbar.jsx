@@ -37,7 +37,7 @@ const Navbar = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center group">
             <span className={`text-2xl font-normal transition-colors ${scrolled ? 'text-stone-700' : 'text-white'}`} style={{ fontFamily: 'Playfair Display, serif' }}>
-              HS
+              LOCA NAILS
             </span>
           </Link>
 
