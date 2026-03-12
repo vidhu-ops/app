@@ -22,7 +22,7 @@ const Navbar = () => {
     { name: 'Services', path: '/services' },
     { name: 'Products', path: '/products' },
     { name: 'Own Your Salon', path: '/own-your-salon' },
-    { name: 'Franchise', path: '/franchise' },
+    { name: 'Franchise & Academy', path: '/franchise' },
     { name: 'Contact', path: '/contact' },
   ];
 
@@ -48,7 +48,7 @@ const Navbar = () => {
                 <Link
                   key={link.path}
                   to={link.path}
-                  className={`text-[13px] font-normal transition-all duration-300 px-5 py-2.5 rounded-full ${
+                  className={`text-[16px] font-bold text-black transition-all duration-300 px-5 py-2.5 rounded-full ${
                     location.pathname === link.path
                       ? 'bg-stone-700 text-white'
                       : 'text-stone-600 hover:bg-stone-100 hover:text-stone-800'
@@ -63,16 +63,13 @@ const Navbar = () => {
 
           {/* Right Side - Book Button */}
           <div className="hidden lg:flex items-center">
-            <Button 
-              className={`font-normal px-7 py-2.5 rounded-full transition-all duration-300 text-[13px] ${
-                scrolled 
-                  ? 'bg-stone-700 hover:bg-stone-800 text-white' 
-                  : 'bg-white/90 hover:bg-white text-stone-800 backdrop-blur-md'
-              }`}
-              style={{ fontFamily: 'Montserrat, sans-serif' }}
-            >
-              Book Online
-            </Button>
+            
+            <a
+    href="tel:+919876543210"
+    className="inline-block border border-stone-300 text-stone-700 bg-white hover:bg-stone-100 hover:text-stone-800 rounded-full font-normal transition-all duration-300 px-8 py-2"
+  >
+    Call Now
+  </a>
           </div>
 
           {/* Mobile Menu Button */}

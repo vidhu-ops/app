@@ -19,11 +19,7 @@ const About = () => {
       title: 'Expert Team',
       description: 'Highly trained professionals dedicated to your beauty',
     },
-    {
-      icon: <Target className="w-10 h-10 text-stone-600" />,
-      title: 'Innovation',
-      description: 'Using the latest techniques and premium products',
-    },
+    
   ];
 
   const stats = [
@@ -75,18 +71,39 @@ const About = () => {
       {/* Story Section */}
       <section className="section-container bg-white">
         <div className="max-w-4xl mx-auto">
-          <p className="text-sm text-stone-500 mb-4 tracking-widest uppercase text-center" style={{ fontFamily: 'Montserrat, sans-serif' }}>Our Journey</p>
-          <h2 className="text-4xl md:text-5xl font-normal mb-8 text-stone-800 text-center" style={{ fontFamily: 'Cormorant Garamond, serif' }}>Our Story</h2>
-          <div className="space-y-6 text-base text-stone-600 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+          <p className="text-sm text-stone-500 mb-8 tracking-widest uppercase text-center" style={{ fontFamily: 'Montserrat, sans-serif' }}>Discover the founder's story</p>
+          <p className="text-sm text-stone-500 mb-8 tracking-normal text-center" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+
+Meetu Dubey launched LOCA in 2018, after an illustrious 15-year career in fashion and lifestyle. With extensive experience managing legacy events like Femina Miss India, Filmfare Awards, and the works for The Times Group, the marketing professional and beauty enthusiast set out to build her own 'Fempire' (Read: Female Empire👑). 
+
+
+</p>
+<p className="text-sm text-stone-500 mb-7 tracking-normal text-center" style={{ fontFamily: 'Montserrat, sans-serif' }}>LOCA—meaning fun and crazy in Spanish—is a luxury nail and beauty salon brand designed for women who love to feel confident, stylish, and unapologetically themselves. Founded by Meetu Dubey, LOCA has quickly grown into one of the most sought-after beauty and nail salon brands in Pune and Kolkata, with three successful outlets and a rapidly expanding footprint.
+
+Built on expertise, creativity, and premium service, LOCA offers women a chic, Instagram-worthy space to indulge in professional nail services, hair styling, and beauty treatments delivered by top industry experts. Beyond its salons, LOCA also empowers entrepreneurs through LOCA salon franchise opportunities and consultations for new, homegrown beauty brands, helping them build profitable and sustainable businesses. 
+
+Being pampered by the finest beauty industry experts at a chic, Instagrammable space excites you?</p>
+<p className="text-sm text-stone-500 mb-7 tracking-widest uppercase text-center" style={{ fontFamily: 'Montserrat, sans-serif' }}>Come, be a LOCA girl today.</p>
+<p className="text-sm text-stone-500 mb-8 tracking-widest uppercase text-center" style={{ fontFamily: 'Montserrat, sans-serif' }}>-------------------------------</p>
+
+          <h2 className="text-4xl md:text-5xl font-normal mb-8 text-stone-800 text-center" style={{ fontFamily: 'Cormorant Garamond, serif' }}>A Love Note</h2>
+          <div className="space-y-6 text-base text-stone-600 leading-relaxed text-center" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             <p>
-              Founded in 2014, Loca Beauty Spot began with a simple vision: to create a beauty sanctuary where every client feels valued, pampered, and absolutely stunning. What started as a small salon has grown into a beloved beauty destination, serving thousands of satisfied clients across multiple locations.
+from the LOCA founder 
+
+“That fresh, fabulous feeling after a visit to your fave salon is unmatched, right? Whether its your nails done to perfection, an immaculate haircut and blow dry, or a fresh pedi that makes you want to slide those pretty feet into a new pair of sandals – There's something about salon visits that simply can't be replicated at home. I understand that, and with LOCA, I aim to amplify that experience and feeling. 
+
+ 
+
+
             </p>
             <p>
-              Our journey has been driven by passion, dedication, and an unwavering commitment to excellence. We believe that beauty is not just about appearance—it's about confidence, self-expression, and feeling your absolute best. That's why we've assembled a team of highly skilled professionals who are not just experts in their craft, but artists who genuinely care about bringing out your natural beauty.
-            </p>
+Here, theres a service to match everybody's vibe! Whatever your taste  trendy, edgy, boujee or classic, Loca has something for everyone. In a world where women are often judged for prioritizing their pleasures, I believe there should be no thinking twice! I strive to enjoy every aspect of my femininity, and I want others to do the same. 
+
+With a passion at my core, I welcome you gorgeous ladies to indulge in some luxe pampering that you indubitably deserve!”            </p>
             <p>
-              At Loca Beauty Spot, we combine traditional beauty wisdom with cutting-edge techniques and premium products. Every service, from a simple haircut to a complete makeover, is delivered with attention to detail, personalized care, and a commitment to exceeding your expectations.
-            </p>
+Hugs & Kisses, 
+Meety Dubey            </p>
           </div>
         </div>
       </section>
@@ -106,14 +123,14 @@ const About = () => {
       </section>
 
       {/* Values Section */}
-      <section className="section-container bg-stone-50">
+      <section className="section-container bg-stone-50 align-center">
         <h2 className="section-title">Our Values</h2>
         <p className="section-subtitle">
           The principles that guide everything we do
         </p>
         <div className="grid-2">
           {values.map((value, index) => (
-            <Card key={index} className="card-hover border-0 shadow-sm bg-white rounded-3xl">
+            <Card key={index} className="card-hover border-0 shadow-sm bg-white rounded-3xl items-center align-center">
               <CardContent className="p-10 text-center">
                 <div className="flex justify-center mb-6 bg-stone-100 w-20 h-20 rounded-full items-center mx-auto">{value.icon}</div>
                 <h3 className="text-xl font-normal mb-3 text-stone-700" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{value.title}</h3>

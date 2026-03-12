@@ -21,11 +21,7 @@ const OwnYourSalon = () => {
       title: 'Training & Support',
       description: 'Comprehensive training programs and ongoing operational support',
     },
-    {
-      icon: <Award className="w-12 h-12 text-amber-800" />,
-      title: 'Quality Standards',
-      description: 'Maintain excellence with our proven quality control systems',
-    },
+    
   ];
 
   const packages = [
@@ -127,14 +123,14 @@ const OwnYourSalon = () => {
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="section-title">Your Dream Salon Awaits</h2>
           <p className="text-lg text-gray-700 leading-relaxed">
-            Are you passionate about beauty and ready to be your own boss? Loca Beauty Spot offers you the opportunity to own and operate your own premium beauty salon with the backing of an established, trusted brand. We provide everything you need to succeed—from comprehensive training to ongoing support, proven business systems to marketing expertise.
+            Are you a boss babe on the verge of opening your own beauty business? Whether its nails, hair, or skin services, the space you create should be a reflection of your passion and vision. While you focus on building your love child from scratch, we offer you the comfort of expert advice and direction. With 3 branches of LOCA successfully taking off and garnering a whole lot of appreciation for its distinct, fabulous set-up, we decided to extend our abilities and help more and more women build their empires.
           </p>
         </div>
       </section>
 
       {/* Benefits Section */}
-      <section className="section-container bg-gray-50">
-        <h2 className="section-title">Why Partner With Us</h2>
+      <section className="section-container bg-stone-300">
+        <h2 className="section-title">Why With Us</h2>
         <p className="section-subtitle">
           Join a winning team and build your beauty empire
         </p>
@@ -220,7 +216,7 @@ const OwnYourSalon = () => {
       </section>
 
       {/* Stats Section */}
-      <section className="bg-gradient-to-r from-amber-700 to-amber-600 py-16">
+      <section className="bg-gradient-to-r from-yellow-700 to-yellow-900 py-16">
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
             <div>

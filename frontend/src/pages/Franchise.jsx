@@ -78,12 +78,17 @@ const Franchise = () => {
       <section className="section-container">
         <div className="max-w-4xl mx-auto">
           <h2 className="section-title">Franchise Overview</h2>
-          <div className="space-y-6 text-lg text-gray-700 leading-relaxed">
+          <div className="space-y-6 text-lg text-gray-700 leading-relaxed text-center">
             <p>
-              Loca Beauty Spot is expanding! We're seeking ambitious entrepreneurs who share our passion for beauty and excellence. As a franchisee, you'll gain access to our proven business model, comprehensive support systems, and established brand reputation—everything you need to build a successful beauty salon business.
+Are you a hard worker, bubbling with enthusiasm, dreaming of becoming a business owner in this stylish, fashion-forward world? Join the LOCA fam and become a leader in all things beauty, love, and luxury! 
+
+LOCA has evolved into a respected salon brand with all the systems and tools in place to help you succeed in creating the next hot LOCA salon. By offering impeccable services, our salons have built a reputation for excellent customer service and impressive value for money - and we have all the tools you need to run a thriving LOCA salon yourself. 
+
+LOCA franchises come with a complete setup and supply of in-house products by LOCA Professional  — all superior quality gel polishes and tools that help curb operational costs, as well as saves time and effort of sourcing the right, top grade brands. 
+
             </p>
             <p>
-              With over 50 successful locations and a decade of industry experience, we've perfected the art of salon operations. Our franchisees benefit from economies of scale in purchasing, collective marketing power, and ongoing innovations in service delivery and customer experience.
+So if youre passionate about our brand and would like to talk more about franchise opportunities with us, send us an email with a little information about yourself and your ideas to hello@loca.com
             </p>
           </div>
         </div>

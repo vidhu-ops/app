@@ -10,10 +10,10 @@ const Footer = () => {
           {/* Brand */}
           <div className="space-y-6">
             <span className="text-2xl font-normal text-stone-700" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
-              The <span className="font-semibold">HAIR STUDIO</span>
+              The <span className="font-semibold">LOCA NAILS</span>
             </span>
             <p className="text-stone-600 text-sm leading-relaxed font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-              Your destination for luxury beauty services and premium products. Experience elegance and excellence.
+              Your destination for the best nail services and premium nail products. Experience being a LOCA GIRL.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-stone-500 hover:text-stone-700 transition-all duration-300">
@@ -76,11 +76,11 @@ const Footer = () => {
               </li>
               <li className="flex items-start space-x-3 text-sm">
                 <Mail className="w-5 h-5 text-stone-500 flex-shrink-0" />
-                <span className="text-stone-600 font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>info@locabeautyspot.com</span>
+                <span className="text-stone-600 font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>info@locanails.in</span>
               </li>
               <li className="flex items-start space-x-3 text-sm">
                 <MapPin className="w-5 h-5 text-stone-500 flex-shrink-0" />
-                <span className="text-stone-600 font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>123 Beauty Street<br/>Los Angeles, CA 90001</span>
+                <span className="text-stone-600 font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>Kalyaninagar<br/>Pune-411006</span>
               </li>
             </ul>
           </div>
@@ -88,7 +88,7 @@ const Footer = () => {
 
         <div className="border-t border-stone-200 mt-12 pt-8 text-center">
           <p className="text-stone-600 text-sm font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            © 2024 Loca Beauty Spot. All rights reserved.
+            © 2026 Loca Beauty Spot. All rights reserved.
           </p>
         </div>
       </div>
