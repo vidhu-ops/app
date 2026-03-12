@@ -392,26 +392,41 @@ It's time to unleash your creativity and take the beauty world by storm! Get in 
         </div>
       </section>
 
-      {/* Gallery Section with Window/Arch Frames */}
-      <section className="py-20" style={{ background: 'linear-gradient(135deg, #a8956e 0%, #eedcbf 100%)' }}>
+      {/* Gallery Section */}
+      <section className="py-20" style={{ background: 'linear-gradient(135deg, #a8956e 0%, #b8a07a 100%)' }}>
         <div className="max-w-7xl mx-auto px-6">
           <h2 className="section-title text-white">Our Work</h2>
-          
+          <p className="section-subtitle text-white opacity-90">
+            A glimpse into the artistry and transformations we create
+          </p>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-8 mt-12">
-            {galleryImages.map((image, index) => (
+            {galleryMedia.map((media, index) => (
               <div 
                 key={index} 
                 className="overflow-hidden group cursor-pointer"
                 style={{
                   borderRadius: '150px 150px 20px 20px',
                   aspectRatio: '3/4',
+                  position: 'relative',
                 }}
               >
-                <img
-                  src={image}
-                  alt={`Gallery ${index + 1}`}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                />
+                {media.type === 'video' ? (
+                  <video
+                    src={media.src}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    style={{ objectFit: 'cover' }}
+                  />
+                ) : (
+                  <img
+                    src={media.src}
+                    alt={`Gallery ${index + 1}`}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  />
+                )}
               </div>
             ))}
           </div>
