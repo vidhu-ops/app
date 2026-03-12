@@ -21,7 +21,7 @@ function App() {
           <Route path="/about" element={<About />} />
           <Route path="/services" element={<Services />} />
           <Route path="/products" element={<Products />} />
-          <Route path="/own-your-salon" element={<OwnYourSalon />} />
+          <Route path="/own-your-salon" element={<OpenYourOwnNailSalon />} />
           <Route path="/franchise" element={<Franchise />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>

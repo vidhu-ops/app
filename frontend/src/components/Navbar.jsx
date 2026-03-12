@@ -21,7 +21,7 @@ const Navbar = () => {
     { name: 'About', path: '/about' },
     { name: 'Services', path: '/services' },
     { name: 'Products', path: '/products' },
-    { name: 'Own Your Salon', path: '/own-your-salon' },
+    { name: 'Open Your Own Nail Salon', path: '/own-your-salon' },
     { name: 'Franchise & Academy', path: '/franchise' },
     { name: 'Contact', path: '/contact' },
   ];

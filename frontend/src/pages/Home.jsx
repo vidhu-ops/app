@@ -392,7 +392,7 @@ It's time to unleash your creativity and take the beauty world by storm! Get in 
         </div>
       </section>
 
-      {/* Gallery Section */}
+      {/* Gallery Section - Our Work */}
       <section className="py-20" style={{ background: 'linear-gradient(135deg, #a8956e 0%, #b8a07a 100%)' }}>
         <div className="max-w-7xl mx-auto px-6">
           <h2 className="section-title text-white">Our Work</h2>
@@ -403,28 +403,31 @@ It's time to unleash your creativity and take the beauty world by storm! Get in 
             {galleryMedia.map((media, index) => (
               <div 
                 key={index} 
-                className="overflow-hidden group cursor-pointer"
+                className="overflow-hidden group cursor-pointer relative"
                 style={{
-                  borderRadius: '150px 150px 20px 20px',
-                  aspectRatio: '3/4',
-                  position: 'relative',
+                  borderRadius: '50%',
+                  aspectRatio: '1/1',
+                  width: '100%',
+                  maxWidth: '350px',
+                  margin: '0 auto',
                 }}
               >
                 {media.type === 'video' ? (
                   <video
                     src={media.src}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    className="w-full h-full transition-transform duration-500 group-hover:scale-110"
                     autoPlay
                     loop
                     muted
                     playsInline
-                    style={{ objectFit: 'cover' }}
+                    style={{ objectFit: 'cover', width: '100%', height: '100%' }}
                   />
                 ) : (
                   <img
                     src={media.src}
                     alt={`Gallery ${index + 1}`}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    style={{ objectFit: 'cover', width: '100%', height: '100%' }}
                   />
                 )}
               </div>
