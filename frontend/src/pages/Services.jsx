@@ -1,64 +1,189 @@
 import React from 'react';
-import { CheckCircle } from 'lucide-react';
 import { Card, CardContent } from '../components/ui/card';
 import { Button } from '../components/ui/button';
-import { Badge } from '../components/ui/badge';
 
 const Services = () => {
-  const services = [
+  const manicurePedicure = [
     {
-      icon: '💇',
-      title: 'Hair Styling & Cuts',
-      description: 'Expert haircuts, styling, and treatments for all hair types',
-      price: 'From $45',
-      popular: true,
-      features: ['Haircut & Style', 'Hair Coloring', 'Highlights & Lowlights', 'Hair Treatments', 'Blowout Service'],
-      image: 'https://images.unsplash.com/photo-1696835196034-cf22e2b72736?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwxfHxoYWlyJTIwc3R5bGluZyUyMHNhbG9ufGVufDB8fHx8MTc2OTU0NDAwNXww&ixlib=rb-4.1.0&q=85',
+      title: 'MANICURE & PEDICURE',
+      process: 'Soak → Cuticle Care → Exfoliation → Massage & Polish',
+      description: 'Relax and refresh with soft, clean, beautifully groomed hands and feet.',
     },
     {
-      icon: '💅',
-      title: 'Nail Care',
-      description: 'Luxurious manicures and pedicures with premium products',
-      price: 'From $35',
-      popular: true,
-      features: ['Classic Manicure', 'Spa Pedicure', 'Gel Polish', 'Nail Art', 'Acrylic Nails'],
-      image: 'https://images.unsplash.com/photo-1659036354224-48dd0a9a6b86?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwyfHxoYWlyJTIwc3R5bGluZyUyMHNhbG9ufGVufDB8fHx8MTc2OTU0NDAwNXww&ixlib=rb-4.1.0&q=85',
+      title: 'BASIC MANICURE',
+      process: 'Cleanse → Cuticle Care → Nail Shaping → Polish Finish',
+      description: 'Keep your hands neat, clean, and polished with a refreshing basic manicure.',
     },
     {
-      icon: '💄',
-      title: 'Makeup Services',
-      description: 'Professional makeup for any occasion or event',
-      price: 'From $65',
-      popular: false,
-      features: ['Bridal Makeup', 'Party Makeup', 'Natural Look', 'Full Glam', 'Makeup Lessons'],
-      image: 'https://images.unsplash.com/photo-1762745103094-6760fab8eb50?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwzfHxoYWlyJTIwc3R5bGluZyUyMHNhbG9ufGVufDB8fHx8MTc2OTU0NDAwNXww&ixlib=rb-4.1.0&q=85',
+      title: 'BASIC PEDICURE',
+      process: 'Soak → Exfoliation → Cuticle Care → Polish Finish',
+      description: 'Refresh tired feet with smooth skin, clean nails, and relaxing pedicure care.',
     },
     {
-      icon: '🧖',
-      title: 'Spa Treatments',
-      description: 'Rejuvenating spa services for ultimate relaxation',
-      price: 'From $85',
-      popular: false,
-      features: ['Facial Treatments', 'Body Massage', 'Waxing Services', 'Skin Care', 'Aromatherapy'],
-      image: 'https://images.pexels.com/photos/853427/pexels-photo-853427.jpeg',
+      title: 'SPA MANICURE',
+      process: 'Soak → Scrub → Massage → Hydration Finish',
+      description: 'Indulge in a luxurious spa manicure for soft, nourished, and beautifully groomed hands.',
     },
     {
-      icon: '👰',
-      title: 'Bridal Packages',
-      description: 'Complete bridal beauty packages for your special day',
-      price: 'From $299',
-      popular: true,
-      features: ['Bridal Makeup', 'Hair Styling', 'Nail Care', 'Skin Prep', 'Trial Session'],
-      image: 'https://images.pexels.com/photos/7755512/pexels-photo-7755512.jpeg',
+      title: 'SPA PEDICURE',
+      process: 'Foot Soak → Exfoliation → Massage → Moisturizing Finish',
+      description: 'Relax with a rejuvenating spa pedicure designed for soft, refreshed, and healthy feet.',
     },
     {
-      icon: '✨',
-      title: 'Special Packages',
-      description: 'Customized beauty packages tailored to your needs',
-      price: 'From $150',
-      popular: false,
-      features: ['Full Day Package', 'Mother-Daughter', 'Birthday Special', 'Group Bookings', 'Custom Packages'],
-      image: 'https://images.unsplash.com/photo-1626383137804-ff908d2753a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc2OTU0MzkxMHww&ixlib=rb-4.1.0&q=85',
+      title: 'MANICURE PEDICURE COMBO',
+      process: 'Hand Care → Foot Care → Massage → Polish Finish',
+      description: 'Complete hand and foot grooming for a clean, polished, and refreshed look.',
+    },
+    {
+      title: 'SPA MANICURE PEDICURE COMBO',
+      process: 'Spa Hand Care → Spa Foot Care → Massage Therapy → Luxury Finish',
+      description: 'Enjoy the ultimate spa experience with deep relaxation and premium nail care.',
+    },
+    {
+      title: 'DETAN SERVICE',
+      process: 'Cleanse → Detan Application → Exfolation → Glow Finish',
+      description: 'Remove tan, brighten skin, and restore a fresh, radiant glow with professional detan care.',
+    },
+  ];
+
+  const gelNails = [
+    {
+      title: 'GEL POLISH HANDS OR FEET',
+      process: 'Nail Prep → Gel Application → UV Cure → Gloss Finish',
+      description: 'Long-lasting gel polish for shiny, chip-resistant nails on hands or feet.',
+    },
+    {
+      title: 'SHELLAC',
+      process: 'Cleanse → Shellac Application → UV Cure → Smooth Finish',
+      description: 'Get ultra-glossy, lightweight shellac nails with long-lasting shine and durability.',
+    },
+    {
+      title: 'NAIL EXTENSIONS',
+      process: 'Prep → Extension Application → Shaping → Polish Finish',
+      description: 'Get long, flawless nails with custom extensions designed for durability and style.',
+    },
+    {
+      title: 'REFILLS',
+      process: 'Extension Maintenance → Refill Application → Reshaping → Gloss Finish',
+      description: 'Maintain fresh and flawless nail extensions with smooth, long-lasting refills.',
+    },
+    {
+      title: 'OVERLAYS',
+      process: 'Natural Nail Prep → Gel Overlay → Strengthening → Shine Finish',
+      description: 'Strengthen natural nails with durable overlays for a smooth and elegant finish.',
+    },
+    {
+      title: 'GEL POLISH REMOVAL',
+      process: 'Soak Off → Gentle Removal → Nail Cleanup → Nourishing Care',
+      description: 'Safe gel polish removal that protects and maintains healthy natural nails.',
+    },
+    {
+      title: 'NAIL EXTENSIONS REMOVAL',
+      process: 'Soak & Removal → Nail Buffing → Cleanup → Nail Care Finish',
+      description: 'Professional extension removal with gentle care to protect natural nails.',
+    },
+    {
+      title: 'BIG TOE EXTENSIONS',
+      process: 'Toe Prep → Extension Application → Shaping → Gel Finish',
+      description: 'Enhance damaged or short toenails with natural-looking big toe extensions for a clean and flawless appearance.',
+    },
+    {
+      title: 'BRIDAL NAILS',
+      process: 'Consultation → Custom Nail Design → Art Detailing → Luxury Finish',
+      description: 'Elegant bridal nails designed to perfectly match your wedding look with premium finishes and detailed nail art.',
+    },
+    {
+      title: 'GEL X',
+      process: 'Nail Prep → Gel X Application → Shaping → Gloss Finish',
+      description: 'Lightweight, durable Gel X nail extensions for a natural feel and flawless long-lasting style.',
+    },
+    {
+      title: 'CUSTOM DESIGN STICK ON NAILS',
+      process: 'Design Selection → Custom Artwork → Nail Sizing → Ready-to-Wear Set',
+      description: 'Personalized stick on nails with custom designs, perfect for stylish, reusable, salon-quality nails at home.',
+    },
+    {
+      title: 'RUSSIAN MANICURE',
+      process: 'Dry Cuticle Work → Precision Cleaning → Nail Prep → Smooth Finish',
+      description: 'A premium deep-clean manicure technique for perfectly groomed cuticles, cleaner nail beds, and long-lasting flawless nails.',
+    },
+  ];
+
+  const nailArt = [
+    {
+      title: 'FRENCH TIPS',
+      process: 'Base Application → White Tip Design → Gloss Finish',
+      description: 'Classic French tip nails for a timeless, elegant, and clean nail look.',
+    },
+    {
+      title: 'GLITTER NAIL TIPS',
+      process: 'Glitter Application → Tip Design → Sealing → Shine Finish',
+      description: 'Sparkling glitter tips that add glamour and shine to every manicure.',
+    },
+    {
+      title: 'OMBRE NAILS',
+      process: 'Color Blend → Gradient Effect → Gloss Finish',
+      description: 'Beautiful ombre nails with smooth color transitions for a trendy finish.',
+    },
+    {
+      title: 'BASIC NAIL ART',
+      process: 'Design Selection → Art Application → Detailing → Top Coat Finish',
+      description: 'Simple and stylish nail art designs perfect for everyday elegance.',
+    },
+    {
+      title: 'STONE NAIL ART',
+      process: 'Stone Placement → Nail Design → Secure Finish → Shine Coat',
+      description: 'Luxury stone nail art with sparkling embellishments for a glamorous look.',
+    },
+    {
+      title: 'GLITTER FRENCH TIPS',
+      process: 'French Tip Design → Glitter Detailing → Gloss Finish',
+      description: 'A sparkling twist on classic French nails with elegant glitter accents.',
+    },
+    {
+      title: 'HOLOGRAPHIC NAILS',
+      process: 'Holographic Powder → Shine Application → Mirror Finish',
+      description: 'Eye-catching holographic nails with multidimensional shine and effects.',
+    },
+    {
+      title: 'CHROME MIRROR NAILS',
+      process: 'Chrome Application → Buffing → Mirror Shine Finish',
+      description: 'Trendy chrome mirror nails with a sleek, metallic high-gloss finish.',
+    },
+    {
+      title: 'SWIRLS NAIL ART',
+      process: 'Custom Swirl Design → Detailing → Gloss Finish',
+      description: 'Modern swirl nail art designs for a stylish and artistic manicure.',
+    },
+    {
+      title: 'BRUSH ART',
+      process: 'Hand-Painted Design → Fine Detailing → Protective Finish',
+      description: 'Creative brush art nail designs with elegant hand-painted detailing.',
+    },
+    {
+      title: '3D NAIL ART',
+      process: '3D Design Application → Artistic Detailing → Secure Finish',
+      description: 'Unique 3D nail art with textured designs for a bold statement look.',
+    },
+    {
+      title: 'CAT EYE NAILS',
+      process: 'Magnetic Gel Application → Cat Eye Effect → Gloss Finish',
+      description: 'Mesmerizing cat eye nails with stunning reflective depth and shine.',
+    },
+    {
+      title: 'MARBLE NAIL ART',
+      process: 'Marble Effect Design → Blending → Gloss Finish',
+      description: 'Elegant marble nail art inspired by luxurious natural stone textures.',
+    },
+    {
+      title: 'INBUILT GLITTER NAILS',
+      process: 'Glitter Infusion → Nail Application → Sealed Shine Finish',
+      description: 'Long-lasting glitter nails with sparkling effects built directly into the design.',
+    },
+    {
+      title: 'CHROME FRENCH NAILS',
+      process: 'French Tip Styling → Chrome Finish → Mirror Shine',
+      description: 'Modern chrome French nails combining elegance with metallic glamour.',
     },
   ];
 
@@ -75,68 +200,123 @@ const Services = () => {
       >
         <div className="absolute inset-0 bg-black/40" />
         <div className="relative z-10 text-center text-white px-4">
-          <h1 className="text-5xl md:text-6xl font-normal mb-4" style={{ fontFamily: 'Cormorant Garamond, serif' }}>Our Services</h1>
-          <p className="text-lg max-w-2xl mx-auto font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            Discover our comprehensive range of beauty services designed to make you look and feel amazing
+          <h1 className="text-5xl md:text-6xl font-bold mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>Our Services</h1>
+          <p className="text-base max-w-4xl mx-auto font-normal leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+            Best Nail Salon in Pune serving Kalyani Nagar, Viman Nagar, Wadgaon Sheri, Yerawada, Koregaon Park, Mundhwa, Kharadi, Magarpatta, Hadapsar, Amanora Park Town, Fatima Nagar, Wanowrie, NIBM, Kondhwa, Loni Kalbhor, and nearby areas with premium nail extensions, gel polish, bridal nail art, manicures, and pedicures.
           </p>
         </div>
       </section>
 
-      {/* Services Section */}
+      {/* Manicure & Pedicure Section */}
       <section className="section-container bg-white">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
-          {services.map((service, index) => (
-            <div key={index} className="group">
-              {/* Arch/Window Frame Container */}
-              <div className="relative mb-6 overflow-hidden" style={{
-                borderRadius: '200px 200px 20px 20px',
-                aspectRatio: '3/4',
-              }}>
-                {service.popular && (
-                  <Badge className="absolute top-4 left-4 z-10 bg-stone-700 text-white rounded-full px-4 py-2" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-                    Popular
-                  </Badge>
-                )}
-                <img
-                  src={service.image}
-                  alt={service.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
-                <div className="absolute top-4 right-4 bg-white/95 backdrop-blur-sm px-5 py-2.5 rounded-full shadow-sm">
-                  <p className="text-sm font-medium text-stone-800" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.price}</p>
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-4xl mb-4">{service.icon}</div>
-                <h3 className="text-2xl font-normal mb-3 text-stone-700" style={{ fontFamily: 'Cormorant Garamond, serif' }}>{service.title}</h3>
-                <p className="text-stone-600 mb-6 text-sm" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.description}</p>
-                <div className="space-y-2 mb-8 text-left max-w-xs mx-auto">
-                  {service.features.map((feature, idx) => (
-                    <div key={idx} className="flex items-start space-x-2">
-                      <CheckCircle className="w-4 h-4 text-stone-600 flex-shrink-0 mt-0.5" />
-                      <span className="text-sm text-stone-600" style={{ fontFamily: 'Montserrat, sans-serif' }}>{feature}</span>
-                    </div>
-                  ))}
-                </div>
-                <Button className="bg-stone-700 hover:bg-stone-800 text-white rounded-full px-8 font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-                  Book Now
-                </Button>
-              </div>
-            </div>
+        <div className="text-center mb-12">
+          <div className="inline-block p-12 rounded-full mb-6" style={{ background: 'linear-gradient(135deg, #8b6f47 0%, #a8956e 100%)' }}>
+            <span className="text-6xl">💅</span>
+          </div>
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>
+            MANICURE & PEDICURE
+          </h2>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {manicurePedicure.map((service, index) => (
+            <Card key={index} className="border-0 shadow-sm rounded-2xl bg-stone-50 hover:shadow-md transition-shadow">
+              <CardContent className="p-6">
+                <h3 className="text-lg font-bold mb-3 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>
+                  {service.title}
+                </h3>
+                <p className="text-xs text-stone-600 mb-3 font-medium" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+                  {service.process}
+                </p>
+                <p className="text-sm text-stone-600 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+                  {service.description}
+                </p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </section>
+
+      {/* Gel Nails Section */}
+      <section className="section-container bg-stone-50">
+        <div className="text-center mb-12">
+          <div className="inline-block p-12 rounded-full mb-6" style={{ background: 'linear-gradient(135deg, #8b6f47 0%, #a8956e 100%)' }}>
+            <span className="text-6xl">✨</span>
+          </div>
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>
+            GEL NAILS
+          </h2>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {gelNails.map((service, index) => (
+            <Card key={index} className="border-0 shadow-sm rounded-2xl bg-white hover:shadow-md transition-shadow">
+              <CardContent className="p-6">
+                <h3 className="text-lg font-bold mb-3 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>
+                  {service.title}
+                </h3>
+                <p className="text-xs text-stone-600 mb-3 font-medium" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+                  {service.process}
+                </p>
+                <p className="text-sm text-stone-600 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+                  {service.description}
+                </p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </section>
+
+      {/* Nail Art Section */}
+      <section className="section-container bg-white">
+        <div className="text-center mb-12">
+          <div className="inline-block p-12 rounded-full mb-6" style={{ background: 'linear-gradient(135deg, #8b6f47 0%, #a8956e 100%)' }}>
+            <span className="text-6xl">🎨</span>
+          </div>
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>
+            NAIL ART
+          </h2>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {nailArt.map((service, index) => (
+            <Card key={index} className="border-0 shadow-sm rounded-2xl bg-stone-50 hover:shadow-md transition-shadow">
+              <CardContent className="p-6">
+                <h3 className="text-lg font-bold mb-3 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>
+                  {service.title}
+                </h3>
+                <p className="text-xs text-stone-600 mb-3 font-medium" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+                  {service.process}
+                </p>
+                <p className="text-sm text-stone-600 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+                  {service.description}
+                </p>
+              </CardContent>
+            </Card>
           ))}
         </div>
       </section>
 
       {/* CTA Section */}
-      <section className="bg-stone-50 py-20">
+      <section className="bg-stone-800 py-20">
         <div className="max-w-4xl mx-auto text-center px-4">
-          <h2 className="text-4xl font-normal mb-6 text-stone-800" style={{ fontFamily: 'Cormorant Garamond, serif' }}>Not Sure Which Service to Choose?</h2>
-          <p className="text-lg text-stone-600 mb-8" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            Our beauty consultants are here to help you find the perfect service for your needs
+          <h2 className="text-4xl font-bold mb-6 text-white" style={{ fontFamily: 'TrajanPro, serif' }}>Ready to Transform Your Nails?</h2>
+          <p className="text-lg text-white opacity-90 mb-8" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+            Book your appointment today and experience Pune's best nail salon
           </p>
-          <Button size="lg" className="bg-stone-700 hover:bg-stone-800 text-white text-base px-12 py-7 rounded-full font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            Schedule a Consultation
-          </Button>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <a
+              href="tel:+919145316111"
+              className="bg-white text-stone-800 hover:bg-stone-100 text-base px-8 py-4 rounded-full font-medium transition-all"
+              style={{ fontFamily: 'Montserrat, sans-serif' }}
+            >
+              📞 KALYANI NAGAR 9145316111
+            </a>
+            <a
+              href="tel:+917030334411"
+              className="bg-white text-stone-800 hover:bg-stone-100 text-base px-8 py-4 rounded-full font-medium transition-all"
+              style={{ fontFamily: 'Montserrat, sans-serif' }}
+            >
+              📞 MAGARPATTA 7030334411
+            </a>
+          </div>
         </div>
       </section>
     </div>

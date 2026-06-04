@@ -174,19 +174,19 @@ const Home = () => {
 
       {/* Welcome Section */}
       <section className="section-container bg-transparent mb-50 mx-50">
-        <div className="max-w-3xl mx-auto mb-10 text-center">
+        <div className="max-w-4xl mx-auto mb-10 text-center px-6">
           <p className="text-sm text-stone-500 mb-4 tracking-widest uppercase" style={{ fontFamily: 'Montserrat, sans-serif' }}>Welcome to</p>
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>
+          <h2 className="text-4xl md:text-5xl font-bold mb-8 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>
             Loca Nails
           </h2>
           <p className="text-base text-stone-800 leading-relaxed mb-6" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            Proudly known as the best nail salon in Kalyani Nagar, Pune, our skilled technicians stay ahead of every trend to bring you the most stunning, trending nail art and flawless nail extensions.
+            Established in 2018, Loca Nails holds the proud distinction of being Pune's oldest nail salon. With two thriving branches in Kalyani Nagar and Magarpatta, we have spent over 6 years setting the gold standard for nail artistry in the city — and we are only getting started. Passionate about nails and looking to grow? Loca Nails franchise opportunities are now open — bring Pune's most trusted nail brand to your city.
           </p>
-          <p className="text-base text-stone-700 leading-relaxed mb-6" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            Our services are immaculate with top end nail finishing, Russian Manicures, Cuticle Work without breaking the bank.
+          <p className="text-base text-stone-800 leading-relaxed mb-6" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+            At Loca Nails, we don't just do nails — we create art. Proudly known as the best nail salon in Kalyani Nagar, Pune, our skilled technicians stay ahead of every trend to bring you the most stunning, trending nail art and flawless nail extensions. Our services are immaculate with top end nail finishing, Russian Manicures, Cuticle Work without breaking the bank.
           </p>
-          <p className="text-base text-stone-700 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            Indulge in our luxurious mani / pedi services and experience why we're the most loved name in town.
+          <p className="text-base text-stone-800 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+            Indulge in our luxurious mani/pedi services and experience why we're the most loved name in town.
           </p>
         </div>
         </section>
