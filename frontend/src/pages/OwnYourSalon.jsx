@@ -1,100 +1,18 @@
 import React from 'react';
-import { Store, TrendingUp, Users, Award, CheckCircle, DollarSign, Briefcase, Target } from 'lucide-react';
+import { Store, Target, Briefcase, CheckCircle } from 'lucide-react';
 import { Card, CardContent } from '../components/ui/card';
-import { Button } from '../components/ui/button';
-import { Link } from 'react-router-dom';
 
 const OwnYourSalon = () => {
-  const benefits = [
-    {
-      icon: <Store className="w-12 h-12 text-amber-700" />,
-      title: 'Established Brand',
-      description: 'Join a recognized and trusted beauty salon brand with proven success',
-    },
-    {
-      icon: <TrendingUp className="w-12 h-12 text-amber-800" />,
-      title: 'Business Growth',
-      description: 'Access to proven business models and strategies for rapid growth',
-    },
-    {
-      icon: <Users className="w-12 h-12 text-amber-700" />,
-      title: 'Training & Support',
-      description: 'Comprehensive training programs and ongoing operational support',
-    },
-    
-  ];
-
-  const packages = [
-    {
-      name: 'Starter Package',
-      price: '$75,000',
-      features: [
-        'Complete salon setup guidance',
-        '2-week intensive training',
-        'Basic equipment package',
-        'Marketing materials',
-        '6 months support',
-        'Brand licensing',
-      ],
-    },
-    {
-      name: 'Professional Package',
-      price: '$150,000',
-      popular: true,
-      features: [
-        'Premium salon setup',
-        '4-week comprehensive training',
-        'Advanced equipment package',
-        'Complete marketing campaign',
-        '12 months premium support',
-        'Exclusive territory rights',
-        'Staff training program',
-        'Digital presence setup',
-      ],
-    },
-    {
-      name: 'Elite Package',
-      price: '$250,000',
-      features: [
-        'Luxury salon complete setup',
-        '8-week executive training',
-        'Premium equipment & furniture',
-        'Full-scale marketing strategy',
-        '24 months VIP support',
-        'Multi-location rights',
-        'Complete staff recruitment',
-        'Technology integration',
-        'Ongoing business consulting',
-      ],
-    },
-  ];
-
-  const steps = [
-    {
-      number: '01',
-      title: 'Submit Application',
-      description: 'Fill out our franchise application form with your details and business goals',
-    },
-    {
-      number: '02',
-      title: 'Initial Consultation',
-      description: 'Meet with our team to discuss your vision and explore opportunities',
-    },
-    {
-      number: '03',
-      title: 'Business Planning',
-      description: 'Work with our experts to develop your customized business plan',
-    },
-    {
-      number: '04',
-      title: 'Training & Setup',
-      description: 'Complete comprehensive training and set up your salon with our guidance',
-    },
-    {
-      number: '05',
-      title: 'Grand Opening',
-      description: 'Launch your salon with our full marketing and operational support',
-    },
+  const services = [
+    'Nail salon consultation',
+    'Nail studio interior guidance',
+    'Salon furniture planning',
+    'Product sourcing',
+    'Technician hiring',
+    'SOP development',
+    'Business owner training',
+    'Retail strategy',
+    'Operational support'
   ];
 
   return (
@@ -108,164 +26,79 @@ const OwnYourSalon = () => {
           backgroundPosition: 'center',
         }}
       >
-        <div className="absolute inset-0 bg-black/60" />
+        <div className="absolute inset-0 bg-black/50" />
         <div className="relative z-10 text-center text-white px-4">
           <Store className="w-16 h-16 mx-auto mb-4" />
-          <h1 className="text-5xl font-bold mb-4">Own Your Salon</h1>
-          <p className="text-xl max-w-2xl mx-auto">
-            Turn your passion for beauty into a thriving business with Loca Beauty Spot
+          <h1 className="text-5xl md:text-6xl font-bold mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>Open Your Own Nail Salon</h1>
+          <p className="text-lg max-w-3xl mx-auto" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+            Complete turnkey nail salon setup services for startups, beauty studios, and professional salons
           </p>
         </div>
       </section>
 
-      {/* Introduction */}
-      <section className="section-container">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="section-title">Your Dream Salon Awaits</h2>
-          <p className="text-lg text-gray-700 leading-relaxed">
-            Are you a boss babe on the verge of opening your own beauty business? Whether its nails, hair, or skin services, the space you create should be a reflection of your passion and vision. While you focus on building your love child from scratch, we offer you the comfort of expert advice and direction. With 3 branches of LOCA successfully taking off and garnering a whole lot of appreciation for its distinct, fabulous set-up, we decided to extend our abilities and help more and more women build their empires.
-          </p>
-        </div>
-      </section>
-
-      {/* Benefits Section */}
-      <section className="section-container bg-stone-300">
-        <h2 className="section-title">Why With Us</h2>
-        <p className="section-subtitle">
-          Join a winning team and build your beauty empire
-        </p>
-        <div className="grid-2">
-          {benefits.map((benefit, index) => (
-            <Card key={index} className="card-hover border-0 shadow-xl">
-              <CardContent className="p-8">
-                <div className="mb-4">{benefit.icon}</div>
-                <h3 className="text-2xl font-light tracking-wide mb-3">{benefit.title}</h3>
-                <p className="text-gray-600">{benefit.description}</p>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
-      </section>
-
-      {/* Packages Section */}
-      <section className="section-container">
-        <h2 className="section-title">Investment Packages</h2>
-        <p className="section-subtitle">
-          Choose the package that fits your business goals
-        </p>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
-          {packages.map((pkg, index) => (
-            <Card
-              key={index}
-              className={`card-hover border-0 shadow-xl ${
-                pkg.popular ? 'ring-2 ring-amber-700 relative' : ''
-              }`}
-            >
-              {pkg.popular && (
-                <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-amber-700 to-amber-600 text-white px-6 py-2 rounded-full text-sm font-bold">
-                  Most Popular
-                </div>
-              )}
-              <CardContent className="p-8">
-                <h3 className="text-2xl font-light tracking-wide mb-2">{pkg.name}</h3>
-                <div className="text-4xl font-bold text-amber-700 mb-6">{pkg.price}</div>
-                <div className="space-y-3 mb-8">
-                  {pkg.features.map((feature, idx) => (
-                    <div key={idx} className="flex items-start space-x-2">
-                      <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
-                      <span className="text-gray-700">{feature}</span>
-                    </div>
-                  ))}
-                </div>
-                <Button
-                  className={`w-full ${
-                    pkg.popular
-                      ? 'bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700'
-                      : 'bg-gray-900 hover:bg-gray-800'
-                  }`}
-                >
-                  Get Started
-                </Button>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
-      </section>
-
-      {/* Process Section */}
-      <section className="section-container bg-gray-50">
-        <h2 className="section-title">How It Works</h2>
-        <p className="section-subtitle">
-          Your journey from application to grand opening
-        </p>
-        <div className="max-w-4xl mx-auto mt-12 space-y-8">
-          {steps.map((step, index) => (
-            <div key={index} className="flex gap-6 group">
-              <div className="flex-shrink-0">
-                <div className="w-20 h-20 rounded-full bg-gradient-to-r from-amber-700 to-amber-600 text-white flex items-center justify-center text-2xl font-light tracking-wide group-hover:scale-110 transition-transform">
-                  {step.number}
-                </div>
-              </div>
-              <div className="flex-1 pt-2">
-                <h3 className="text-2xl font-light tracking-wide mb-2">{step.title}</h3>
-                <p className="text-gray-600 text-lg">{step.description}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* Stats Section */}
-      <section className="bg-gradient-to-r from-yellow-700 to-yellow-900 py-16">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
-            <div>
-              <DollarSign className="w-12 h-12 mx-auto mb-2" />
-              <div className="text-4xl font-bold mb-1">$250K+</div>
-              <div className="text-sm opacity-90">Average Annual Revenue</div>
-            </div>
-            <div>
-              <Store className="w-12 h-12 mx-auto mb-2" />
-              <div className="text-4xl font-bold mb-1">50+</div>
-              <div className="text-sm opacity-90">Successful Locations</div>
-            </div>
-            <div>
-              <Users className="w-12 h-12 mx-auto mb-2" />
-              <div className="text-4xl font-bold mb-1">95%</div>
-              <div className="text-sm opacity-90">Owner Satisfaction</div>
-            </div>
-            <div>
-              <Target className="w-12 h-12 mx-auto mb-2" />
-              <div className="text-4xl font-bold mb-1">18 Months</div>
-              <div className="text-sm opacity-90">Average Break-Even</div>
-            </div>
+      {/* Main Content */}
+      <section className="section-container bg-white">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-4xl md:text-5xl font-bold mb-8 text-stone-800 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
+            Your Complete Nail Salon Solution
+          </h2>
+          <div className="space-y-6 text-base text-stone-700 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+            <p>
+              Pune's leading B2B nail salon solution provider offering complete turnkey nail salon setup services for startups, beauty studios, and professional salons. We specialize in premium gel nail products including gel polish, Gel X systems, nail extensions, nail tips, milky gel polish, base gels, top coats, chrome powders, cat eye gels, glitter gels, acrylic systems, nail art accessories, and professional nail enhancement products trusted by nail artists across Pune.
+            </p>
+            <p>
+              With our own professional nail product line, we seamlessly integrate the complete backend of your nail business — from premium nail products and inventory support to skilled manpower, nail technician training, managerial training, and salon operations. Our end-to-end solutions ensure consistency in service quality, staff performance, and customer experience while helping salon owners scale efficiently.
+            </p>
+            <p>
+              Our turnkey nail salon setup services include nail salon consultation, nail studio interior guidance, salon furniture planning, product sourcing, technician hiring, SOP development, business owner training, retail strategy, and operational support. From backend setup to front-end retail experience, we help you build a successful and profitable nail salon brand with expert guidance and ongoing support.
+            </p>
+            <p>
+              Serving nail salons, beauty studios, nail academies, and entrepreneurs across Pune including Kalyani Nagar, Viman Nagar, Koregaon Park, Kharadi, Magarpatta, Hadapsar, Kondhwa, Wanowrie, and nearby areas with premium nail products, professional training, manpower solutions, and complete nail salon business support — all seamlessly integrated into YOUR NAIL SALON.
+            </p>
           </div>
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="section-container">
-        <Card className="border-0 shadow-2xl bg-gradient-to-br from-gray-50 to-white">
-          <CardContent className="p-12 text-center">
-            <Briefcase className="w-16 h-16 mx-auto mb-6 text-amber-700" />
-            <h2 className="text-4xl font-bold mb-4">Ready to Start Your Journey?</h2>
-            <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
-              Take the first step towards owning your own beauty salon. Our team is ready to guide you through the process.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link to="/franchise">
-                <Button size="lg" className="bg-gradient-to-r from-amber-700 to-amber-600 hover:from-amber-800 hover:to-amber-700 text-lg px-8">
-                  View Franchise Details
-                </Button>
-              </Link>
-              <Link to="/contact">
-                <Button size="lg" variant="outline" className="text-lg px-8">
-                  Contact Us Today
-                </Button>
-              </Link>
+      {/* Services Grid */}
+      <section className="section-container bg-stone-50">
+        <h2 className="text-3xl font-bold mb-8 text-stone-800 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
+          What We Provide
+        </h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          {services.map((service, index) => (
+            <div key={index} className="flex items-start space-x-3 p-4 bg-white rounded-2xl shadow-sm">
+              <CheckCircle className="w-6 h-6 text-green-600 flex-shrink-0 mt-1" />
+              <span className="text-stone-700 font-medium" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service}</span>
             </div>
-          </CardContent>
-        </Card>
+          ))}
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="bg-stone-800 py-20">
+        <div className="max-w-4xl mx-auto text-center px-4">
+          <Briefcase className="w-16 h-16 mx-auto mb-6 text-white" />
+          <h2 className="text-4xl font-bold mb-6 text-white" style={{ fontFamily: 'TrajanPro, serif' }}>Ready to Start Your Nail Salon?</h2>
+          <p className="text-lg text-white opacity-90 mb-8" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+            Contact us for complete turnkey solutions and expert guidance
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <a
+              href="tel:+919145316111"
+              className="bg-white text-stone-800 hover:bg-stone-100 text-base px-8 py-4 rounded-full font-medium transition-all"
+              style={{ fontFamily: 'Montserrat, sans-serif' }}
+            >
+              📞 KALYANI NAGAR 9145316111
+            </a>
+            <a
+              href="tel:+917030334411"
+              className="bg-white text-stone-800 hover:bg-stone-100 text-base px-8 py-4 rounded-full font-medium transition-all"
+              style={{ fontFamily: 'Montserrat, sans-serif' }}
+            >
+              📞 MAGARPATTA 7030334411
+            </a>
+          </div>
+        </div>
       </section>
     </div>
   );
