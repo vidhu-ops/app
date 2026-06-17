@@ -143,7 +143,7 @@ const Home = () => {
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/50" />
         <div className="relative z-10 text-center text-white max-w-4xl px-6">
           <h1 className="text-5xl md:text-6xl font-bold mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>
-            🏆 Pune's Oldest & Most Trusted Nail Salon
+            🏆 Pune's & Most Trusted Nail Salon
           </h1>
           <p className="text-xl md:text-2xl mb-6 font-bold opacity-95" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             EXPERT NAIL ART, EXCEPTIONAL FINISHING. AFFORDABLE PRICING.
@@ -210,8 +210,8 @@ const Home = () => {
         </div>
       </section>
         <section className="section-container bg-white mb-20">
-        <h2 className="text-4xl md:text-6xl font-bold mb-6 text-yellow-900 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
-            Services
+        <h2 className="text-4xl md:text-5xl font-bold mb-6 text-stone-800 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
+            Our Top Services
           </h2>
         <p className="section-subtitle">
           Carefully curated treatments designed to bring out your best
@@ -231,8 +231,9 @@ const Home = () => {
                 />
               </div>
               <div className="text-center">
-                <h3 className="text-2xl font-bold mb-3 text-brown-300" style={{ fontFamily: 'TrajanPro, serif' }}>{service.title}</h3>
-                <p className="text-stone-600 mb-6 leading-relaxed font-normal text-sm" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.description}</p>
+                <h3 className="text-2xl font-bold mb-3 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>{service.title}</h3>
+                <p className="text-stone-600 mb-2 leading-relaxed font-medium text-xs" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.description}</p>
+                <p className="text-stone-600 mb-6 leading-relaxed font-normal text-sm" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.subdesc}</p>
                 <Link to="/services">
                   <Button variant="outline" className="border-stone-300 text-stone-700 hover:bg-stone-100 hover:text-stone-800 rounded-full font-normal transition-all duration-300 px-8 mb-20" style={{ fontFamily: 'Montserrat, sans-serif' }}>
                     Book This Service
