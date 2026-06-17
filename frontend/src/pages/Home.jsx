@@ -142,14 +142,14 @@ const Home = () => {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/50" />
         <div className="relative z-10 text-center text-white max-w-4xl px-6">
-          <h1 className="text-6xl md:text-7xl font-bold mb-6" style={{ fontFamily: 'TrajanPro, serif' }}>
+          <h1 className="text-5xl md:text-6xl font-bold mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>
             🏆 Pune's Oldest & Most Trusted Nail Salon
           </h1>
-          <p className="text-lg md:text-xl mb-8 font-normal opacity-95" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            Established in 2018, Loca Nails holds the proud distinction of being Pune's oldest nail salon. With two thriving branches in Kalyani Nagar and Magarpatta, we have spent over 6 years setting the gold standard for nail artistry in the city — and we are only getting started.
+          <p className="text-xl md:text-2xl mb-6 font-bold opacity-95" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+            EXPERT NAIL ART, EXCEPTIONAL FINISHING. AFFORDABLE PRICING.
           </p>
           <p className="text-base md:text-lg mb-12 font-normal opacity-90" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            At Loca Nails, we don't just do nails — we create art.
+            Established in 2018, Loca Nails is Pune's MOST REPUTED AND TRUSTED NAIL SALON. Over 8 years setting the gold standard for nail artistry.
           </p>
           <div className="flex flex-col sm:flex-row gap-5 justify-center">
             <a
@@ -172,24 +172,43 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Welcome Section */}
-      <section className="section-container bg-transparent mb-50 mx-50">
-        <div className="max-w-4xl mx-auto mb-10 text-center px-6">
-          <p className="text-sm text-stone-500 mb-4 tracking-widest uppercase" style={{ fontFamily: 'Montserrat, sans-serif' }}>Welcome to</p>
-          <h2 className="text-4xl md:text-5xl font-bold mb-8 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>
-            Loca Nails
+      {/* About Us Section */}
+      <section className="section-container bg-white">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-4xl md:text-5xl font-bold mb-8 text-stone-800 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
+            About Us
           </h2>
-          <p className="text-base text-stone-800 leading-relaxed mb-6" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            Established in 2018, Loca Nails holds the proud distinction of being Pune's oldest nail salon. With two thriving branches in Kalyani Nagar and Magarpatta, we have spent over 6 years setting the gold standard for nail artistry in the city — and we are only getting started. Passionate about nails and looking to grow? Loca Nails franchise opportunities are now open — bring Pune's most trusted nail brand to your city.
-          </p>
-          <p className="text-base text-stone-800 leading-relaxed mb-6" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            At Loca Nails, we don't just do nails — we create art. Proudly known as the best nail salon in Kalyani Nagar, Pune, our skilled technicians stay ahead of every trend to bring you the most stunning, trending nail art and flawless nail extensions. Our services are immaculate with top end nail finishing, Russian Manicures, Cuticle Work without breaking the bank.
-          </p>
-          <p className="text-base text-stone-800 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            Indulge in our luxurious mani/pedi services and experience why we're the most loved name in town.
-          </p>
+          <h3 className="text-2xl font-bold mb-6 text-stone-700 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
+            Pune's Most Creative & Premium Nail Salon — Loca Nails
+          </h3>
+          <div className="space-y-6 text-base text-stone-700 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+            <p>
+              At Loca Nails, we welcome everyone — whether you are a student getting your first ever manicure, a girl treating herself on her birthday, a bestie duo coming in for a fun nail day, a working woman seeking a quick refresh, or a bride-to-be preparing for her big day. Loca Nails is your space, your sanctuary, your happy place. With our signature branches in Kalyani Nagar and Magarpatta, Pune, we have built a community of nail lovers who keep coming back for our creativity, warmth and unmatched quality.
+            </p>
+            <p>
+              Our services are as diverse as our clients. Choose from nail extensions, refills, shellac, gel overlays, gel-x, toe gel extensions, toe gel polish, stick-on nails and an extensive range of the most trending nail art in Pune — including French nails, ombre nails, chrome nails, cat eye nails, brush art, 3D nail art, blooming gel, floral nail art, marble nail art, soap nails, donut glaze nails, glass nails, jelly nails, minimal nail art, polka dot nails, anime art, foil art, glitter art, rhinestone art, Swarovski nail art, metallic nail art, pearl nail art, fruit nail art, nail art stickers and breathtaking bridal inbuilt nail art with glitter — because every occasion deserves nails that stand out.
+            </p>
+            <p>
+              From classic manicure and pedicure to indulgent Bombini pedicure, Ice Cream pedicure and rejuvenating detan treatments for hands and legs — we ensure every visit is a full pampering ritual, not just a nail appointment at Kalyani nagar, pune.
+            </p>
+            <p>
+              We also have something special for everyone — student discounts for those on a budget, bestie offers for when you bring your favourite person along, and birthday nail packages to make your special day even more memorable. Whether it is your very first time getting your nails done or your hundredth visit, we promise the same warmth, care and excellence every single time.
+            </p>
+            <p>
+              Our commitment to top-notch hygiene and excellent service standards is non-negotiable. Every client receives a fully disposable and sanitised kit, ensuring a safe and premium experience from start to finish.
+            </p>
+            <p>
+              And if nails are your passion and you want to turn it into a career — Loca Nails Academy at Kalyani Nagar is where your journey begins. We offer short nail courses, one-on-one personalised training and our flagship 3-month Beginner to Advanced Nail Tech Programme — designed to turn your passion into a profession. Learn from the best, in Pune's most creative nail studio.
+            </p>
+            <p className="text-lg font-medium text-stone-800">
+              At Loca Nails, it is never just about nails. It is about how we make you feel — confident, beautiful and absolutely yourself.
+            </p>
+            <p className="text-lg font-medium text-stone-800">
+              Come as you are. Leave feeling extraordinary.
+            </p>
+          </div>
         </div>
-        </section>
+      </section>
         <section className="section-container bg-white mb-20">
         <h2 className="text-4xl md:text-6xl font-bold mb-6 text-yellow-900 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
             Services

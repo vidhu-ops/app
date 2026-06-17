@@ -86,9 +86,9 @@ const Products = () => {
       {/* CTA Section */}
       <section className="bg-stone-800 py-20">
         <div className="max-w-4xl mx-auto text-center px-4">
-          <h2 className="text-4xl font-bold mb-6 text-white" style={{ fontFamily: 'TrajanPro, serif' }}>Ready to Stock Premium Products?</h2>
+          <h2 className="text-4xl font-bold mb-4 text-white" style={{ fontFamily: 'TrajanPro, serif' }}>Interested in buying the best nail products?</h2>
           <p className="text-lg text-white opacity-90 mb-8" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            Contact us to learn more about our B2B solutions and product catalog
+            Available in Mumbai, Pune, or anywhere in India
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
@@ -99,11 +99,11 @@ const Products = () => {
               📞 Call: 9145316111
             </a>
             <a
-              href="tel:+917030334411"
+              href="mailto:contact@locanails.in"
               className="bg-white text-stone-800 hover:bg-stone-100 text-base px-8 py-4 rounded-full font-medium transition-all"
               style={{ fontFamily: 'Montserrat, sans-serif' }}
             >
-              📞 Call: 7030334411
+              ✉️ Email Us
             </a>
           </div>
         </div>

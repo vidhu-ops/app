@@ -299,7 +299,7 @@ const Services = () => {
         <div className="max-w-4xl mx-auto text-center px-4">
           <h2 className="text-4xl font-bold mb-6 text-white" style={{ fontFamily: 'TrajanPro, serif' }}>Ready to Transform Your Nails?</h2>
           <p className="text-lg text-white opacity-90 mb-8" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            Book your appointment today and experience Pune's best nail salon
+            Book your appointment today and experience the best nail salon near you
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
@@ -307,14 +307,14 @@ const Services = () => {
               className="bg-white text-stone-800 hover:bg-stone-100 text-base px-8 py-4 rounded-full font-medium transition-all"
               style={{ fontFamily: 'Montserrat, sans-serif' }}
             >
-              📞 KALYANI NAGAR 9145316111
+              📞 CALL KLN: 9145316111
             </a>
             <a
               href="tel:+917030334411"
               className="bg-white text-stone-800 hover:bg-stone-100 text-base px-8 py-4 rounded-full font-medium transition-all"
               style={{ fontFamily: 'Montserrat, sans-serif' }}
             >
-              📞 MAGARPATTA 7030334411
+              📞 CALL MP: 7030334411
             </a>
           </div>
         </div>
