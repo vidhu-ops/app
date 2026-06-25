@@ -392,6 +392,46 @@ It's time to unleash your creativity and take the beauty world by storm! Get in 
         </div>
       </section>
 
+      {/* Our Work Gallery Section */}
+      <section className="py-20" style={{ background: 'linear-gradient(135deg, #a8956e 0%, #b8a07a 100%)' }}>
+        <div className="max-w-7xl mx-auto px-6">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
+            Our Work
+          </h2>
+          <p className="text-center text-white opacity-90 mb-12 text-base" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+            A glimpse into the artistry and transformations we create
+          </p>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 mt-12">
+            {[
+              { src: '/images/gallery/work1.jpg', alt: 'Elegant pink ombre nails' },
+              { src: '/images/gallery/work2.jpg', alt: '3D floral nail art with gold accents' },
+              { src: '/images/gallery/work3.jpg', alt: 'Bridal nails with mehendi' },
+              { src: '/images/gallery/work4.jpg', alt: 'Colorful rhinestone nail art' },
+              { src: '/images/gallery/work5.jpg', alt: 'Leopard print with floral design' },
+            ].map((work, index) => (
+              <div 
+                key={index} 
+                className="overflow-hidden group cursor-pointer relative"
+                style={{
+                  borderRadius: '50%',
+                  aspectRatio: '1/1',
+                  width: '100%',
+                  maxWidth: '250px',
+                  margin: '0 auto',
+                }}
+              >
+                <img
+                  src={work.src}
+                  alt={work.alt}
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  style={{ objectFit: 'cover', width: '100%', height: '100%' }}
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="bg-stone-800 text-white py-24">
         <div className="max-w-4xl mx-auto text-center px-6">
