@@ -50,34 +50,34 @@ const Home = () => {
 
   const services = [
     {
-      image: 'https://images.unsplash.com/photo-1696835196034-cf22e2b72736?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwxfHxoYWlyJTIwc3R5bGluZyUyMHNhbG9ufGVufDB8fHx8MTc2OTU0NDAwNXww&ixlib=rb-4.1.0&q=85',
+      image: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/ozfzpzzr_WhatsApp%20Image%202026-06-25%20at%204.24.52%20PM%20%281%29.jpeg',
       title: 'Nail Extensions',
-      description: 'Prep → Extension Application → Shaping → Polish Finish. Get long, flawless nails with custom extensions designed for durability and style.',
-      price: 'From Rs.1599',
+      description: 'Prep → Extension Application → Shaping → Polish Finish',
+      subdesc: 'Get long, flawless nails with custom extensions designed for durability and style.',
     },
     {
-      image: 'https://images.unsplash.com/photo-1659036354224-48dd0a9a6b86?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwyfHxoYWlyJTIwc3R5bGluZyUyMHNhbG9ufGVufDB8fHx8MTc2OTU0NDAwNXww&ixlib=rb-4.1.0&q=85',
+      image: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/p45fctc0_WhatsApp%20Image%202026-06-25%20at%204.24.52%20PM%20%283%29.jpeg',
       title: 'Gel Overlays / Refills',
-      description: 'Nail Prep → Gel Application → Refill & Reshape → Gloss Finish. Strengthen natural nails and maintain a fresh, polished look.',
-      price: 'From Rs.999',
+      description: 'Nail Prep → Gel Application → Refill & Reshape → Gloss Finish',
+      subdesc: 'Strengthen natural nails and maintain a fresh, polished look.',
     },
     {
-      image: 'https://images.unsplash.com/photo-1762745103094-6760fab8eb50?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwzfHxoYWlyJTIwc3R5bGluZyUyMHNhbG9ufGVufDB8fHx8MTc2OTU0NDAwNXww&ixlib=rb-4.1.0&q=85',
+      image: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/1u77egcr_WhatsApp%20Image%202026-06-25%20at%204.24.52%20PM%20%282%29.jpeg',
       title: 'Shellac / Gel Polish',
-      description: 'Cleanse → Gel Polish Application → UV Cure → Shine Finish. Enjoy chip-resistant, glossy color that stays beautiful for weeks.',
-      price: 'From Rs.650',
+      description: 'Cleanse → Gel Polish Application → UV Cure → Shine Finish',
+      subdesc: 'Enjoy chip-resistant, glossy color that stays beautiful for weeks.',
     },
     {
-      image: 'https://images.unsplash.com/photo-1626383137804-ff908d2753a2?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=85',
+      image: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/f1xfsbw2_WhatsApp%20Image%202026-06-25%20at%204.24.52%20PM%20%285%29.jpeg',
       title: 'Bridal Nails & Art',
-      description: 'Consultation → Nail Design → Art Detailing → Luxury Finish. Elegant bridal nails and custom art tailored perfectly for your special day.',
-      price: 'Custom Pricing',
+      description: 'Consultation → Nail Design → Art Detailing → Luxury Finish',
+      subdesc: 'Elegant bridal nails and custom art tailored for your special day.',
     },
     {
-      image: 'https://images.unsplash.com/photo-1637777277435-3c44f82fd0c9?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=85',
+      image: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/wi84e012_WhatsApp%20Image%202026-06-25%20at%204.24.52%20PM%20%286%29.jpeg',
       title: 'Manicure & Pedicure',
-      description: 'Soak → Cuticle Care → Exfoliation → Massage & Polish. Relax and refresh with soft, clean, beautifully groomed hands and feet.',
-      price: 'From Rs.699',
+      description: 'Soak → Cuticle Care → Exfoliation → Massage & Polish',
+      subdesc: 'Relax and refresh with soft, clean, beautifully groomed hands and feet.',
     },
   ];
 
