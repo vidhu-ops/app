@@ -401,13 +401,14 @@ It's time to unleash your creativity and take the beauty world by storm! Get in 
           <p className="text-center text-white opacity-90 mb-12 text-base" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             A glimpse into the artistry and transformations we create
           </p>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 mt-12">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 mt-12">
             {[
-              { src: '/images/gallery/work1.jpg', alt: 'Elegant pink ombre nails' },
-              { src: '/images/gallery/work2.jpg', alt: '3D floral nail art with gold accents' },
-              { src: '/images/gallery/work3.jpg', alt: 'Bridal nails with mehendi' },
-              { src: '/images/gallery/work4.jpg', alt: 'Colorful rhinestone nail art' },
-              { src: '/images/gallery/work5.jpg', alt: 'Leopard print with floral design' },
+              { src: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/4yfe3dfr_WhatsApp%20Image%202026-06-25%20at%204.38.46%20PM%20%281%29.jpeg', alt: 'Elegant pink ombre nails' },
+              { src: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/fkkvfq0y_WhatsApp%20Image%202026-06-25%20at%204.38.46%20PM%20%282%29.jpeg', alt: '3D floral nail art with gold accents' },
+              { src: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/2hlc747q_WhatsApp%20Image%202026-06-25%20at%204.38.46%20PM%20%283%29.jpeg', alt: 'Bridal nails with mehendi' },
+              { src: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/saelvyps_WhatsApp%20Image%202026-06-25%20at%204.38.46%20PM%20%284%29.jpeg', alt: 'Colorful rhinestone nail art' },
+              { src: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/9sihrzqi_WhatsApp%20Image%202026-06-25%20at%204.38.46%20PM%20%285%29.jpeg', alt: 'Leopard print with floral design' },
+              { src: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/c17n88kn_WhatsApp%20Image%202026-06-25%20at%204.41.08%20PM.jpeg', alt: 'Pink burgundy leopard print nails' },
             ].map((work, index) => (
               <div 
                 key={index} 
@@ -416,7 +417,7 @@ It's time to unleash your creativity and take the beauty world by storm! Get in 
                   borderRadius: '50%',
                   aspectRatio: '1/1',
                   width: '100%',
-                  maxWidth: '250px',
+                  maxWidth: '220px',
                   margin: '0 auto',
                 }}
               >
