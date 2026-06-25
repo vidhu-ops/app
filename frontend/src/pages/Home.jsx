@@ -143,7 +143,7 @@ const Home = () => {
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/50" />
         <div className="relative z-10 text-center text-white max-w-4xl px-6">
           <h1 className="text-5xl md:text-6xl font-bold mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>
-            🏆 Pune's & Most Trusted Nail Salon
+            🏆 Pune's Most Trusted Nail Salon
           </h1>
           <p className="text-xl md:text-2xl mb-6 font-bold opacity-95" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             EXPERT NAIL ART, EXCEPTIONAL FINISHING. AFFORDABLE PRICING.
@@ -272,23 +272,35 @@ const Home = () => {
 
       
 
-      <section className="py-20" style={{ background: 'transparent' }}>
+      <section className="py-20" style={{ background: 'linear-gradient(135deg, #a8956e 0%, #b8a07a 100%)' }}>
         <div className="max-w-7xl mx-auto px-6">
           <h2 className="section-title text-white">Our Work</h2>
-          
+          <p className="section-subtitle text-white opacity-90">
+            A glimpse into the artistry and transformations we create
+          </p>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-8 mt-12">
-            {galleryImages.map((image, index) => (
+            {[
+              'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/4yfe3dfr_WhatsApp%20Image%202026-06-25%20at%204.38.46%20PM%20%281%29.jpeg',
+              'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/fkkvfq0y_WhatsApp%20Image%202026-06-25%20at%204.38.46%20PM%20%282%29.jpeg',
+              'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/2hlc747q_WhatsApp%20Image%202026-06-25%20at%204.38.46%20PM%20%283%29.jpeg',
+              'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/saelvyps_WhatsApp%20Image%202026-06-25%20at%204.38.46%20PM%20%284%29.jpeg',
+              'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/9sihrzqi_WhatsApp%20Image%202026-06-25%20at%204.38.46%20PM%20%285%29.jpeg',
+              'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/c17n88kn_WhatsApp%20Image%202026-06-25%20at%204.41.08%20PM.jpeg',
+            ].map((image, index) => (
               <div 
                 key={index} 
                 className="overflow-hidden group cursor-pointer"
                 style={{
-                  borderRadius: '200px 200px 200px 200px',
+                  borderRadius: '50%',
                   aspectRatio: '1',
+                  width: '100%',
+                  maxWidth: '350px',
+                  margin: '0 auto',
                 }}
               >
                 <img
                   src={image}
-                  alt={`Gallery ${index + 1}`}
+                  alt={`Nail Art Gallery ${index + 1}`}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
               </div>
