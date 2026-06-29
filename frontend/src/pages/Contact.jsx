@@ -42,7 +42,7 @@ const Contact = () => {
     <div className="page-container">
       {/* Hero */}
       <section
-        className="relative h-80 flex items-center justify-center"
+        className="relative h-64 sm:h-80 flex items-center justify-center"
         style={{
           backgroundImage: `url('https://images.unsplash.com/photo-1746723378067-83a345ff3160?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwzfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc2OTU0MzkxMHww&ixlib=rb-4.1.0&q=85')`,
           backgroundSize: 'cover',
@@ -51,8 +51,8 @@ const Contact = () => {
       >
         <div className="absolute inset-0 bg-black/40" />
         <div className="relative z-10 text-center text-white px-4">
-          <h1 className="text-5xl font-bold mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>Contact Us</h1>
-          <p className="text-lg" style={{ fontFamily: 'Montserrat, sans-serif' }}>We're here to answer your questions</p>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-3 sm:mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>Contact Us</h1>
+          <p className="text-sm sm:text-base md:text-lg" style={{ fontFamily: 'Montserrat, sans-serif' }}>We're here to answer your questions</p>
         </div>
       </section>
 

@@ -19,7 +19,7 @@ const OwnYourSalon = () => {
     <div className="page-container">
       {/* Hero Section */}
       <section
-        className="relative h-96 flex items-center justify-center"
+        className="relative h-72 sm:h-96 flex items-center justify-center"
         style={{
           backgroundImage: `url('https://images.unsplash.com/photo-1637777277435-3c44f82fd0c9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwyfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc2OTU0MzkxMHww&ixlib=rb-4.1.0&q=85')`,
           backgroundSize: 'cover',
@@ -28,9 +28,9 @@ const OwnYourSalon = () => {
       >
         <div className="absolute inset-0 bg-black/50" />
         <div className="relative z-10 text-center text-white px-4">
-          <Store className="w-16 h-16 mx-auto mb-4" />
-          <h1 className="text-5xl md:text-6xl font-bold mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>Open Your Own Nail Salon</h1>
-          <p className="text-lg max-w-3xl mx-auto" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+          <Store className="w-12 h-12 sm:w-16 sm:h-16 mx-auto mb-3 sm:mb-4" />
+          <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-3 sm:mb-4 leading-tight" style={{ fontFamily: 'TrajanPro, serif' }}>Open Your Own Nail Salon</h1>
+          <p className="text-sm sm:text-base md:text-lg max-w-3xl mx-auto" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             Complete turnkey nail salon setup services for startups, beauty studios, and professional salons
           </p>
         </div>

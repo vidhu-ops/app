@@ -32,7 +32,7 @@ const About = () => {
     <div className="page-container">
       {/* Hero Section */}
       <section
-        className="relative h-96 flex items-center justify-center"
+        className="relative h-72 sm:h-96 flex items-center justify-center"
         style={{
           backgroundImage: `url('https://images.unsplash.com/photo-1637777277435-3c44f82fd0c9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwyfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc2OTU0MzkxMHww&ixlib=rb-4.1.0&q=85')`,
           backgroundSize: 'cover',
@@ -40,9 +40,9 @@ const About = () => {
         }}
       >
         <div className="absolute inset-0 bg-black/40" />
-        <div className="relative z-10 text-center text-white">
-          <h1 className="text-5xl md:text-6xl font-bold mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>About Us</h1>
-          <p className="text-lg" style={{ fontFamily: 'Montserrat, sans-serif' }}>Discover Our Story and Values</p>
+        <div className="relative z-10 text-center text-white px-4">
+          <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-3 sm:mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>About Us</h1>
+          <p className="text-sm sm:text-base md:text-lg" style={{ fontFamily: 'Montserrat, sans-serif' }}>Discover Our Story and Values</p>
         </div>
       </section>
 
@@ -51,14 +51,17 @@ const About = () => {
         <div className="max-w-4xl mx-auto px-4">
           <div className="text-center mb-8">
             <div className="inline-block mb-6">
-              <div className="w-40 h-40 sm:w-48 sm:h-48 mx-auto">
+              <div className="w-48 h-48 sm:w-56 sm:h-56 md:w-64 md:h-64 mx-auto rounded-full overflow-hidden shadow-lg">
                 <img 
                   src="https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/rysl8os1_IMG-20260629-WA0040.jpg" 
                   alt="Founder - Meetu Dubey" 
-                  className="w-full h-full object-cover rounded-full shadow-lg"
-                  style={{ aspectRatio: '1/1', objectPosition: 'center' }}
+                  className="w-full h-full object-cover"
+                  style={{ aspectRatio: '1/1', objectPosition: '50% 20%' }}
                 />
               </div>
+              <p className="mt-4 text-stone-700 text-sm sm:text-base font-medium" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+                Meetu Dubey — Founder
+              </p>
             </div>
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-8 text-stone-800 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>

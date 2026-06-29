@@ -57,7 +57,7 @@ const Franchise = () => {
     <div className="page-container">
       {/* Hero Section */}
       <section
-        className="relative h-96 flex items-center justify-center"
+        className="relative h-72 sm:h-96 flex items-center justify-center"
         style={{
           backgroundImage: `url('https://images.unsplash.com/photo-1626383137804-ff908d2753a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc2OTU0MzkxMHww&ixlib=rb-4.1.0&q=85')`,
           backgroundSize: 'cover',
@@ -66,9 +66,9 @@ const Franchise = () => {
       >
         <div className="absolute inset-0 bg-black/60" />
         <div className="relative z-10 text-center text-white px-4">
-          <Building2 className="w-16 h-16 mx-auto mb-4" />
-          <h1 className="text-5xl font-bold mb-4">Franchise Opportunities</h1>
-          <p className="text-xl max-w-2xl mx-auto">
+          <Building2 className="w-12 h-12 sm:w-16 sm:h-16 mx-auto mb-3 sm:mb-4" />
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-3 sm:mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>Franchise Opportunities</h1>
+          <p className="text-sm sm:text-base md:text-xl max-w-2xl mx-auto" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             Join the fastest-growing beauty salon franchise and build a profitable business
           </p>
         </div>
@@ -78,14 +78,17 @@ const Franchise = () => {
       <section className="py-12 bg-white">
         <div className="text-center px-4">
           <div className="inline-block">
-            <div className="w-48 h-48 sm:w-64 sm:h-64 mx-auto">
+            <div className="w-48 h-48 sm:w-64 sm:h-64 md:w-72 md:h-72 mx-auto rounded-full overflow-hidden shadow-lg">
               <img 
                 src="https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/nn9rfyk0_IMG-20260629-WA0044.jpg" 
                 alt="LOCA Franchise Team" 
-                className="w-full h-full object-cover rounded-full shadow-lg"
-                style={{ aspectRatio: '1/1', objectPosition: 'center' }}
+                className="w-full h-full object-cover"
+                style={{ aspectRatio: '1/1', objectPosition: '50% 25%' }}
               />
             </div>
+            <p className="mt-4 text-stone-700 text-sm sm:text-base font-medium" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+              The LOCA Team
+            </p>
           </div>
         </div>
       </section>
@@ -175,31 +178,31 @@ So if youre passionate about our brand and would like to talk more about franchi
         <h2 className="section-title">Investment Breakdown</h2>
         <div className="max-w-4xl mx-auto">
           <Card className="border-0 shadow-xl">
-            <CardContent className="p-8">
-              <div className="space-y-4">
-                <div className="flex justify-between items-center py-4 border-b">
-                  <span className="font-light tracking-wide text-lg">Initial Franchise Fee</span>
-                  <span className="text-xl font-light tracking-wide text-amber-700">$45,000</span>
+            <CardContent className="p-4 sm:p-8">
+              <div className="space-y-3 sm:space-y-4">
+                <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center py-3 sm:py-4 border-b gap-1">
+                  <span className="font-light tracking-wide text-sm sm:text-lg">Initial Franchise Fee</span>
+                  <span className="text-base sm:text-xl font-light tracking-wide text-amber-700">$45,000</span>
                 </div>
-                <div className="flex justify-between items-center py-4 border-b">
-                  <span className="font-light tracking-wide text-lg">Equipment & Furniture</span>
-                  <span className="text-xl font-light tracking-wide text-amber-700">$80,000 - $120,000</span>
+                <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center py-3 sm:py-4 border-b gap-1">
+                  <span className="font-light tracking-wide text-sm sm:text-lg">Equipment & Furniture</span>
+                  <span className="text-base sm:text-xl font-light tracking-wide text-amber-700">$80,000 - $120,000</span>
                 </div>
-                <div className="flex justify-between items-center py-4 border-b">
-                  <span className="font-light tracking-wide text-lg">Leasehold Improvements</span>
-                  <span className="text-xl font-light tracking-wide text-amber-700">$60,000 - $90,000</span>
+                <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center py-3 sm:py-4 border-b gap-1">
+                  <span className="font-light tracking-wide text-sm sm:text-lg">Leasehold Improvements</span>
+                  <span className="text-base sm:text-xl font-light tracking-wide text-amber-700">$60,000 - $90,000</span>
                 </div>
-                <div className="flex justify-between items-center py-4 border-b">
-                  <span className="font-light tracking-wide text-lg">Initial Inventory</span>
-                  <span className="text-xl font-light tracking-wide text-amber-700">$20,000 - $30,000</span>
+                <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center py-3 sm:py-4 border-b gap-1">
+                  <span className="font-light tracking-wide text-sm sm:text-lg">Initial Inventory</span>
+                  <span className="text-base sm:text-xl font-light tracking-wide text-amber-700">$20,000 - $30,000</span>
                 </div>
-                <div className="flex justify-between items-center py-4 border-b">
-                  <span className="font-light tracking-wide text-lg">Working Capital</span>
-                  <span className="text-xl font-light tracking-wide text-amber-700">$25,000 - $40,000</span>
+                <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center py-3 sm:py-4 border-b gap-1">
+                  <span className="font-light tracking-wide text-sm sm:text-lg">Working Capital</span>
+                  <span className="text-base sm:text-xl font-light tracking-wide text-amber-700">$25,000 - $40,000</span>
                 </div>
-                <div className="flex justify-between items-center py-6 bg-gradient-to-r from-amber-50 to-amber-50 -mx-8 px-8 mt-4">
-                  <span className="font-bold text-xl">Total Investment Range</span>
-                  <span className="text-2xl font-light tracking-wide bg-gradient-to-r from-amber-700 to-amber-600 bg-clip-text text-transparent">
+                <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center py-4 sm:py-6 bg-gradient-to-r from-amber-50 to-amber-50 -mx-4 sm:-mx-8 px-4 sm:px-8 mt-4 gap-2">
+                  <span className="font-bold text-base sm:text-xl">Total Investment Range</span>
+                  <span className="text-lg sm:text-2xl font-light tracking-wide bg-gradient-to-r from-amber-700 to-amber-600 bg-clip-text text-transparent">
                     $230,000 - $325,000
                   </span>
                 </div>
@@ -267,18 +270,18 @@ So if youre passionate about our brand and would like to talk more about franchi
       </section>
 
       {/* CTA Section */}
-      <section className="bg-gradient-to-r from-amber-700 to-amber-600 py-20">
+      <section className="bg-gradient-to-r from-amber-700 to-amber-600 py-12 sm:py-20">
         <div className="max-w-4xl mx-auto text-center px-4 text-white">
-          <Phone className="w-16 h-16 mx-auto mb-6" />
-          <h2 className="text-4xl font-bold mb-4">Have Questions?</h2>
-          <p className="text-xl mb-8 opacity-90">
+          <Phone className="w-12 h-12 sm:w-16 sm:h-16 mx-auto mb-4 sm:mb-6" />
+          <h2 className="text-3xl sm:text-4xl font-bold mb-3 sm:mb-4">Have Questions?</h2>
+          <p className="text-base sm:text-xl mb-6 sm:mb-8 opacity-90">
             Our franchise development team is ready to answer all your questions
           </p>
           <div className="space-y-3">
-            <p className="text-2xl font-light tracking-wide">Call us: +1 (555) 123-4567</p>
-            <p className="text-xl">Email: franchise@locabeautyspot.com</p>
+            <p className="text-lg sm:text-2xl font-light tracking-wide">Call us: +1 (555) 123-4567</p>
+            <p className="text-base sm:text-xl break-words">Email: franchise@locabeautyspot.com</p>
           </div>
-          <div className="mt-8">
+          <div className="mt-6 sm:mt-8">
             <Link to="/contact">
               <Button size="lg" className="bg-white text-amber-700 hover:bg-gray-100">
                 Contact Our Team

@@ -141,20 +141,20 @@ const Home = () => {
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/50" />
-        <div className="relative z-10 text-center text-white max-w-4xl px-6">
-          <h1 className="text-5xl md:text-6xl font-bold mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>
+        <div className="relative z-10 text-center text-white max-w-4xl px-4 sm:px-6">
+          <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-4 leading-tight" style={{ fontFamily: 'TrajanPro, serif' }}>
             🏆 Pune's Most Trusted Nail Salon
           </h1>
-          <p className="text-xl md:text-2xl mb-6 font-bold opacity-95" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+          <p className="text-base sm:text-xl md:text-2xl mb-4 sm:mb-6 font-bold opacity-95" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             EXPERT NAIL ART, EXCEPTIONAL FINISHING. AFFORDABLE PRICING.
           </p>
-          <p className="text-base md:text-lg mb-12 font-normal opacity-90" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+          <p className="text-sm sm:text-base md:text-lg mb-8 sm:mb-12 font-normal opacity-90 px-2" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             Established in 2018, Loca Nails is Pune's MOST REPUTED AND TRUSTED NAIL SALON. Over 8 years setting the gold standard for nail artistry.
           </p>
-          <div className="flex flex-col sm:flex-row gap-5 justify-center">
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-5 justify-center">
             <a
               href="tel:+919145316111"
-              className="size-lg border-2 border-white align-center items-center text-base text-white text-center bg-transparent hover:bg-white/10 rounded-full transition-all duration-300 px-8 py-4"
+              className="border-2 border-white text-sm sm:text-base text-white text-center bg-transparent hover:bg-white/10 rounded-full transition-all duration-300 px-6 py-3 sm:px-8 sm:py-4"
               style={{ fontFamily: 'Montserrat, sans-serif' }}
             >
               📞 KALYANI NAGAR 9145316111
@@ -162,7 +162,7 @@ const Home = () => {
             
             <a
               href="tel:+917030334411"
-              className="size-lg border-2 border-white align-center items-center text-base text-white text-center bg-transparent hover:bg-white/10 rounded-full transition-all duration-300 px-8 py-4"
+              className="border-2 border-white text-sm sm:text-base text-white text-center bg-transparent hover:bg-white/10 rounded-full transition-all duration-300 px-6 py-3 sm:px-8 sm:py-4"
               style={{ fontFamily: 'Montserrat, sans-serif' }}
             >
               📞 MAGARPATTA 7030334411
@@ -174,14 +174,14 @@ const Home = () => {
 
       {/* About Us Section */}
       <section className="section-container bg-white">
-        <div className="max-w-5xl mx-auto">
-          <h2 className="text-4xl md:text-5xl font-bold mb-8 text-stone-800 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
+        <div className="max-w-5xl mx-auto px-4 sm:px-6">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6 sm:mb-8 text-stone-800 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
             About Us
           </h2>
-          <h3 className="text-2xl font-bold mb-6 text-stone-700 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
+          <h3 className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-stone-700 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
             Pune's Most Creative & Premium Nail Salon — Loca Nails
           </h3>
-          <div className="space-y-6 text-base text-stone-700 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+          <div className="space-y-4 sm:space-y-6 text-sm sm:text-base text-stone-700 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             <p>
               At Loca Nails, we welcome everyone — whether you are a student getting your first ever manicure, a girl treating herself on her birthday, a bestie duo coming in for a fun nail day, a working woman seeking a quick refresh, or a bride-to-be preparing for her big day. Loca Nails is your space, your sanctuary, your happy place. With our signature branches in Kalyani Nagar and Magarpatta, Pune, we have built a community of nail lovers who keep coming back for our creativity, warmth and unmatched quality.
             </p>
@@ -209,18 +209,18 @@ const Home = () => {
           </div>
         </div>
       </section>
-        <section className="section-container bg-white mb-20">
-        <h2 className="text-4xl md:text-5xl font-bold mb-6 text-stone-800 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
+        <section className="section-container bg-white mb-12 sm:mb-20">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6 text-stone-800 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
             Our Top Services
           </h2>
         <p className="section-subtitle">
           Carefully curated treatments designed to bring out your best
         </p>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mt-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 sm:gap-10 md:gap-12 mt-8 sm:mt-12 px-4 sm:px-0">
           {services.map((service, index) => (
             <div key={index} className="group">
               {/* Arch/Window Frame Container */}
-              <div className="relative mb-10 overflow-hidden" style={{
+              <div className="relative mb-6 sm:mb-10 overflow-hidden mx-auto max-w-xs sm:max-w-none" style={{
                 borderRadius: '200px 200px 200px 200px',
                 aspectRatio: '1',
               }}>
@@ -231,11 +231,11 @@ const Home = () => {
                 />
               </div>
               <div className="text-center">
-                <h3 className="text-2xl font-bold mb-3 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>{service.title}</h3>
+                <h3 className="text-xl sm:text-2xl font-bold mb-3 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>{service.title}</h3>
                 <p className="text-stone-600 mb-2 leading-relaxed font-medium text-xs" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.description}</p>
-                <p className="text-stone-600 mb-6 leading-relaxed font-normal text-sm" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.subdesc}</p>
+                <p className="text-stone-600 mb-4 sm:mb-6 leading-relaxed font-normal text-sm" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.subdesc}</p>
                 <Link to="/services">
-                  <Button variant="outline" className="border-stone-300 text-stone-700 hover:bg-stone-100 hover:text-stone-800 rounded-full font-normal transition-all duration-300 px-8 mb-20" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+                  <Button variant="outline" className="border-stone-300 text-stone-700 hover:bg-stone-100 hover:text-stone-800 rounded-full font-normal transition-all duration-300 px-6 sm:px-8 mb-8 sm:mb-20" style={{ fontFamily: 'Montserrat, sans-serif' }}>
                     Book This Service
                   </Button>
                 </Link>
@@ -247,17 +247,17 @@ const Home = () => {
 
 
 
-      <section className="section-full mb-20 mt-20" style={{ background: 'linear-gradient(175deg, #584938 20%, #725b4a 50%)' }}>
-        <h2 className="text-5xl font-normal mb-3 text-center text-transparent mb-10 mx-10 gap-5" style={{ fontFamily: 'Cormorant Garamond, serif' }}>What Our Clients Say</h2>
-        <p className="text-3xl font-normal mb-3 text-center text-white">
+      <section className="section-full mb-12 sm:mb-20 mt-12 sm:mt-20 py-12 sm:py-16" style={{ background: 'linear-gradient(175deg, #584938 20%, #725b4a 50%)' }}>
+        <h2 className="text-3xl sm:text-4xl md:text-5xl font-normal mb-3 text-center text-transparent mb-6 sm:mb-10 mx-4 sm:mx-10" style={{ fontFamily: 'Cormorant Garamond, serif' }}>What Our Clients Say</h2>
+        <p className="text-xl sm:text-2xl md:text-3xl font-normal mb-3 text-center text-white px-4">
           Hear from those who trust us.
         </p>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12 mb-5 mx-5">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 mt-8 sm:mt-12 mb-5 mx-4 sm:mx-5">
           {testimonials.map((testimonial, index) => (
             <Card key={index} className="border-0 shadow-sm rounded-3xl bg-stone-50 mb-6">
-              <CardContent className="p-10">
-                <Quote className="w-10 h-10 text-yellow-800 mb-6" />
-                <p className="text-stone-700 leading-relaxed mb-8 font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+              <CardContent className="p-6 sm:p-10">
+                <Quote className="w-8 h-8 sm:w-10 sm:h-10 text-yellow-800 mb-4 sm:mb-6" />
+                <p className="text-sm sm:text-base text-stone-700 leading-relaxed mb-6 sm:mb-8 font-normal" style={{ fontFamily: 'Montserrat, sans-serif' }}>
                   "{testimonial.text}"
                 </p>
                 <div>
@@ -312,13 +312,13 @@ const Home = () => {
 
 
 
-        <section className="section full bg-transparent justify-center items-center mb-10 mx-10 mt-10">
+        <section className="section full bg-transparent justify-center items-center mb-10 mx-4 sm:mx-10 mt-10">
           <div className="max-w-15xl mx-auto text-center">
           <p className="section-title justify-center items-center text-center">Why Choose Us?</p>
-          <p className="text-sm text-center text-black mx-20 mb-10">
+          <p className="text-sm text-center text-black mx-4 sm:mx-10 md:mx-20 mb-6 sm:mb-10">
           Experience the difference with our premium services
         </p>
-        <p className="text-sm text-black font-normal mb-10 mx-10" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+        <p className="text-sm text-black font-normal mb-10 mx-4 sm:mx-10" style={{ fontFamily: 'Montserrat, sans-serif' }}>
 In order to provide our customers with the highest level of service and to prevent mishaps like allergic reactions or skin/hair damage, we strictly stick to using high-quality materials only. We take pride in offering secure, hygienic, and completely customized services and treatments. Your comfort is a reflection of our culture, and we strive to create unforgettable experiences that leave you feeling well taken care of. 
 </p>
           </div>
@@ -329,20 +329,14 @@ In order to provide our customers with the highest level of service and to preve
       
 
       {/* Features Section */}
-      <section className="section-full h-150 max-w-10xl mb-20 mt-10" style={{ background: 'linear-gradient(175deg, #50402e 10%, #573c28 100%)' }}>
-        
-        <section className="section-full h-30 max-w-10xl bg-transparent"><p className="text-sm text-center text-transparent mx-20 mb-10">
-          Experience the difference with our premium services
-        </p>
-        
-        </section>
-        <div className="grid grid-cols-2 grid-rows-4 gap-10 mb-10 mt-10 mx-40">
+      <section className="section-full max-w-10xl mb-12 sm:mb-20 mt-10 py-12 sm:py-16" style={{ background: 'linear-gradient(175deg, #50402e 10%, #573c28 100%)' }}>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 mb-10 mt-6 sm:mt-10 mx-4 sm:mx-10 md:mx-20 lg:mx-40">
           
           {features.map((feature, index) => (
-            <Card key={index} className="card-hover border-0 shadow-sm bg-transparent rounded-3xl items-center mb-20 mt-10">
-              <CardContent className="p-1 mx-5 text-center gap-5">
-                <div className="flex justify-center mb-6 w-20 h-20 rounded-full items-center mx-auto" style={{ background: 'linear-gradient(135deg, #774b2b 0%, #d4a373 100%)' }}>{feature.icon}</div>
-                <h3 className="text-xl font-normal mb-3" style={{ fontFamily: 'Cormorant Garamond, serif', color: '#ffffff' }}>{feature.title}</h3>
+            <Card key={index} className="card-hover border-0 shadow-sm bg-transparent rounded-3xl items-center">
+              <CardContent className="p-4 sm:p-6 mx-2 sm:mx-5 text-center gap-5">
+                <div className="flex justify-center mb-4 sm:mb-6 w-16 h-16 sm:w-20 sm:h-20 rounded-full items-center mx-auto" style={{ background: 'linear-gradient(135deg, #774b2b 0%, #d4a373 100%)' }}>{feature.icon}</div>
+                <h3 className="text-lg sm:text-xl font-normal mb-3" style={{ fontFamily: 'Cormorant Garamond, serif', color: '#ffffff' }}>{feature.title}</h3>
                 <p className="text-white leading-relaxed font-normal text-sm" style={{ fontFamily: 'Montserrat, sans-serif' }}>{feature.description}</p>
                 
               </CardContent>
@@ -353,18 +347,18 @@ In order to provide our customers with the highest level of service and to preve
 
       {/* Services Preview with Window/Arch Frames */}
      
- <section className="section-container bg-transparent mb-50 mx-50">
+ <section className="section-container bg-transparent mb-12 sm:mb-20 mx-4 sm:mx-10 md:mx-20 lg:mx-50">
         <div className="max-w-3xl mx-auto mb-10 text-center">
           <p className="text-sm text-stone-500 mb-4 tracking-widest uppercase" style={{ fontFamily: 'Montserrat, sans-serif' }}>BECOME A</p>
-          <h2 className="text-4xl md:text-5xl font-normal mb-6 text-stone-800" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-normal mb-6 text-stone-800" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
             NAIL TECHNICIAN
           </h2>
-          <p className="text-base text-stone-800 leading-relaxed mb-5" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+          <p className="text-sm sm:text-base text-stone-800 leading-relaxed mb-5" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             Are you ready to take your passion for nails to the next level? At LOCA, we offer a range of courses that can help you become a pro nail technician. Whether you're a complete beginner or have some experience under your belt, our courses are designed to help you learn the skills and techniques you need to succeed in the industry.
 
 
           </p>
-          <p className="text-sm text-stone-600 leaading-relaxed mb-10" style={{ fontFamily: 'Monstserrat. sans-serif '}}>
+          <p className="text-sm text-stone-600 leading-relaxed mb-10" style={{ fontFamily: 'Montserrat, sans-serif' }}>
 Our beginner level courses are perfect for those who are just starting out, while our professional courses are designed for those who are looking to take their skills to the next level. With courses ranging from 15 days to 45 days, we have something to suit every schedule and level of experience.
 So why not invest in yourself and your future? Join us at LOCA and take the first step towards your dream career as a pro nail technician. 
 We'll provide you with all the tools and support you need to succeed, from expert instructors right to opening your own nail salon and marketing it. 
@@ -375,7 +369,7 @@ It's time to unleash your creativity and take the beauty world by storm! Get in 
           <Link to="/contact">
             <Button 
               size="lg" 
-              className="bg-white text-stone-800 hover:bg-stone-100 text-base px-12 py-7 rounded-full font-normal transition-all duration-300"
+              className="bg-stone-800 text-white hover:bg-stone-700 text-sm sm:text-base px-8 sm:px-12 py-5 sm:py-7 rounded-full font-normal transition-all duration-300"
               style={{ fontFamily: 'Montserrat, sans-serif' }}
             >
               Contact Us 
@@ -384,36 +378,36 @@ It's time to unleash your creativity and take the beauty world by storm! Get in 
         </div>
         </section>
       {/* Process Section - Journey With Us */}
-      <section className="section-container mx-20 mb-10 gap-10" style={{ background: 'linear-gradient(135deg, #47331d 0%, #695444 100%)' }}>
-        <h2 className="text-4xl md:text-5xl font-bold mb-6 text-center text-white" style={{ fontFamily: 'TrajanPro, serif' }}>
+      <section className="section-container mx-4 sm:mx-10 md:mx-20 mb-10 gap-10 rounded-3xl px-4 sm:px-6 py-12 sm:py-16" style={{ background: 'linear-gradient(135deg, #47331d 0%, #695444 100%)' }}>
+        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6 text-center text-white" style={{ fontFamily: 'TrajanPro, serif' }}>
             Your Journey With Us
           </h2>
         <p className="text-sm text-center text-white opacity-90">
           A seamless experience from booking to transformation
         </p>
-        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 mt-20">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 mt-10 sm:mt-20">
           {process.map((item, index) => (
             <div key={index} className="text-center">
-              <div className="bg-white rounded-full w-10 h-10 flex items-center justify-center mx-auto mb-6 shadow-sm">
-                <span className="text-2xl font-normal" style={{ fontFamily: 'TrajanPro, serif', color: '#8b6f47' }}>{item.step}</span>
+              <div className="bg-white rounded-full w-10 h-10 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-sm">
+                <span className="text-xl sm:text-2xl font-normal" style={{ fontFamily: 'TrajanPro, serif', color: '#8b6f47' }}>{item.step}</span>
               </div>
-              <h3 className="text-lg font-bold mb-3 text-white" style={{ fontFamily: 'TrajanPro, serif' }}>{item.title}</h3>
-              <p className="text-sm text-white opacity-90 mx-5 mb-20" style={{ fontFamily: 'Montserrat, sans-serif' }}>{item.description}</p>
+              <h3 className="text-base sm:text-lg font-bold mb-2 sm:mb-3 text-white" style={{ fontFamily: 'TrajanPro, serif' }}>{item.title}</h3>
+              <p className="text-xs sm:text-sm text-white opacity-90 mx-2 sm:mx-5 mb-8 sm:mb-20" style={{ fontFamily: 'Montserrat, sans-serif' }}>{item.description}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* Our Work Gallery Section */}
-      <section className="py-20" style={{ background: 'linear-gradient(135deg, #a8956e 0%, #b8a07a 100%)' }}>
-        <div className="max-w-7xl mx-auto px-6">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
+      <section className="py-16 sm:py-20" style={{ background: 'linear-gradient(135deg, #a8956e 0%, #b8a07a 100%)' }}>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 text-white text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
             Our Work
           </h2>
-          <p className="text-center text-white opacity-90 mb-12 text-base" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+          <p className="text-center text-white opacity-90 mb-8 sm:mb-12 text-sm sm:text-base px-4" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             A glimpse into the artistry and transformations we create
           </p>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 mt-12">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 sm:gap-8 mt-8 sm:mt-12 max-w-5xl mx-auto">
             {[
               { src: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/4yfe3dfr_WhatsApp%20Image%202026-06-25%20at%204.38.46%20PM%20%281%29.jpeg', alt: 'Elegant pink ombre nails' },
               { src: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/fkkvfq0y_WhatsApp%20Image%202026-06-25%20at%204.38.46%20PM%20%282%29.jpeg', alt: '3D floral nail art with gold accents' },
@@ -446,21 +440,21 @@ It's time to unleash your creativity and take the beauty world by storm! Get in 
       </section>
 
       {/* CTA Section */}
-      <section className="bg-stone-800 text-white py-24">
-        <div className="max-w-4xl mx-auto text-center px-6">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6" style={{ fontFamily: 'TrajanPro, serif' }}>
+      <section className="bg-stone-800 text-white py-16 sm:py-24">
+        <div className="max-w-4xl mx-auto text-center px-4 sm:px-6">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6" style={{ fontFamily: 'TrajanPro, serif' }}>
             Ready to Experience the Difference?
           </h2>
-          <p className="text-base mb-12 font-normal leading-relaxed opacity-90" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+          <p className="text-sm sm:text-base mb-8 sm:mb-12 font-normal leading-relaxed opacity-90" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             Book your appointment today and let us help you look and feel your absolute best
           </p>
           <Link to="/contact">
             <Button 
               size="lg" 
-              className="bg-white text-stone-800 hover:bg-stone-100 text-base px-12 py-7 rounded-full font-normal transition-all duration-300"
+              className="bg-white text-stone-800 hover:bg-stone-100 text-sm sm:text-base px-8 sm:px-12 py-5 sm:py-7 rounded-full font-normal transition-all duration-300"
               style={{ fontFamily: 'Montserrat, sans-serif' }}
             >
-              Book Your Appointment <ArrowRight className="ml-2 w-5 h-5" />
+              Book Your Appointment <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5" />
             </Button>
           </Link>
         </div>

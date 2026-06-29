@@ -191,7 +191,7 @@ const Services = () => {
     <div className="page-container">
       {/* Hero Section */}
       <section
-        className="relative h-96 flex items-center justify-center"
+        className="relative h-72 sm:h-96 flex items-center justify-center"
         style={{
           backgroundImage: `url('https://images.unsplash.com/photo-1637777277435-3c44f82fd0c9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwyfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc2OTU0MzkxMHww&ixlib=rb-4.1.0&q=85')`,
           backgroundSize: 'cover',
@@ -200,8 +200,8 @@ const Services = () => {
       >
         <div className="absolute inset-0 bg-black/40" />
         <div className="relative z-10 text-center text-white px-4">
-          <h1 className="text-5xl md:text-6xl font-bold mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>Our Services</h1>
-          <p className="text-base max-w-4xl mx-auto font-normal leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+          <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-3 sm:mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>Our Services</h1>
+          <p className="text-xs sm:text-sm md:text-base max-w-4xl mx-auto font-normal leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             Best Nail Salon in Pune serving Kalyani Nagar, Viman Nagar, Wadgaon Sheri, Yerawada, Koregaon Park, Mundhwa, Kharadi, Magarpatta, Hadapsar, Amanora Park Town, Fatima Nagar, Wanowrie, NIBM, Kondhwa, Loni Kalbhor, and nearby areas with premium nail extensions, gel polish, bridal nail art, manicures, and pedicures.
           </p>
         </div>
