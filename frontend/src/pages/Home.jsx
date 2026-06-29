@@ -273,12 +273,12 @@ const Home = () => {
       
 
       <section className="py-20" style={{ background: 'linear-gradient(135deg, #a8956e 0%, #b8a07a 100%)' }}>
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <h2 className="section-title text-white">Our Work</h2>
           <p className="section-subtitle text-white opacity-90">
             A glimpse into the artistry and transformations we create
           </p>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-8 mt-12">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 gap-4 sm:gap-8 mt-12 max-w-5xl mx-auto">
             {[
               'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/4yfe3dfr_WhatsApp%20Image%202026-06-25%20at%204.38.46%20PM%20%281%29.jpeg',
               'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/fkkvfq0y_WhatsApp%20Image%202026-06-25%20at%204.38.46%20PM%20%282%29.jpeg',
@@ -289,19 +289,19 @@ const Home = () => {
             ].map((image, index) => (
               <div 
                 key={index} 
-                className="overflow-hidden group cursor-pointer"
+                className="overflow-hidden group cursor-pointer mx-auto"
                 style={{
                   borderRadius: '50%',
-                  aspectRatio: '1',
                   width: '100%',
-                  maxWidth: '350px',
-                  margin: '0 auto',
+                  maxWidth: '200px',
+                  aspectRatio: '1/1',
                 }}
               >
                 <img
                   src={image}
                   alt={`Nail Art Gallery ${index + 1}`}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  style={{ aspectRatio: '1/1' }}
                 />
               </div>
             ))}

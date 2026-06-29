@@ -76,13 +76,16 @@ const Franchise = () => {
 
       {/* Team Image */}
       <section className="py-12 bg-white">
-        <div className="text-center">
+        <div className="text-center px-4">
           <div className="inline-block">
-            <img 
-              src="https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/nn9rfyk0_IMG-20260629-WA0044.jpg" 
-              alt="LOCA Franchise Team" 
-              className="w-64 h-64 object-cover rounded-full shadow-lg"
-            />
+            <div className="w-48 h-48 sm:w-64 sm:h-64 mx-auto">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/nn9rfyk0_IMG-20260629-WA0044.jpg" 
+                alt="LOCA Franchise Team" 
+                className="w-full h-full object-cover rounded-full shadow-lg"
+                style={{ aspectRatio: '1/1', objectPosition: 'center' }}
+              />
+            </div>
           </div>
         </div>
       </section>

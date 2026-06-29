@@ -48,17 +48,20 @@ const About = () => {
 
       {/* Story Section */}
       <section className="section-container bg-white">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-4xl mx-auto px-4">
           <div className="text-center mb-8">
             <div className="inline-block mb-6">
-              <img 
-                src="https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/rysl8os1_IMG-20260629-WA0040.jpg" 
-                alt="Founder - Meetu Dubey" 
-                className="w-48 h-48 object-cover rounded-full shadow-lg"
-              />
+              <div className="w-40 h-40 sm:w-48 sm:h-48 mx-auto">
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/rysl8os1_IMG-20260629-WA0040.jpg" 
+                  alt="Founder - Meetu Dubey" 
+                  className="w-full h-full object-cover rounded-full shadow-lg"
+                  style={{ aspectRatio: '1/1', objectPosition: 'center' }}
+                />
+              </div>
             </div>
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold mb-8 text-stone-800 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-8 text-stone-800 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
             Pune's Most Creative & Premium Nail Salon — Loca Nails
           </h2>
           <div className="space-y-6 text-base text-stone-700 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
