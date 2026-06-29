@@ -210,8 +210,12 @@ const Services = () => {
       {/* Manicure & Pedicure Section */}
       <section className="section-container bg-white">
         <div className="text-center mb-12">
-          <div className="inline-block p-12 rounded-full mb-6" style={{ background: 'linear-gradient(135deg, #8b6f47 0%, #a8956e 100%)' }}>
-            <span className="text-6xl">💅</span>
+          <div className="inline-block p-6 rounded-full mb-6 overflow-hidden" style={{ background: 'linear-gradient(135deg, #8b6f47 0%, #a8956e 100%)' }}>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/68ify83i_IMG_0473.JPG" 
+              alt="Manicure Pedicure" 
+              className="w-32 h-32 object-cover rounded-full"
+            />
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-4 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>
             MANICURE & PEDICURE
@@ -239,8 +243,12 @@ const Services = () => {
       {/* Gel Nails Section */}
       <section className="section-container bg-stone-50">
         <div className="text-center mb-12">
-          <div className="inline-block p-12 rounded-full mb-6" style={{ background: 'linear-gradient(135deg, #8b6f47 0%, #a8956e 100%)' }}>
-            <span className="text-6xl">✨</span>
+          <div className="inline-block p-6 rounded-full mb-6 overflow-hidden" style={{ background: 'linear-gradient(135deg, #8b6f47 0%, #a8956e 100%)' }}>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/3gy3mm7c_IMG_0473.JPG" 
+              alt="Gel Nails" 
+              className="w-32 h-32 object-cover rounded-full"
+            />
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-4 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>
             GEL NAILS
@@ -268,8 +276,12 @@ const Services = () => {
       {/* Nail Art Section */}
       <section className="section-container bg-white">
         <div className="text-center mb-12">
-          <div className="inline-block p-12 rounded-full mb-6" style={{ background: 'linear-gradient(135deg, #8b6f47 0%, #a8956e 100%)' }}>
-            <span className="text-6xl">🎨</span>
+          <div className="inline-block p-6 rounded-full mb-6 overflow-hidden" style={{ background: 'linear-gradient(135deg, #8b6f47 0%, #a8956e 100%)' }}>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/czv9sncz_IMG_0475.JPG" 
+              alt="Nail Art" 
+              className="w-32 h-32 object-cover rounded-full"
+            />
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-4 text-stone-800" style={{ fontFamily: 'TrajanPro, serif' }}>
             NAIL ART
