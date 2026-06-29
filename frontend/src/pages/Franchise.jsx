@@ -74,6 +74,19 @@ const Franchise = () => {
         </div>
       </section>
 
+      {/* Team Image */}
+      <section className="py-12 bg-white">
+        <div className="text-center">
+          <div className="inline-block">
+            <img 
+              src="https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/nn9rfyk0_IMG-20260629-WA0044.jpg" 
+              alt="LOCA Franchise Team" 
+              className="w-64 h-64 object-cover rounded-full shadow-lg"
+            />
+          </div>
+        </div>
+      </section>
+
       {/* Overview Section */}
       <section className="section-container">
         <div className="max-w-4xl mx-auto">

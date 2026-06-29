@@ -212,7 +212,7 @@ const Services = () => {
         <div className="text-center mb-12">
           <div className="inline-block p-6 rounded-full mb-6 overflow-hidden" style={{ background: 'linear-gradient(135deg, #8b6f47 0%, #a8956e 100%)' }}>
             <img 
-              src="https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/68ify83i_IMG_0473.JPG" 
+              src="https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/wi84e012_WhatsApp%20Image%202026-06-25%20at%204.24.52%20PM%20%286%29.jpeg" 
               alt="Manicure Pedicure" 
               className="w-32 h-32 object-cover rounded-full"
             />
