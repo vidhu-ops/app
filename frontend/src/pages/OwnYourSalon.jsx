@@ -75,27 +75,20 @@ const OwnYourSalon = () => {
       </section>
 
       {/* CTA */}
-      <section className="bg-stone-800 py-20">
+      <section className="bg-stone-800 py-16 sm:py-20">
         <div className="max-w-4xl mx-auto text-center px-4">
-          <Briefcase className="w-16 h-16 mx-auto mb-6 text-white" />
-          <h2 className="text-4xl font-bold mb-6 text-white" style={{ fontFamily: 'TrajanPro, serif' }}>Ready to Start Your Nail Salon?</h2>
-          <p className="text-lg text-white opacity-90 mb-8" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+          <Briefcase className="w-12 h-12 sm:w-16 sm:h-16 mx-auto mb-4 sm:mb-6 text-white" />
+          <h2 className="text-3xl sm:text-4xl font-bold mb-4 sm:mb-6 text-white" style={{ fontFamily: 'TrajanPro, serif' }}>Ready to Transform Your Nails?</h2>
+          <p className="text-sm sm:text-lg text-white opacity-90 mb-6 sm:mb-8" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             Contact us for complete turnkey solutions and expert guidance
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex justify-center">
             <a
               href="tel:+919145316111"
-              className="bg-white text-stone-800 hover:bg-stone-100 text-base px-8 py-4 rounded-full font-medium transition-all"
+              className="inline-flex items-center gap-2 bg-white text-stone-800 hover:bg-stone-100 text-sm sm:text-base px-8 py-4 rounded-full font-medium transition-all"
               style={{ fontFamily: 'Montserrat, sans-serif' }}
             >
-              📞 KALYANI NAGAR 9145316111
-            </a>
-            <a
-              href="tel:+917030334411"
-              className="bg-white text-stone-800 hover:bg-stone-100 text-base px-8 py-4 rounded-full font-medium transition-all"
-              style={{ fontFamily: 'Montserrat, sans-serif' }}
-            >
-              📞 MAGARPATTA 7030334411
+              📞 Call Now — 9145316111
             </a>
           </div>
         </div>

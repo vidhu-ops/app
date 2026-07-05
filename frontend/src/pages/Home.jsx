@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Star, Users, Award, Heart, Check, Quote, Calendar, Scissors } from 'lucide-react';
+import { ArrowRight, Star, Users, Award, Heart, Check, Quote, Calendar, Scissors, Phone } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Card, CardContent } from '../components/ui/card';
 
@@ -19,7 +19,7 @@ const Home = () => {
     {
       icon: <Star className="w-10 h-10 text-stone-200" />,
       title: 'Premium Services',
-      description: 'Experience luxury treatments with our experts',
+      description: 'Experience luxury treatments with our experts at affordable rates',
     },
     {
       icon: <Users className="w-10 h-10 text-stone-200" />,
@@ -39,12 +39,12 @@ const Home = () => {
     {
       icon: <Quote className="w-10 h-10 text-stone-200" />,
       title: 'Extensive Options',
-      description: 'We have various nail, lashed and hair related and buisness opportunities',
+      description: 'We have various nail, academy & business related opportunities. If you\'re looking for an end-to-end solution to open your nail salon, please don\'t hesitate to reach out — we are happy to help.',
     },
     {
       icon: <Star className="w-10 h-10 text-stone-200" />,
-      title: 'Timely Discounts and Loyalty',
-      description: 'We do fun discounts for students and loyalties too',
+      title: 'Loyalty',
+      description: 'Become our LOCA GOLD member and enjoy fabulous offers and discounts all year long.',
     },
   ];
 
@@ -59,7 +59,7 @@ const Home = () => {
       image: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/p45fctc0_WhatsApp%20Image%202026-06-25%20at%204.24.52%20PM%20%283%29.jpeg',
       title: 'Gel Overlays / Refills',
       description: 'Nail Prep → Gel Application → Refill & Reshape → Gloss Finish',
-      subdesc: 'Strengthen natural nails and maintain a fresh, polished look.',
+      subdesc: 'Strengthen natural nails and maintain a fresh, polished look with long-lasting gel care.',
     },
     {
       image: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/1u77egcr_WhatsApp%20Image%202026-06-25%20at%204.24.52%20PM%20%282%29.jpeg',
@@ -71,7 +71,7 @@ const Home = () => {
       image: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/f1xfsbw2_WhatsApp%20Image%202026-06-25%20at%204.24.52%20PM%20%285%29.jpeg',
       title: 'Bridal Nails & Art',
       description: 'Consultation → Nail Design → Art Detailing → Luxury Finish',
-      subdesc: 'Elegant bridal nails and custom art tailored for your special day.',
+      subdesc: 'Elegant bridal nails and custom art tailored perfectly for your special day.',
     },
     {
       image: 'https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/wi84e012_WhatsApp%20Image%202026-06-25%20at%204.24.52%20PM%20%286%29.jpeg',
@@ -83,27 +83,27 @@ const Home = () => {
 
   const testimonials = [
     {
-      text: "Absolutely love this place! The stylists are incredibly talented and the atmosphere is so relaxing. I always leave feeling beautiful and confident.",
-      author: "Sarah Johnson",
-      role: "Regular Client"
+      text: "I've been visiting Loca Nails Kalyani Nagar for over 5 years now — 8+ years of consistent quality and creativity is why they are Pune's most trusted nail salon. Their nail art is incredible and always on trend!",
+      author: "Priya Mehta",
+      role: "Regular Client, Kalyani Nagar"
     },
     {
-      text: "Best salon experience I've ever had. The attention to detail and personalized service is unmatched. Highly recommend!",
-      author: "Emily Chen",
-      role: "Bridal Client"
+      text: "Loca Nails Magarpatta is my absolute favourite. Meetu and her team have built something truly special — you can feel the 8 years of expertise in every service. Immaculate hygiene, gorgeous nails, and a lovely atmosphere.",
+      author: "Ananya Sharma",
+      role: "Regular Client, Magarpatta"
     },
     {
-      text: "The team here is amazing! They really listen to what you want and deliver beyond expectations. My go-to salon for years now.",
-      author: "Jessica Martinez",
-      role: "VIP Member"
+      text: "The best nail salon in Pune, hands down. From Russian manicures to bridal nail art, Loca Nails delivers salon-perfect results every single time. Highly recommend to anyone in Kalyani Nagar or Magarpatta!",
+      author: "Sneha Kulkarni",
+      role: "Loyal Customer"
     }
   ];
 
   const process = [
     { step: '01', title: 'Book Online/Call', description: 'Choose your service and preferred time slot' },
-    { step: '02', title: 'Consultation', description: 'Discuss your vision with our expert stylist' },
+    { step: '02', title: 'Consultation', description: 'Discuss your vision & design with our expert nail techs' },
     { step: '03', title: 'Treatment', description: 'Relax while we work our magic' },
-    { step: '04', title: 'Final Touch', description: 'Perfect styling and finishing touches' },
+    { step: '04', title: 'Final Touch', description: 'The perfect finishing touches with our Russian manicure technique' },
   ];
 
   const galleryImages = [
@@ -148,24 +148,24 @@ const Home = () => {
           <p className="text-base sm:text-xl md:text-2xl mb-4 sm:mb-6 font-bold opacity-95" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             EXPERT NAIL ART, EXCEPTIONAL FINISHING. AFFORDABLE PRICING.
           </p>
-          <p className="text-sm sm:text-base md:text-lg mb-8 sm:mb-12 font-normal opacity-90 px-2" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            Established in 2018, Loca Nails is Pune's MOST REPUTED AND TRUSTED NAIL SALON. Over 8 years setting the gold standard for nail artistry.
+          <p className="text-sm sm:text-base md:text-lg mb-8 sm:mb-12 font-normal opacity-90 px-2 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+            Established in 2018, Loca Nails holds the proud distinction of being Pune's MOST REPUTED AND TRUSTED NAIL SALON. With two thriving branches in Kalyani Nagar and Magarpatta, we have spent over 8 years setting the gold standard for nail artistry in the city. Passionate about nails and looking to grow? Loca Nails franchise opportunities are now open — bring Pune's most trusted nail brand to your city. At Loca Nails, we don't just do nails — we create art. Our skilled technicians stay ahead of every trend to bring you stunning nail art, flawless extensions, Russian Manicures and immaculate cuticle work — without breaking the bank. Indulge in our luxurious mani/pedi services and experience why we're the most loved name in town.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-5 justify-center">
             <a
               href="tel:+919145316111"
-              className="border-2 border-white text-sm sm:text-base text-white text-center bg-transparent hover:bg-white/10 rounded-full transition-all duration-300 px-6 py-3 sm:px-8 sm:py-4"
+              className="inline-flex items-center justify-center gap-2 border-2 border-white text-sm sm:text-base text-white bg-transparent hover:bg-white/10 rounded-full transition-all duration-300 px-6 py-3 sm:px-8 sm:py-4"
               style={{ fontFamily: 'Montserrat, sans-serif' }}
             >
-              📞 KALYANI NAGAR 9145316111
+              <Phone className="w-4 h-4 sm:w-5 sm:h-5" /> KALYANI NAGAR 9145316111
             </a>
             
             <a
               href="tel:+917030334411"
-              className="border-2 border-white text-sm sm:text-base text-white text-center bg-transparent hover:bg-white/10 rounded-full transition-all duration-300 px-6 py-3 sm:px-8 sm:py-4"
+              className="inline-flex items-center justify-center gap-2 border-2 border-white text-sm sm:text-base text-white bg-transparent hover:bg-white/10 rounded-full transition-all duration-300 px-6 py-3 sm:px-8 sm:py-4"
               style={{ fontFamily: 'Montserrat, sans-serif' }}
             >
-              📞 MAGARPATTA 7030334411
+              <Phone className="w-4 h-4 sm:w-5 sm:h-5" /> MAGARPATTA 7030334411
             </a>
             
           </div>
@@ -235,13 +235,24 @@ const Home = () => {
                 <p className="text-stone-600 mb-2 leading-relaxed font-medium text-xs" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.description}</p>
                 <p className="text-stone-600 mb-4 sm:mb-6 leading-relaxed font-normal text-sm" style={{ fontFamily: 'Montserrat, sans-serif' }}>{service.subdesc}</p>
                 <Link to="/services">
-                  <Button variant="outline" className="border-stone-300 text-stone-700 hover:bg-stone-100 hover:text-stone-800 rounded-full font-normal transition-all duration-300 px-6 sm:px-8 mb-8 sm:mb-20" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+                  <Button variant="outline" className="border-stone-300 text-stone-700 hover:bg-stone-100 hover:text-stone-800 rounded-full font-normal transition-all duration-300 px-6 sm:px-8 mb-6 sm:mb-8" style={{ fontFamily: 'Montserrat, sans-serif' }}>
                     Book This Service
                   </Button>
                 </Link>
               </div>
             </div>
           ))}
+        </div>
+        <div className="flex justify-center mt-4 sm:mt-6">
+          <Link to="/services">
+            <Button
+              size="lg"
+              className="bg-stone-800 text-white hover:bg-stone-700 text-sm sm:text-base px-8 sm:px-12 py-5 sm:py-6 rounded-full font-medium transition-all duration-300"
+              style={{ fontFamily: 'Montserrat, sans-serif' }}
+            >
+              See Full List of Services <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5" />
+            </Button>
+          </Link>
         </div>
       </section>
 
@@ -316,10 +327,10 @@ const Home = () => {
           <div className="max-w-15xl mx-auto text-center">
           <p className="section-title justify-center items-center text-center">Why Choose Us?</p>
           <p className="text-sm text-center text-black mx-4 sm:mx-10 md:mx-20 mb-6 sm:mb-10">
-          Experience the difference with our premium services
+          Experience the difference with our premium services at affordable rates 💅
         </p>
-        <p className="text-sm text-black font-normal mb-10 mx-4 sm:mx-10" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-In order to provide our customers with the highest level of service and to prevent mishaps like allergic reactions or skin/hair damage, we strictly stick to using high-quality materials only. We take pride in offering secure, hygienic, and completely customized services and treatments. Your comfort is a reflection of our culture, and we strive to create unforgettable experiences that leave you feeling well taken care of. 
+        <p className="text-sm text-black font-normal mb-10 mx-4 sm:mx-10 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+In order to provide our customers with the highest level of service and to prevent mishaps like allergic reactions or nail damage, we strictly stick to using high-quality materials only. We take pride in offering secure, hygienic, and completely customized services and treatments. Your comfort is a reflection of our culture, and we strive to create unforgettable experiences that leave you feeling well taken care of.
 </p>
           </div>
         
@@ -348,31 +359,26 @@ In order to provide our customers with the highest level of service and to preve
       {/* Services Preview with Window/Arch Frames */}
      
  <section className="section-container bg-transparent mb-12 sm:mb-20 mx-4 sm:mx-10 md:mx-20 lg:mx-50">
-        <div className="max-w-3xl mx-auto mb-10 text-center">
-          <p className="text-sm text-stone-500 mb-4 tracking-widest uppercase" style={{ fontFamily: 'Montserrat, sans-serif' }}>BECOME A</p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-normal mb-6 text-stone-800" style={{ fontFamily: 'Cormorant Garamond, serif' }}>
-            NAIL TECHNICIAN
+        <div className="max-w-4xl mx-auto mb-10 text-center">
+          <p className="text-sm text-stone-500 mb-4 tracking-widest uppercase font-medium" style={{ fontFamily: 'Montserrat, sans-serif' }}>BECOME A</p>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-stone-800 leading-tight" style={{ fontFamily: 'TrajanPro, serif' }}>
+            CERTIFIED NAIL TECHNICIAN
           </h2>
           <p className="text-sm sm:text-base text-stone-800 leading-relaxed mb-5" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             Are you ready to take your passion for nails to the next level? At LOCA, we offer a range of courses that can help you become a pro nail technician. Whether you're a complete beginner or have some experience under your belt, our courses are designed to help you learn the skills and techniques you need to succeed in the industry.
-
-
           </p>
           <p className="text-sm text-stone-600 leading-relaxed mb-10" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-Our beginner level courses are perfect for those who are just starting out, while our professional courses are designed for those who are looking to take their skills to the next level. With courses ranging from 15 days to 45 days, we have something to suit every schedule and level of experience.
-So why not invest in yourself and your future? Join us at LOCA and take the first step towards your dream career as a pro nail technician. 
-We'll provide you with all the tools and support you need to succeed, from expert instructors right to opening your own nail salon and marketing it. 
-It's time to unleash your creativity and take the beauty world by storm! Get in touch to know more.
-
+            Our beginner level courses are perfect for those who are just starting out, while our professional courses are designed for those who are looking to take their skills to the next level. With courses ranging from 15 days to 45 days, we have something to suit every schedule and level of experience.
+            So why not invest in yourself and your future? Join us at LOCA and take the first step towards your dream career as a pro nail technician. We'll provide you with all the tools and support you need to succeed, from expert instructors right to opening your own nail salon and marketing it. It's time to unleash your creativity and take the beauty world by storm! Get in touch to know more.
           </p>
           
-          <Link to="/contact">
+          <Link to="/products">
             <Button 
               size="lg" 
               className="bg-stone-800 text-white hover:bg-stone-700 text-sm sm:text-base px-8 sm:px-12 py-5 sm:py-7 rounded-full font-normal transition-all duration-300"
               style={{ fontFamily: 'Montserrat, sans-serif' }}
             >
-              Contact Us 
+              Learn More About Academy
             </Button>
           </Link>
         </div>
@@ -382,19 +388,30 @@ It's time to unleash your creativity and take the beauty world by storm! Get in 
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6 text-center text-white" style={{ fontFamily: 'TrajanPro, serif' }}>
             Your Journey With Us
           </h2>
-        <p className="text-sm text-center text-white opacity-90">
+        <p className="text-base sm:text-lg text-center text-white font-bold opacity-95" style={{ fontFamily: 'Montserrat, sans-serif' }}>
           A seamless experience from booking to transformation
         </p>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 mt-10 sm:mt-20">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 mt-10 sm:mt-16">
           {process.map((item, index) => (
             <div key={index} className="text-center">
               <div className="bg-white rounded-full w-10 h-10 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-sm">
                 <span className="text-xl sm:text-2xl font-normal" style={{ fontFamily: 'TrajanPro, serif', color: '#8b6f47' }}>{item.step}</span>
               </div>
               <h3 className="text-base sm:text-lg font-bold mb-2 sm:mb-3 text-white" style={{ fontFamily: 'TrajanPro, serif' }}>{item.title}</h3>
-              <p className="text-xs sm:text-sm text-white opacity-90 mx-2 sm:mx-5 mb-8 sm:mb-20" style={{ fontFamily: 'Montserrat, sans-serif' }}>{item.description}</p>
+              <p className="text-xs sm:text-sm text-white opacity-90 mx-2 sm:mx-5 mb-4" style={{ fontFamily: 'Montserrat, sans-serif' }}>{item.description}</p>
             </div>
           ))}
+        </div>
+        <div className="flex justify-center mt-8 sm:mt-10">
+          <a
+            href="tel:+919145316111"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-white text-stone-800 hover:bg-stone-100 text-sm sm:text-base px-6 sm:px-10 py-3 sm:py-4 rounded-full font-medium transition-all duration-300"
+            style={{ fontFamily: 'Montserrat, sans-serif' }}
+          >
+            <Phone className="w-4 h-4 sm:w-5 sm:h-5" /> Book Your Appointment — Call Now 9145316111
+          </a>
         </div>
       </section>
 

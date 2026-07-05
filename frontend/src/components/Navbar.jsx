@@ -20,9 +20,9 @@ const Navbar = () => {
     { name: 'Home', path: '/' },
     { name: 'About', path: '/about' },
     { name: 'Services', path: '/services' },
-    { name: 'Products', path: '/products' },
+    { name: 'Products & Academy', path: '/products' },
     { name: 'Open Your Own Nail Salon', path: '/own-your-salon' },
-    { name: 'Franchise & Academy', path: '/franchise' },
+    { name: 'Franchise', path: '/franchise' },
     { name: 'Contact', path: '/contact' },
   ];
 

@@ -10,7 +10,7 @@ const Contact = () => {
     },
     {
       q: 'What are the list of services?',
-      a: 'At LOCA, we offer a wide range of premium nail and beauty services including Basic Manicure, Basic Pedicure, Spa Manicure, Spa Pedicure, Manicure Pedicure Combos, Gel Polish for Hands & Feet, Shellac Nails, Nail Extensions, Gel X Extensions, Refills, Overlays, Gel Polish Removal, Nail Extensions Removal, Big Toe Extensions, Bridal Nails, French Tips, Glitter French Tips, Chrome French Nails, Ombre Nails, Cat Eye Nails, Chrome Mirror Nails, Holographic Nails, Marble Nail Art, Swirls Nail Art, Brush Art, 3D Nail Art, Stone Nail Art, Basic Nail Art, Inbuilt Glitter Nails, Custom Design Stick On Nails, and professional Detan Services — all designed to deliver luxurious, trend-forward, and long-lasting beauty experiences. Proudly serving clients across Kalyani Nagar, Viman Nagar, Wadgaon Sheri, Yerawada, Koregaon Park, Mundhwa, Kharadi, Magarpatta, Hadapsar, Amanora Park Town, Sopan Baug, Fatima Nagar, Wanowrie, NIBM, Kondhwa, BT Kawade Road, Loni Kalbhor, and nearby Pune areas.'
+      a: 'At LOCA, we offer a wide range of premium nail and beauty services including Basic Manicure, Basic Pedicure, Spa Manicure, Spa Pedicure, Manicure Pedicure Combos, Gel Polish for Hands & Feet, Shellac Nails, Nail Extensions, Gel X Extensions, Refills, Overlays, Gel Polish Removal, Nail Extensions Removal, Big Toe Extensions, Bridal Nails, French Tips, Glitter French Tips, Chrome French Nails, Ombre Nails, Cat Eye Nails, Chrome Mirror Nails, Holographic Nails, Marble Nail Art, Swirls Nail Art, Brush Art, 3D Nail Art, Stone Nail Art, Basic Nail Art, Inbuilt Glitter Nails, Custom Design Stick On Nails, and professional Detan Services — all designed to deliver luxurious, trend-forward, and long-lasting beauty experiences. Proudly serving clients across Kalyani Nagar, Viman Nagar, Wadgaon Sheri, Yerawada, Koregaon Park, Mundhwa, Kharadi, Magarpatta, Hadapsar, Amanora Park Town, Sopan Baug, BT Kawade Road, Fatima Nagar, Wanowrie, NIBM, Kondhwa, Loni Kalbhor, and nearby Pune areas.'
     },
     {
       q: 'Do you accept walk-in and what are the mode of payments?',
@@ -77,29 +77,53 @@ const Contact = () => {
       {/* Location */}
       <section className="section-container bg-stone-50">
         <h2 className="text-3xl font-bold mb-8 text-stone-800 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>Visit Us</h2>
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 px-4 sm:px-6">
+          {/* Kalyani Nagar */}
           <Card className="border-0 shadow-sm rounded-2xl">
-            <CardContent className="p-8">
-              <div className="flex items-start space-x-4 mb-6">
+            <CardContent className="p-6 sm:p-8">
+              <div className="flex items-start space-x-3 mb-6">
                 <MapPin className="w-6 h-6 text-stone-600 flex-shrink-0 mt-1" />
                 <div>
-                  <p className="font-medium text-stone-800 mb-2" style={{ fontFamily: 'Montserrat, sans-serif' }}>Loca Nails - Kalyani Nagar</p>
-                  <p className="text-stone-600" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+                  <p className="font-bold text-stone-800 mb-2" style={{ fontFamily: 'TrajanPro, serif' }}>Loca Nails — Kalyani Nagar</p>
+                  <p className="text-sm sm:text-base text-stone-600 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
                     First Floor, Kemps Appartment, 13, Road No. E, opp. Jogger's Park, Kalyani Nagar, Pune, Maharashtra 411006
                   </p>
                 </div>
               </div>
-              <div className="flex items-center space-x-4">
-                <Phone className="w-6 h-6 text-stone-600" />
-                <a href="tel:+919145316111" className="text-lg font-medium text-stone-800 hover:text-stone-600" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+              <div className="flex items-center space-x-3">
+                <Phone className="w-5 h-5 text-stone-600 flex-shrink-0" />
+                <a href="tel:+919145316111" className="text-base sm:text-lg font-medium text-stone-800 hover:text-stone-600" style={{ fontFamily: 'Montserrat, sans-serif' }}>
                   9145316111
                 </a>
               </div>
             </CardContent>
           </Card>
-          
-          {/* Map */}
-          <div className="mt-6 h-80 bg-stone-200 rounded-2xl overflow-hidden">
+
+          {/* Magarpatta */}
+          <Card className="border-0 shadow-sm rounded-2xl">
+            <CardContent className="p-6 sm:p-8">
+              <div className="flex items-start space-x-3 mb-6">
+                <MapPin className="w-6 h-6 text-stone-600 flex-shrink-0 mt-1" />
+                <div>
+                  <p className="font-bold text-stone-800 mb-2" style={{ fontFamily: 'TrajanPro, serif' }}>Loca Nails — Magarpatta</p>
+                  <p className="text-sm sm:text-base text-stone-600 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+                    Magarpatta City, Hadapsar, Pune, Maharashtra
+                  </p>
+                </div>
+              </div>
+              <div className="flex items-center space-x-3">
+                <Phone className="w-5 h-5 text-stone-600 flex-shrink-0" />
+                <a href="tel:+917030334411" className="text-base sm:text-lg font-medium text-stone-800 hover:text-stone-600" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+                  7030334411
+                </a>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+
+        {/* Map */}
+        <div className="max-w-5xl mx-auto mt-6 px-4 sm:px-6">
+          <div className="h-64 sm:h-80 bg-stone-200 rounded-2xl overflow-hidden">
             <iframe
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.0234!2d73.9063!3d18.5472!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDMyJzUwLjAiTiA3M8KwNTQnMjIuNyJF!5e0!3m2!1sen!2sin!4v1234567890"
               width="100%"
