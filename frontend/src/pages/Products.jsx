@@ -41,12 +41,12 @@ const Products = () => {
       <section
         className="relative h-72 sm:h-96 flex items-center justify-center"
         style={{
-          backgroundImage: `url('https://images.unsplash.com/photo-1637777277435-3c44f82fd0c9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwyfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc2OTU0MzkxMHww&ixlib=rb-4.1.0&q=85')`,
+          backgroundImage: `url('https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/i4kd7qfw_IMG-20260709-WA0010.jpg')`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
       >
-        <div className="absolute inset-0 bg-black/50" />
+        <div className="absolute inset-0 bg-black/60" />
         <div className="relative z-10 text-center text-white px-4">
           <Package className="w-12 h-12 sm:w-16 sm:h-16 mx-auto mb-3 sm:mb-4" />
           <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-3 sm:mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>Nail Products & Academy</h1>
@@ -64,6 +64,14 @@ const Products = () => {
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-stone-800 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
               Nail Products
             </h2>
+          </div>
+          {/* Products Cover Image */}
+          <div className="max-w-3xl mx-auto mb-8 sm:mb-10 rounded-3xl overflow-hidden shadow-lg">
+            <img
+              src="https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/dhdoihgu_WhatsApp%20Image%202026-07-06%20at%201.37.21%20AM.jpeg"
+              alt="OOH! Nails Professional Products — Base Coat & Top Coat"
+              className="w-full h-auto object-cover"
+            />
           </div>
           <div className="space-y-5 text-sm sm:text-base text-stone-700 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             <p>
@@ -94,6 +102,14 @@ const Products = () => {
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-stone-800 text-center" style={{ fontFamily: 'TrajanPro, serif' }}>
               LOCA Academy
             </h2>
+          </div>
+          {/* Academy Cover Image */}
+          <div className="max-w-3xl mx-auto mb-8 sm:mb-10 rounded-3xl overflow-hidden shadow-lg">
+            <img
+              src="https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/cwfw2fsw_WhatsApp%20Image%202026-07-06%20at%201.37.21%20AM%20%281%29.jpeg"
+              alt="LOCA Academy — Nail Technician Training in Session"
+              className="w-full h-auto object-cover"
+            />
           </div>
           <p className="text-center text-sm sm:text-base text-stone-600 mb-6 sm:mb-8 italic" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             Where passion meets professional excellence.

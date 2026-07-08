@@ -44,12 +44,12 @@ const Contact = () => {
       <section
         className="relative h-64 sm:h-80 flex items-center justify-center"
         style={{
-          backgroundImage: `url('https://images.unsplash.com/photo-1746723378067-83a345ff3160?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwzfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc2OTU0MzkxMHww&ixlib=rb-4.1.0&q=85')`,
+          backgroundImage: `url('https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/i4kd7qfw_IMG-20260709-WA0010.jpg')`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
       >
-        <div className="absolute inset-0 bg-black/40" />
+        <div className="absolute inset-0 bg-black/50" />
         <div className="relative z-10 text-center text-white px-4">
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-3 sm:mb-4" style={{ fontFamily: 'TrajanPro, serif' }}>Contact Us</h1>
           <p className="text-sm sm:text-base md:text-lg" style={{ fontFamily: 'Montserrat, sans-serif' }}>We're here to answer your questions</p>

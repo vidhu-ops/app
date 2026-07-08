@@ -128,44 +128,45 @@ const Home = () => {
     <div>
       {/* Hero Section with Parallax */}
       <section
-        className="relative h-screen overflow-hidden flex items-center justify-center"
+        className="relative h-screen min-h-[600px] overflow-hidden flex items-center justify-center"
       >
         <div 
           className="absolute inset-0 w-full h-full"
           style={{
-            backgroundImage: `url('https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/uh6bse0h_WhatsApp%20Image%202026-06-25%20at%204.24.52%20PM.jpeg')`,
+            backgroundImage: `url('https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/i4kd7qfw_IMG-20260709-WA0010.jpg')`,
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             transform: `translateY(${scrollY * 0.5}px)`,
             willChange: 'transform',
           }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/50" />
-        <div className="relative z-10 text-center text-white max-w-4xl px-4 sm:px-6">
-          <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-4 leading-tight" style={{ fontFamily: 'TrajanPro, serif' }}>
-            🏆 Pune's Most Trusted Nail Salon
+        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/70" />
+        <div className="relative z-10 text-center text-white max-w-4xl px-4 sm:px-6 pt-24 sm:pt-28 pb-8">
+          <p className="text-3xl sm:text-4xl mb-3 sm:mb-4" aria-hidden="true">🏆</p>
+          <h1 className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold mb-4 leading-tight" style={{ fontFamily: 'TrajanPro, serif' }}>
+            Pune's Most Trusted Nail Salon
           </h1>
-          <p className="text-base sm:text-xl md:text-2xl mb-4 sm:mb-6 font-bold opacity-95" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+          <p className="text-sm sm:text-lg md:text-2xl mb-4 sm:mb-6 font-bold opacity-95" style={{ fontFamily: 'Montserrat, sans-serif' }}>
             EXPERT NAIL ART, EXCEPTIONAL FINISHING. AFFORDABLE PRICING.
           </p>
-          <p className="text-sm sm:text-base md:text-lg mb-8 sm:mb-12 font-normal opacity-90 px-2 leading-relaxed" style={{ fontFamily: 'Montserrat, sans-serif' }}>
-            Established in 2018, Loca Nails holds the proud distinction of being Pune's MOST REPUTED AND TRUSTED NAIL SALON. With two thriving branches in Kalyani Nagar and Magarpatta, we have spent over 8 years setting the gold standard for nail artistry in the city. Passionate about nails and looking to grow? Loca Nails franchise opportunities are now open — bring Pune's most trusted nail brand to your city. At Loca Nails, we don't just do nails — we create art. Our skilled technicians stay ahead of every trend to bring you stunning nail art, flawless extensions, Russian Manicures and immaculate cuticle work — without breaking the bank. Indulge in our luxurious mani/pedi services and experience why we're the most loved name in town.
+          <p className="text-xs sm:text-sm md:text-base mb-6 sm:mb-10 font-normal opacity-90 px-1 sm:px-2 leading-relaxed max-h-64 sm:max-h-none overflow-y-auto sm:overflow-visible" style={{ fontFamily: 'Montserrat, sans-serif' }}>
+            Established in 2018, Loca Nails holds the proud distinction of being Pune's MOST REPUTED AND TRUSTED NAIL SALON. With two thriving branches in Kalyani Nagar and Magarpatta, we have spent over 8 years setting the gold standard for nail artistry in the city. Loca Nails franchise opportunities are now open — bring Pune's most trusted nail brand to your city. At Loca Nails, we don't just do nails — we create art. Our skilled technicians stay ahead of every trend to bring you stunning nail art, flawless extensions, Russian Manicures and immaculate cuticle work — without breaking the bank.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-5 justify-center">
             <a
               href="tel:+919145316111"
-              className="inline-flex items-center justify-center gap-2 border-2 border-white text-sm sm:text-base text-white bg-transparent hover:bg-white/10 rounded-full transition-all duration-300 px-6 py-3 sm:px-8 sm:py-4"
+              className="inline-flex items-center justify-center gap-2 border-2 border-white text-xs sm:text-sm md:text-base text-white bg-transparent hover:bg-white/10 rounded-full transition-all duration-300 px-5 py-2.5 sm:px-8 sm:py-4"
               style={{ fontFamily: 'Montserrat, sans-serif' }}
             >
-              <Phone className="w-4 h-4 sm:w-5 sm:h-5" /> KALYANI NAGAR 9145316111
+              <Phone className="w-3.5 h-3.5 sm:w-5 sm:h-5" /> KALYANI NAGAR 9145316111
             </a>
             
             <a
               href="tel:+917030334411"
-              className="inline-flex items-center justify-center gap-2 border-2 border-white text-sm sm:text-base text-white bg-transparent hover:bg-white/10 rounded-full transition-all duration-300 px-6 py-3 sm:px-8 sm:py-4"
+              className="inline-flex items-center justify-center gap-2 border-2 border-white text-xs sm:text-sm md:text-base text-white bg-transparent hover:bg-white/10 rounded-full transition-all duration-300 px-5 py-2.5 sm:px-8 sm:py-4"
               style={{ fontFamily: 'Montserrat, sans-serif' }}
             >
-              <Phone className="w-4 h-4 sm:w-5 sm:h-5" /> MAGARPATTA 7030334411
+              <Phone className="w-3.5 h-3.5 sm:w-5 sm:h-5" /> MAGARPATTA 7030334411
             </a>
             
           </div>

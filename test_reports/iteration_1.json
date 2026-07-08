@@ -1,0 +1,42 @@
+{
+  "summary": "Frontend-only visual regression test on Loca Nails marketing site. Verified panoramic hero image on all 7 pages and mobile hero layout fix on Home. All checks passed.",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "test_results": {
+    "panoramic_image_on_all_pages": {
+      "/": "PASS - 1 element with image URL",
+      "/about": "PASS",
+      "/services": "PASS",
+      "/products": "PASS",
+      "/own-your-salon": "PASS",
+      "/franchise": "PASS",
+      "/contact": "PASS"
+    },
+    "image_network_status": "PASS - HEAD 200 OK from customer-assets.emergentagent.com",
+    "mobile_390x844_home": {
+      "trophy_own_line_above_h1": "PASS - trophy is <p display:block>, bottom=234.75 < h1.top=246.75",
+      "h1_no_navbar_overlap": "PASS - h1.top=246.75, nav.bottom=88 (158px gap)",
+      "h1_font_size_mobile": "PASS - 24px (text-2xl)",
+      "ctas_fit_horizontally": "PASS - both CTAs width=358, right=374 within 390 viewport, no truncation",
+      "dark_overlay_readability": "PASS - text readable against darkened bg"
+    },
+    "desktop_1440x900_home": {
+      "h1_font_size": "PASS - 60px (lg:text-6xl)",
+      "layout": "PASS - no breakage, hero renders correctly"
+    },
+    "console_errors": "PASS - none across navigation"
+  },
+  "test_report_links": [],
+  "action_items": [],
+  "critical_code_review_comments": [],
+  "updated_files": [],
+  "success_rate": {"backend": "N/A (skipped)", "frontend": "100%"},
+  "seed_data_creation": "None",
+  "retest_needed": false,
+  "should_main_agent_self_test": false,
+  "context_for_next_testing_agent": "All 7 hero pages use panoramic image i4kd7qfw_IMG-20260709-WA0010.jpg via inline style backgroundImage. Home hero uses parallax + block trophy + responsive h1 sizing (text-2xl→lg:text-6xl) + pt-24 sm:pt-28. Mobile viewport 390x844 iPhone 14/15 verified clean."
+}

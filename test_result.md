@@ -101,3 +101,61 @@
 #====================================================================================================
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
+
+user_problem_statement: |
+  User reported two visual bugs:
+  1. Add a new panoramic salon interior image as the hero/header background on EVERY page (Home, About, Services, Products & Academy, Open Your Own Nail Salon, Franchise, Contact) — replacing the existing hero background images.
+  2. Fix the Home page hero mobile layout — the trophy emoji + title "Pune's Most Trusted Nail Salon" was overlapping the LOCA NAILS navbar logo and rendering awkwardly on mobile (font too large, trophy inline causing bad wrap).
+
+frontend:
+  - task: "New panoramic hero background on all 7 pages"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/Home.jsx, /app/frontend/src/pages/About.jsx, /app/frontend/src/pages/Services.jsx, /app/frontend/src/pages/Products.jsx, /app/frontend/src/pages/OwnYourSalon.jsx, /app/frontend/src/pages/Franchise.jsx, /app/frontend/src/pages/Contact.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        -working: "NA"
+        -agent: "main"
+        -comment: "Replaced all page hero background URLs with the new panoramic salon interior image at https://customer-assets.emergentagent.com/job_290afd76-4547-4b60-92cf-98630d6b5e6d/artifacts/i4kd7qfw_IMG-20260709-WA0010.jpg. Home uses this with parallax; all other pages use it as a static hero background. Verify the image loads on every page, is centred, and the overlay is dark enough for text to remain readable."
+
+  - task: "Home hero mobile layout fix"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/Home.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        -working: false
+        -agent: "user"
+        -comment: "On mobile (390px width), the trophy emoji plus 'Pune's Most Trusted Nail Salon' title was overlapping the fixed navbar LOCA NAILS logo. Title was rendering in text-3xl on mobile with inline trophy emoji causing broken wrap over 3 lines."
+        -working: "NA"
+        -agent: "main"
+        -comment: "Fix applied: (1) Trophy 🏆 emoji moved to a standalone block-level <p> above the <h1>. (2) H1 reduced from text-3xl to text-2xl on mobile (sm:text-3xl md:text-5xl lg:text-6xl). (3) Added pt-24 sm:pt-28 to hero content wrapper so text starts BELOW the fixed navbar. (4) Description paragraph reduced to text-xs on mobile with tighter margins. (5) Buttons reduced to text-xs px-5 py-2.5 on mobile so both fit vertically. (6) Hero overlay darkened from black/40 to black/60 for better contrast against the lighter panoramic image. Screenshot at 390px viewport shows the trophy, title, subtitle, description and CTA buttons all properly stacked with no navbar overlap."
+
+metadata:
+  created_by: "main_agent"
+  version: "1.0"
+  test_sequence: 1
+  run_ui: true
+
+test_plan:
+  current_focus:
+    - "New panoramic hero background on all 7 pages"
+    - "Home hero mobile layout fix"
+  stuck_tasks: []
+  test_all: false
+  test_priority: "high_first"
+
+agent_communication:
+    -agent: "main"
+    -message: |
+      Frontend-only fix — no backend changes. Please verify on both DESKTOP (1440x900) and MOBILE (390x844 viewport):
+      1. Visit every page: /, /about, /services, /products, /own-your-salon, /franchise, /contact
+      2. Confirm each hero background loads the panoramic salon image (bright interior with arch mirrors, floral pillar, black wash basin, product shelves, mani/pedi tables).
+      3. On mobile Home /: verify the trophy 🏆 sits on its OWN LINE above the title, the title 'Pune's Most Trusted Nail Salon' fits cleanly without overlapping the LOCA NAILS navbar logo, and both CTA buttons (KALYANI NAGAR 9145316111, MAGARPATTA 7030334411) are visible above the fold with Phone icons.
+      4. Verify text remains readable (dark gradient overlay is applied).
+      5. Confirm no console errors and no layout breakage on any page.
+      No auth or forms to test — pure UI verification. No credentials needed.
